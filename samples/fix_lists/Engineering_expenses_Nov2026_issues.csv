@@ -1,0 +1,8 @@
+Sheet,Row,Rule,Severity,Problem,Column,Value as typed,Detail
+Expenses,1,W02,warning,Header matched by close spelling; check the mapping,category,Catagory,Header 'Catagory' read as category
+Expenses,10,E07,error,Category not in the approved list,category,Sundries,'Sundries' is not an approved category
+Expenses,33,E09,error,Amount at or above the approval threshold has no approver,amount,"$7,560.20","7,560.20 needs an approver (threshold 5,000)"
+Expenses,49,E02,error,Date not readable,expense_date,see receipt,'see receipt' is not a date
+Expenses,53,E02,error,Date not readable,expense_date,see receipt,'see receipt' is not a date
+Expenses,54,E01,error,"Required value missing (date, employee ID, category or amount)",amount,,amount is empty
+Expenses,56,E10,error,Duplicate of a row already accepted (same or another file),(row),,"Same employee, date, category, amount and description as row 21"

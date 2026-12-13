@@ -1,0 +1,1338 @@
+expense_date,employee_id,employee_name,department,cost_center,category,description,amount,approved_by,flags,source_file,source_row
+2026-11-13,E1062,Maya Nguyen,Accounting,CC-120,Lodging,"Hotel, 2 nights",304.28,Vik Patel,,Accounting_expenses_Nov2026.xlsx,5
+2026-11-30,E1066,Uma Rossi,Accounting,CC-120,Equipment,Headset,955.97,Vik Patel,,Accounting_expenses_Nov2026.xlsx,6
+2026-11-28,E1066,Uma Rossi,Accounting,CC-120,Training,Conference ticket,1207.78,,,Accounting_expenses_Nov2026.xlsx,7
+2026-11-23,E1060,Luis Reyes,Accounting,CC-120,Training,Conference ticket,1144.66,Vik Patel,,Accounting_expenses_Nov2026.xlsx,8
+2026-11-28,E1059,Priya Lindqvist,Accounting,CC-120,Meals,Dinner while traveling,67.04,Vik Patel,,Accounting_expenses_Nov2026.xlsx,9
+2026-11-29,E1052,Vik Patel,Accounting,CC-120,Travel,"Mileage, site visit",818.21,Vik Patel,,Accounting_expenses_Nov2026.xlsx,11
+2026-11-09,E1083,Carla Patel,Accounting,CC-120,Lodging,"Hotel, 2 nights",266.1,Vik Patel,,Accounting_expenses_Nov2026.xlsx,12
+2026-11-07,E1073,Priya Haddad,Accounting,CC-120,Office Supplies,Printer paper and toner,54.33,Vik Patel,,Accounting_expenses_Nov2026.xlsx,13
+2026-11-28,E1082,Grace Nguyen,Accounting,CC-120,Travel,Train fare,886.15,Vik Patel,,Accounting_expenses_Nov2026.xlsx,14
+2026-11-29,E1073,Priya Haddad,Accounting,CC-120,Client Entertainment,Client event tickets,289.38,Vik Patel,,Accounting_expenses_Nov2026.xlsx,16
+2026-11-26,E1082,Grace Nguyen,Accounting,CC-120,Meals,Team lunch,37.9,Vik Patel,,Accounting_expenses_Nov2026.xlsx,18
+2026-11-10,E1078,Grace Kim,Accounting,CC-120,Client Entertainment,Client dinner,133.33,Vik Patel,,Accounting_expenses_Nov2026.xlsx,19
+2026-11-04,E1052,Vik Patel,Accounting,CC-120,Client Entertainment,Client event tickets,104.31,,,Accounting_expenses_Nov2026.xlsx,20
+2026-11-25,E1066,Uma Rossi,Accounting,CC-120,Travel,Taxi to airport,126.83,Vik Patel,,Accounting_expenses_Nov2026.xlsx,21
+2026-11-23,E1059,Priya Lindqvist,Accounting,CC-120,Travel,"Mileage, site visit",739.35,,,Accounting_expenses_Nov2026.xlsx,23
+2026-11-17,E1062,Maya Nguyen,Accounting,CC-120,Equipment,Headset,1989.68,,,Accounting_expenses_Nov2026.xlsx,24
+2026-11-16,E1083,Carla Patel,Accounting,CC-120,Training,Conference ticket,3587.8,Vik Patel,,Accounting_expenses_Nov2026.xlsx,25
+2026-11-27,E1083,Carla Patel,Accounting,CC-120,Client Entertainment,Client event tickets,444.4,,,Accounting_expenses_Nov2026.xlsx,26
+2026-11-16,E1052,Vik Patel,Accounting,CC-120,Meals,Dinner while traveling,30.83,Vik Patel,,Accounting_expenses_Nov2026.xlsx,28
+2026-11-25,E1059,Priya Lindqvist,Accounting,CC-120,Meals,Dinner while traveling,90.14,Vik Patel,,Accounting_expenses_Nov2026.xlsx,29
+2026-11-14,E1062,Maya Nguyen,Accounting,CC-120,Equipment,Docking station,3381.44,Vik Patel,,Accounting_expenses_Nov2026.xlsx,30
+2026-11-24,E1060,Luis Reyes,Accounting,CC-120,Training,Online course,786.02,Vik Patel,,Accounting_expenses_Nov2026.xlsx,31
+2026-11-23,E1078,Grace Kim,Accounting,CC-120,Meals,Team lunch,29.31,Vik Patel,,Accounting_expenses_Nov2026.xlsx,32
+2026-11-23,E1078,Grace Kim,Accounting,CC-120,Meals,Dinner while traveling,55.48,,,Accounting_expenses_Nov2026.xlsx,33
+2026-11-09,E1066,Uma Rossi,Accounting,CC-120,Travel,Train fare,483.77,,,Accounting_expenses_Nov2026.xlsx,34
+2026-11-24,E1078,Grace Kim,Accounting,CC-120,Office Supplies,Desk supplies,41.08,Vik Patel,,Accounting_expenses_Nov2026.xlsx,35
+2026-11-13,E1060,Luis Reyes,Accounting,CC-120,Meals,Team lunch,34.53,Vik Patel,,Accounting_expenses_Nov2026.xlsx,36
+2026-11-06,E1066,Uma Rossi,Accounting,CC-120,Client Entertainment,Client event tickets,284.23,Vik Patel,,Accounting_expenses_Nov2026.xlsx,37
+2026-11-18,E1082,Grace Nguyen,Accounting,CC-120,Software,SaaS subscription,110.37,Vik Patel,,Accounting_expenses_Nov2026.xlsx,39
+2026-11-14,E1073,Priya Haddad,Accounting,CC-120,Software,Annual license,82.38,,,Accounting_expenses_Nov2026.xlsx,40
+2026-11-22,E1059,Priya Lindqvist,Accounting,CC-120,Office Supplies,Notebooks,94.42,,,Accounting_expenses_Nov2026.xlsx,41
+2026-11-11,E1060,Luis Reyes,Accounting,CC-120,Office Supplies,Printer paper and toner,60.17,Vik Patel,,Accounting_expenses_Nov2026.xlsx,42
+2026-11-03,E1082,Grace Nguyen,Accounting,CC-120,Office Supplies,Desk supplies,92.42,,,Accounting_expenses_Nov2026.xlsx,43
+2026-11-21,E1060,Luis Reyes,Accounting,CC-120,Meals,Dinner while traveling,43.37,Vik Patel,,Accounting_expenses_Nov2026.xlsx,44
+2026-11-08,E1078,Grace Kim,Accounting,CC-120,Travel,"Mileage, site visit",344.72,,,Accounting_expenses_Nov2026.xlsx,45
+2026-11-24,E1059,Priya Lindqvist,Accounting,CC-120,Lodging,Accommodation,278.54,Vik Patel,,Accounting_expenses_Nov2026.xlsx,46
+2026-11-28,E1062,Maya Nguyen,Accounting,CC-120,Travel,Taxi to airport,282.01,Vik Patel,,Accounting_expenses_Nov2026.xlsx,47
+2026-11-23,E1083,Carla Patel,Accounting,CC-120,Lodging,"Hotel, 2 nights",169.19,Vik Patel,,Accounting_expenses_Nov2026.xlsx,48
+2026-11-28,E1082,Grace Nguyen,Accounting,CC-120,Training,Online course,500.16,Vik Patel,,Accounting_expenses_Nov2026.xlsx,49
+2026-11-17,E1062,Maya Nguyen,Accounting,CC-120,Meals,Dinner while traveling,14.59,,,Accounting_expenses_Nov2026.xlsx,50
+2026-11-30,E1073,Priya Haddad,Accounting,CC-120,Training,Certification exam,1217.7,Vik Patel,,Accounting_expenses_Nov2026.xlsx,51
+2026-11-21,E1052,Vik Patel,Accounting,CC-120,Client Entertainment,Client event tickets,582.0,Vik Patel,,Accounting_expenses_Nov2026.xlsx,52
+2026-11-16,E1052,Vik Patel,Accounting,CC-120,Client Entertainment,Client event tickets,151.75,,,Accounting_expenses_Nov2026.xlsx,53
+2026-11-19,E1770,Grace Cruz,Brand,CC-280,Lodging,"Hotel, 2 nights",1036.09,,,Brand_expenses_Nov2026.xlsx,5
+2026-11-19,E1770,Grace Cruz,Brand,CC-280,Training,Conference ticket,267.78,Tara Rossi,,Brand_expenses_Nov2026.xlsx,6
+2026-11-07,E1770,Grace Cruz,Brand,CC-280,Software,SaaS subscription,99.69,,,Brand_expenses_Nov2026.xlsx,7
+2026-11-29,E1773,Sam Cruz,Brand,CC-280,Lodging,"Hotel, conference",187.49,,,Brand_expenses_Nov2026.xlsx,8
+2026-11-07,E1770,Grace Cruz,Brand,CC-280,Training,Online course,387.07,,,Brand_expenses_Nov2026.xlsx,9
+2026-11-15,E1764,Sam Rossi,Brand,CC-280,Software,Plugin license,98.72,Tara Rossi,,Brand_expenses_Nov2026.xlsx,10
+2026-11-18,E1773,Sam Cruz,Brand,CC-280,Office Supplies,Desk supplies,30.81,Tara Rossi,,Brand_expenses_Nov2026.xlsx,12
+2026-11-23,E1764,Sam Rossi,Brand,CC-280,Equipment,Headset,652.19,Tara Rossi,,Brand_expenses_Nov2026.xlsx,13
+2026-11-21,E1764,Sam Rossi,Brand,CC-280,Equipment,Docking station,1022.49,Tara Rossi,,Brand_expenses_Nov2026.xlsx,14
+2026-11-04,E1770,Grace Cruz,Brand,CC-280,Training,Conference ticket,631.7,,,Brand_expenses_Nov2026.xlsx,15
+2026-11-15,E1763,Dev Costa,Brand,CC-280,Client Entertainment,Client dinner,278.34,,,Brand_expenses_Nov2026.xlsx,16
+2026-11-20,E1754,Tara Rossi,Brand,CC-280,Lodging,"Hotel, conference",338.2,Tara Rossi,,Brand_expenses_Nov2026.xlsx,17
+2026-11-30,E1770,Grace Cruz,Brand,CC-280,Travel,"Mileage, site visit",337.83,Tara Rossi,,Brand_expenses_Nov2026.xlsx,18
+2026-11-09,E1773,Sam Cruz,Brand,CC-280,Client Entertainment,Client event tickets,89.99,Tara Rossi,,Brand_expenses_Nov2026.xlsx,19
+2026-11-16,E1764,Sam Rossi,Brand,CC-280,Software,Plugin license,206.61,,,Brand_expenses_Nov2026.xlsx,20
+2026-11-24,E1770,Grace Cruz,Brand,CC-280,Travel,Train fare,540.45,Tara Rossi,,Brand_expenses_Nov2026.xlsx,21
+2026-11-16,E1764,Sam Rossi,Brand,CC-280,Lodging,"Hotel, conference",381.34,,,Brand_expenses_Nov2026.xlsx,22
+2026-11-24,E1754,Tara Rossi,Brand,CC-280,Lodging,"Hotel, conference",805.71,Tara Rossi,,Brand_expenses_Nov2026.xlsx,23
+2026-11-02,E1764,Sam Rossi,Brand,CC-280,Office Supplies,Notebooks,135.06,Tara Rossi,,Brand_expenses_Nov2026.xlsx,24
+2026-11-26,E1773,Sam Cruz,Brand,CC-280,Travel,Flight to client site,903.52,Tara Rossi,,Brand_expenses_Nov2026.xlsx,25
+2026-11-12,E1773,Sam Cruz,Brand,CC-280,Software,SaaS subscription,240.19,Tara Rossi,,Brand_expenses_Nov2026.xlsx,26
+2026-11-13,E1773,Sam Cruz,Brand,CC-280,Equipment,Laptop,1098.88,,,Brand_expenses_Nov2026.xlsx,28
+2026-11-08,E1763,Dev Costa,Brand,CC-280,Training,Certification exam,1460.8,,,Brand_expenses_Nov2026.xlsx,29
+2026-11-06,E1773,Sam Cruz,Brand,CC-280,Training,Online course,204.51,Tara Rossi,,Brand_expenses_Nov2026.xlsx,30
+2026-11-04,E1754,Tara Rossi,Brand,CC-280,Office Supplies,Printer paper and toner,213.94,,,Brand_expenses_Nov2026.xlsx,31
+2026-11-18,E1763,Dev Costa,Brand,CC-280,Meals,Dinner while traveling,45.54,,,Brand_expenses_Nov2026.xlsx,33
+2026-11-19,E1770,Grace Cruz,Brand,CC-280,Office Supplies,Printer paper and toner,127.88,Tara Rossi,,Brand_expenses_Nov2026.xlsx,34
+2026-11-16,E1764,Sam Rossi,Brand,CC-280,Client Entertainment,Client dinner,641.9,Tara Rossi,,Brand_expenses_Nov2026.xlsx,35
+2026-11-21,E1756,Maya Lindqvist,Brand,CC-280,Software,Plugin license,66.5,Tara Rossi,,Brand_expenses_Nov2026.xlsx,36
+2026-11-18,E1770,Grace Cruz,Brand,CC-280,Lodging,Accommodation,296.03,,,Brand_expenses_Nov2026.xlsx,37
+2026-11-28,E1773,Sam Cruz,Brand,CC-280,Training,Conference ticket,672.17,Tara Rossi,,Brand_expenses_Nov2026.xlsx,38
+2026-11-23,E1754,Tara Rossi,Brand,CC-280,Travel,Taxi to airport,384.69,Tara Rossi,,Brand_expenses_Nov2026.xlsx,39
+2026-11-14,E1773,Sam Cruz,Brand,CC-280,Lodging,Accommodation,326.58,Tara Rossi,,Brand_expenses_Nov2026.xlsx,41
+2026-11-11,E1756,Maya Lindqvist,Brand,CC-280,Equipment,Monitor,735.92,,,Brand_expenses_Nov2026.xlsx,42
+2026-11-02,E1770,Grace Cruz,Brand,CC-280,Meals,Team lunch,31.42,Tara Rossi,,Brand_expenses_Nov2026.xlsx,43
+2026-11-30,E1763,Dev Costa,Brand,CC-280,Training,Certification exam,131.54,,,Brand_expenses_Nov2026.xlsx,44
+2026-11-26,E1764,Sam Rossi,Brand,CC-280,Meals,Dinner while traveling,55.34,Tara Rossi,,Brand_expenses_Nov2026.xlsx,45
+2026-11-11,E1212,Wen Nguyen,Compliance,CC-160,Client Entertainment,Client event tickets,429.11,,,Compliance - November Expenses - Sheet1.csv,6
+2026-11-15,E1219,Jon Nguyen,Compliance,CC-160,Software,SaaS subscription,378.42,,,Compliance - November Expenses - Sheet1.csv,7
+2026-11-25,E1208,Ben Patel,Compliance,CC-160,Travel,Taxi to airport,458.44,,,Compliance - November Expenses - Sheet1.csv,8
+2026-11-19,E1208,Ben Patel,Compliance,CC-160,Client Entertainment,Client event tickets,496.07,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,9
+2026-11-11,E1208,Ben Patel,Compliance,CC-160,Equipment,Docking station,8455.41,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,10
+2026-11-02,E1223,Femi Moreau,Compliance,CC-160,Meals,Working lunch,55.54,,,Compliance - November Expenses - Sheet1.csv,11
+2026-11-28,E1218,Omar Mensah,Compliance,CC-160,Meals,Working lunch,53.14,,,Compliance - November Expenses - Sheet1.csv,12
+2026-11-28,E1223,Femi Moreau,Compliance,CC-160,Client Entertainment,Client dinner,159.17,,,Compliance - November Expenses - Sheet1.csv,13
+2026-11-05,E1203,Yara Moreau,Compliance,CC-160,Equipment,Laptop,1487.5,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,14
+2026-11-06,E1219,Jon Nguyen,Compliance,CC-160,Client Entertainment,Client dinner,326.4,,,Compliance - November Expenses - Sheet1.csv,15
+2026-11-01,E1212,Wen Nguyen,Compliance,CC-160,Meals,Team lunch,25.15,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,16
+2026-11-29,E1229,Ana Nguyen,Compliance,CC-160,Office Supplies,Printer paper and toner,21.41,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,17
+2026-11-06,E1212,Wen Nguyen,Compliance,CC-160,Equipment,Headset,325.48,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,18
+2026-11-21,E1203,Yara Moreau,Compliance,CC-160,Software,Plugin license,137.98,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,19
+2026-11-21,E1218,Omar Mensah,Compliance,CC-160,Lodging,"Hotel, 2 nights",186.38,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,20
+2026-11-10,E1203,Yara Moreau,Compliance,CC-160,Lodging,Accommodation,433.35,,,Compliance - November Expenses - Sheet1.csv,21
+2026-11-13,E1203,Yara Moreau,Compliance,CC-160,Training,Certification exam,369.64,,,Compliance - November Expenses - Sheet1.csv,22
+2026-11-20,E1223,Femi Moreau,Compliance,CC-160,Lodging,"Hotel, 2 nights",207.68,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,23
+2026-11-09,E1218,Omar Mensah,Compliance,CC-160,Office Supplies,Desk supplies,27.74,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,24
+2026-11-15,E1229,Ana Nguyen,Compliance,CC-160,Travel,"Mileage, site visit",82.7,,,Compliance - November Expenses - Sheet1.csv,25
+2026-11-02,E1218,Omar Mensah,Compliance,CC-160,Lodging,Accommodation,453.33,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,26
+2026-11-20,E1203,Yara Moreau,Compliance,CC-160,Client Entertainment,Client dinner,145.85,,,Compliance - November Expenses - Sheet1.csv,28
+2026-11-24,E1219,Jon Nguyen,Compliance,CC-160,Equipment,Headset,8734.21,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,29
+2026-11-20,E1223,Femi Moreau,Compliance,CC-160,Software,Annual license,87.85,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,31
+2026-11-26,E1208,Ben Patel,Compliance,CC-160,Training,Online course,682.74,,,Compliance - November Expenses - Sheet1.csv,32
+2026-11-01,E1203,Yara Moreau,Compliance,CC-160,Travel,Taxi to airport,977.63,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,33
+2026-11-07,E1208,Ben Patel,Compliance,CC-160,Training,Online course,212.48,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,34
+2026-11-18,E1212,Wen Nguyen,Compliance,CC-160,Equipment,Docking station,2616.85,,,Compliance - November Expenses - Sheet1.csv,35
+2026-11-25,E1208,Ben Patel,Compliance,CC-160,Training,Conference ticket,695.75,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,36
+2026-11-30,E1203,Yara Moreau,Compliance,CC-160,Client Entertainment,Client dinner,449.7,,,Compliance - November Expenses - Sheet1.csv,37
+2026-11-16,E1203,Yara Moreau,Compliance,CC-160,Lodging,Accommodation,343.53,,,Compliance - November Expenses - Sheet1.csv,38
+2026-11-18,E1223,Femi Moreau,Compliance,CC-160,Client Entertainment,Client event tickets,167.08,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,39
+2026-11-02,E1219,Jon Nguyen,Compliance,CC-160,Lodging,"Hotel, conference",459.11,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,40
+2026-11-01,E2190,Femi Haddad,Logistics,CC-160,Lodging,Accommodation,636.44,,W01,Compliance - November Expenses - Sheet1.csv,41
+2026-11-27,E1218,Omar Mensah,Compliance,CC-160,Training,Conference ticket,380.27,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,42
+2026-11-24,E1208,Ben Patel,Compliance,CC-160,Equipment,Docking station,33.36,,,Compliance - November Expenses - Sheet1.csv,43
+2026-11-23,E1223,Femi Moreau,Compliance,CC-160,Meals,Team lunch,35.62,,,Compliance - November Expenses - Sheet1.csv,44
+2026-11-06,E1223,Femi Moreau,Compliance,CC-160,Office Supplies,Desk supplies,31.43,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,45
+2026-11-04,E1212,Wen Nguyen,Compliance,CC-160,Training,Certification exam,576.92,,,Compliance - November Expenses - Sheet1.csv,46
+2026-11-26,E1219,Jon Nguyen,Compliance,CC-160,Training,Certification exam,376.53,,,Compliance - November Expenses - Sheet1.csv,47
+2026-11-14,E1212,Wen Nguyen,Compliance,CC-160,Client Entertainment,Client event tickets,319.68,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,48
+2026-11-07,E1219,Jon Nguyen,Compliance,CC-160,Client Entertainment,Client event tickets,195.17,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,49
+2026-11-23,E1229,Ana Nguyen,Compliance,CC-160,Meals,Team lunch,22.28,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,50
+2026-11-21,E1219,Jon Nguyen,Compliance,CC-160,Training,Certification exam,1456.57,,,Compliance - November Expenses - Sheet1.csv,51
+2026-11-27,E1218,Omar Mensah,Compliance,CC-160,Office Supplies,Printer paper and toner,45.89,,,Compliance - November Expenses - Sheet1.csv,52
+2026-11-03,E1223,Femi Moreau,Compliance,CC-160,Client Entertainment,Client event tickets,332.11,,,Compliance - November Expenses - Sheet1.csv,53
+2026-11-03,E1218,Omar Mensah,Compliance,CC-160,Meals,Working lunch,21.92,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,55
+2026-11-04,E1203,Yara Moreau,Compliance,CC-160,Meals,Dinner while traveling,35.51,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,56
+2026-11-27,E1203,Yara Moreau,Compliance,CC-160,Training,Online course,477.5,,,Compliance - November Expenses - Sheet1.csv,57
+2026-11-04,E1219,Jon Nguyen,Compliance,CC-160,Client Entertainment,Client event tickets,414.84,Yara Moreau,,Compliance - November Expenses - Sheet1.csv,58
+2026-11-20,E1992,Ana Nguyen,Customer Success,CC-330,Travel,Taxi to airport,301.49,,,Customer_Success_expenses_Nov2026.xlsx,5
+2026-11-11,E1968,Hiro Novak,Customer Success,CC-330,Client Entertainment,Client dinner,206.78,,,Customer_Success_expenses_Nov2026.xlsx,7
+2026-11-21,E1974,Yara Nguyen,Customer Success,CC-330,Software,Annual license,101.09,,,Customer_Success_expenses_Nov2026.xlsx,8
+2026-11-07,E1973,Luis Ibrahim,Customer Success,CC-330,Client Entertainment,Client dinner,822.18,,,Customer_Success_expenses_Nov2026.xlsx,9
+2026-11-10,E1988,Maya Lindqvist,Customer Success,CC-330,Training,Conference ticket,1126.21,,,Customer_Success_expenses_Nov2026.xlsx,10
+2026-11-20,E1977,Wen Tanaka,Customer Success,CC-330,Software,Annual license,284.57,,,Customer_Success_expenses_Nov2026.xlsx,11
+2026-11-22,E1988,Maya Lindqvist,Customer Success,CC-330,Software,SaaS subscription,129.89,,,Customer_Success_expenses_Nov2026.xlsx,12
+2026-11-28,E1963,Ben Tanaka,Customer Success,CC-330,Office Supplies,Printer paper and toner,51.05,,,Customer_Success_expenses_Nov2026.xlsx,13
+2026-11-30,E1986,Jon Ibrahim,Customer Success,CC-330,Office Supplies,Printer paper and toner,60.9,,,Customer_Success_expenses_Nov2026.xlsx,15
+2026-11-30,E1973,Luis Ibrahim,Customer Success,CC-330,Lodging,Accommodation,132.65,,,Customer_Success_expenses_Nov2026.xlsx,16
+2026-11-04,E1971,Luis Ibrahim,Customer Success,CC-330,Meals,Dinner while traveling,21.96,,,Customer_Success_expenses_Nov2026.xlsx,17
+2026-11-16,E1977,Wen Tanaka,Customer Success,CC-330,Software,Plugin license,336.19,,,Customer_Success_expenses_Nov2026.xlsx,18
+2026-11-27,E1973,Luis Ibrahim,Customer Success,CC-330,Client Entertainment,Client dinner,296.66,,,Customer_Success_expenses_Nov2026.xlsx,20
+2026-11-06,E1967,Dev Reyes,Customer Success,CC-330,Travel,Taxi to airport,529.25,,,Customer_Success_expenses_Nov2026.xlsx,21
+2026-11-05,E1963,Ben Tanaka,Customer Success,CC-330,Travel,"Mileage, site visit",347.83,,,Customer_Success_expenses_Nov2026.xlsx,22
+2026-11-09,E1977,Wen Tanaka,Customer Success,CC-330,Meals,Working lunch,198.74,,,Customer_Success_expenses_Nov2026.xlsx,23
+2026-11-03,E1967,Dev Reyes,Customer Success,CC-330,Meals,Team lunch,22.01,,,Customer_Success_expenses_Nov2026.xlsx,24
+2026-11-29,E1974,Yara Nguyen,Customer Success,CC-330,Travel,Flight to client site,485.18,,,Customer_Success_expenses_Nov2026.xlsx,25
+2026-11-28,E1988,Maya Lindqvist,Customer Success,CC-330,Meals,Dinner while traveling,46.18,,,Customer_Success_expenses_Nov2026.xlsx,26
+2026-11-11,E1992,Ana Nguyen,Customer Success,CC-330,Travel,Train fare,586.17,,,Customer_Success_expenses_Nov2026.xlsx,27
+2026-11-07,E1968,Hiro Novak,Customer Success,CC-330,Lodging,Accommodation,200.58,,,Customer_Success_expenses_Nov2026.xlsx,28
+2026-11-01,E1985,Quinn Moreau,Customer Success,CC-330,Lodging,"Hotel, conference",362.43,,,Customer_Success_expenses_Nov2026.xlsx,29
+2026-11-26,E1968,Hiro Novak,Customer Success,CC-330,Client Entertainment,Client event tickets,624.75,,,Customer_Success_expenses_Nov2026.xlsx,30
+2026-11-24,E1988,Maya Lindqvist,Customer Success,CC-330,Equipment,Headset,2859.17,,,Customer_Success_expenses_Nov2026.xlsx,31
+2026-11-15,E1967,Dev Reyes,Customer Success,CC-330,Lodging,Accommodation,419.5,,,Customer_Success_expenses_Nov2026.xlsx,32
+2026-11-27,E1997,Vik Lindqvist,Customer Success,CC-330,Software,Annual license,557.12,,,Customer_Success_expenses_Nov2026.xlsx,33
+2026-11-11,E1963,Ben Tanaka,Customer Success,CC-330,Training,Certification exam,882.54,,,Customer_Success_expenses_Nov2026.xlsx,34
+2026-11-12,E1973,Luis Ibrahim,Customer Success,CC-330,Travel,"Mileage, site visit",346.51,,,Customer_Success_expenses_Nov2026.xlsx,35
+2026-11-27,E1973,Luis Ibrahim,Customer Success,CC-330,Travel,Flight to client site,1257.71,,,Customer_Success_expenses_Nov2026.xlsx,36
+2026-11-17,E1973,Luis Ibrahim,Customer Success,CC-330,Meals,Dinner while traveling,32.07,,,Customer_Success_expenses_Nov2026.xlsx,37
+2026-11-07,E1992,Ana Nguyen,Customer Success,CC-330,Software,Plugin license,31.28,,,Customer_Success_expenses_Nov2026.xlsx,38
+2026-11-04,E1967,Dev Reyes,Customer Success,CC-330,Office Supplies,Desk supplies,70.15,,,Customer_Success_expenses_Nov2026.xlsx,39
+2026-11-13,E1986,Jon Ibrahim,Customer Success,CC-330,Training,Certification exam,470.84,,,Customer_Success_expenses_Nov2026.xlsx,40
+2026-11-23,E1971,Luis Ibrahim,Customer Success,CC-330,Meals,Team lunch,18.88,,,Customer_Success_expenses_Nov2026.xlsx,41
+2026-11-14,E1533,Grace Tanaka,Security,CC-220,Software,Annual license,288.87,,,Customer_Success_expenses_Nov2026.xlsx,42
+2026-11-30,E1977,Wen Tanaka,Customer Success,CC-330,Office Supplies,Desk supplies,26.72,,,Customer_Success_expenses_Nov2026.xlsx,43
+2026-11-18,E1985,Quinn Moreau,Customer Success,CC-330,Travel,Train fare,1834.28,,,Customer_Success_expenses_Nov2026.xlsx,44
+2026-11-01,E1974,Yara Nguyen,Customer Success,CC-330,Equipment,Monitor,719.81,,,Customer_Success_expenses_Nov2026.xlsx,45
+2026-11-30,E1985,Quinn Moreau,Customer Success,CC-330,Training,Conference ticket,1401.06,,,Customer_Success_expenses_Nov2026.xlsx,46
+2026-11-24,E1968,Hiro Novak,Customer Success,CC-330,Software,Plugin license,162.05,,,Customer_Success_expenses_Nov2026.xlsx,47
+2026-11-26,E1573,Femi Costa,Data,CC-230,Travel,Train fare,307.8,Hiro Mensah,,Data_expenses_Nov2026.xlsx,2
+2026-11-19,E1561,Vik Fischer,Data,CC-230,Meals,Team lunch,22.45,Hiro Mensah,,Data_expenses_Nov2026.xlsx,3
+2026-11-01,E1573,Femi Costa,Data,CC-230,Equipment,Headset,1558.22,Hiro Mensah,,Data_expenses_Nov2026.xlsx,4
+2026-11-23,E1549,Carla Reyes,Data,CC-230,Travel,Train fare,622.12,,,Data_expenses_Nov2026.xlsx,5
+2026-11-09,E1567,Uma Haddad,Data,CC-230,Training,Certification exam,448.2,Hiro Mensah,,Data_expenses_Nov2026.xlsx,6
+2026-11-19,E1542,Hiro Mensah,Data,CC-230,Meals,Working lunch,65.47,Hiro Mensah,,Data_expenses_Nov2026.xlsx,8
+2026-11-06,E1542,Hiro Mensah,Data,CC-230,Meals,Working lunch,46.97,Hiro Mensah,,Data_expenses_Nov2026.xlsx,9
+2026-11-02,E1543,Elena Lindqvist,Data,CC-230,Meals,Team lunch,17.09,Hiro Mensah,,Data_expenses_Nov2026.xlsx,10
+2026-11-29,E1543,Elena Lindqvist,Data,CC-230,Travel,Train fare,312.29,Hiro Mensah,,Data_expenses_Nov2026.xlsx,11
+2026-11-27,E1561,Vik Fischer,Data,CC-230,Lodging,Accommodation,240.89,,,Data_expenses_Nov2026.xlsx,12
+2026-11-07,E1561,Vik Fischer,Data,CC-230,Training,Conference ticket,571.3,,,Data_expenses_Nov2026.xlsx,13
+2026-11-23,E1549,Carla Reyes,Data,CC-230,Office Supplies,Printer paper and toner,30.69,Hiro Mensah,,Data_expenses_Nov2026.xlsx,14
+2026-11-05,E1561,Vik Fischer,Data,CC-230,Software,Annual license,414.82,Hiro Mensah,,Data_expenses_Nov2026.xlsx,15
+2026-11-10,E1567,Uma Haddad,Data,CC-230,Meals,Working lunch,51.11,Hiro Mensah,,Data_expenses_Nov2026.xlsx,16
+2026-11-05,E1543,Elena Lindqvist,Data,CC-230,Office Supplies,Desk supplies,170.16,,,Data_expenses_Nov2026.xlsx,17
+2026-11-06,E1561,Vik Fischer,Data,CC-230,Client Entertainment,Client dinner,352.35,Hiro Mensah,,Data_expenses_Nov2026.xlsx,18
+2026-11-22,E1542,Hiro Mensah,Data,CC-230,Travel,Taxi to airport,357.38,Hiro Mensah,,Data_expenses_Nov2026.xlsx,19
+2026-11-03,E1567,Uma Haddad,Data,CC-230,Equipment,Laptop,379.78,Hiro Mensah,,Data_expenses_Nov2026.xlsx,20
+2026-11-26,E1549,Carla Reyes,Data,CC-230,Software,Annual license,208.67,,,Data_expenses_Nov2026.xlsx,21
+2026-11-08,E1573,Femi Costa,Data,CC-230,Equipment,Laptop,688.92,Hiro Mensah,,Data_expenses_Nov2026.xlsx,22
+2026-11-11,E1543,Elena Lindqvist,Data,CC-230,Client Entertainment,Client dinner,236.42,Hiro Mensah,,Data_expenses_Nov2026.xlsx,23
+2026-11-05,E1561,Vik Fischer,Data,CC-230,Client Entertainment,Client dinner,193.1,Hiro Mensah,,Data_expenses_Nov2026.xlsx,24
+2026-11-19,E1561,Vik Fischer,Data,CC-230,Meals,Working lunch,30.76,Hiro Mensah,,Data_expenses_Nov2026.xlsx,25
+2026-11-02,E1567,Uma Haddad,Data,CC-230,Training,Certification exam,762.75,Hiro Mensah,,Data_expenses_Nov2026.xlsx,26
+2026-11-24,E1542,Hiro Mensah,Data,CC-230,Office Supplies,Notebooks,158.27,,,Data_expenses_Nov2026.xlsx,27
+2026-11-01,E1567,Uma Haddad,Data,CC-230,Travel,Train fare,570.94,Hiro Mensah,,Data_expenses_Nov2026.xlsx,28
+2026-11-06,E1542,Hiro Mensah,Data,CC-230,Software,SaaS subscription,74.87,Hiro Mensah,,Data_expenses_Nov2026.xlsx,29
+2026-11-18,E1567,Uma Haddad,Data,CC-230,Client Entertainment,Client event tickets,578.52,,,Data_expenses_Nov2026.xlsx,30
+2026-11-29,E1543,Elena Lindqvist,Data,CC-230,Lodging,"Hotel, 2 nights",1127.26,Hiro Mensah,,Data_expenses_Nov2026.xlsx,32
+2026-11-13,E1542,Hiro Mensah,Data,CC-230,Travel,Flight to client site,662.97,,,Data_expenses_Nov2026.xlsx,33
+2026-11-15,E1561,Vik Fischer,Data,CC-230,Lodging,Accommodation,261.97,Hiro Mensah,,Data_expenses_Nov2026.xlsx,34
+2026-11-19,E1542,Hiro Mensah,Data,CC-230,Client Entertainment,Client dinner,150.5,Hiro Mensah,,Data_expenses_Nov2026.xlsx,35
+2026-11-02,E1543,Elena Lindqvist,Data,CC-230,Training,Conference ticket,1055.51,,,Data_expenses_Nov2026.xlsx,36
+2026-11-01,E1543,Elena Lindqvist,Data,CC-230,Software,SaaS subscription,161.5,Hiro Mensah,,Data_expenses_Nov2026.xlsx,37
+2026-11-06,E1567,Uma Haddad,Data,CC-230,Client Entertainment,Client dinner,188.47,,,Data_expenses_Nov2026.xlsx,38
+2026-11-12,E1561,Vik Fischer,Data,CC-230,Meals,Working lunch,111.71,Hiro Mensah,,Data_expenses_Nov2026.xlsx,39
+2026-11-25,E1549,Carla Reyes,Data,CC-230,Travel,Taxi to airport,797.29,,,Data_expenses_Nov2026.xlsx,40
+2026-11-13,E1549,Carla Reyes,Data,CC-230,Lodging,"Hotel, 2 nights",238.11,Hiro Mensah,,Data_expenses_Nov2026.xlsx,41
+2026-11-26,E1561,Vik Fischer,Data,CC-230,Training,Online course,499.6,Hiro Mensah,,Data_expenses_Nov2026.xlsx,42
+2026-11-10,E1549,Carla Reyes,Data,CC-230,Software,Annual license,59.73,Hiro Mensah,,Data_expenses_Nov2026.xlsx,43
+2026-11-29,E1543,Elena Lindqvist,Data,CC-230,Equipment,Headset,1818.49,Hiro Mensah,,Data_expenses_Nov2026.xlsx,44
+2026-11-14,E1561,Vik Fischer,Data,CC-230,Software,Plugin license,143.83,Hiro Mensah,,Data_expenses_Nov2026.xlsx,45
+2026-11-08,E1567,Uma Haddad,Data,CC-230,Meals,Dinner while traveling,29.05,Hiro Mensah,,Data_expenses_Nov2026.xlsx,46
+2026-11-25,E1542,Hiro Mensah,Data,CC-230,Office Supplies,Printer paper and toner,35.12,Hiro Mensah,,Data_expenses_Nov2026.xlsx,47
+2026-11-23,E1561,Vik Fischer,Data,CC-230,Training,Conference ticket,580.98,Hiro Mensah,,Data_expenses_Nov2026.xlsx,48
+2026-11-25,E1573,Femi Costa,Data,CC-230,Office Supplies,Notebooks,55.02,Hiro Mensah,,Data_expenses_Nov2026.xlsx,49
+2026-11-17,E1573,Femi Costa,Data,CC-230,Training,Conference ticket,730.42,Hiro Mensah,,Data_expenses_Nov2026.xlsx,51
+2026-11-24,E1543,Elena Lindqvist,Data,CC-230,Equipment,Monitor,838.67,Hiro Mensah,,Data_expenses_Nov2026.xlsx,52
+2026-11-27,E1549,Carla Reyes,Data,CC-230,Training,Conference ticket,392.18,,,Data_expenses_Nov2026.xlsx,53
+2026-11-29,E1573,Femi Costa,Data,CC-230,Training,Conference ticket,496.65,Hiro Mensah,,Data_expenses_Nov2026.xlsx,54
+2026-11-14,E1543,Elena Lindqvist,Data,CC-230,Lodging,Accommodation,212.7,Hiro Mensah,,Data_expenses_Nov2026.xlsx,55
+2026-11-13,E1543,Elena Lindqvist,Data,CC-230,Travel,"Mileage, site visit",386.04,Hiro Mensah,,Data_expenses_Nov2026.xlsx,56
+2026-11-12,E1542,Hiro Mensah,Data,CC-230,Lodging,Accommodation,603.92,Hiro Mensah,,Data_expenses_Nov2026.xlsx,57
+2026-11-12,E1561,Vik Fischer,Data,CC-230,Meals,Team lunch,23.21,Hiro Mensah,,Data_expenses_Nov2026.xlsx,59
+2026-11-01,E2115,Vik Ibrahim,Facilities,CC-230,Equipment,Docking station,1773.46,Hiro Mensah,W01,Data_expenses_Nov2026.xlsx,60
+2026-11-04,E1651,Priya Rossi,Design,CC-260,Equipment,Docking station,1585.92,Luis Walsh,,Design_expenses_Nov2026.xlsx,2
+2026-11-06,E1650,Luis Walsh,Design,CC-260,Travel,Taxi to airport,92.24,Luis Walsh,,Design_expenses_Nov2026.xlsx,3
+2026-11-10,E1651,Priya Rossi,Design,CC-260,Software,Annual license,159.42,,,Design_expenses_Nov2026.xlsx,4
+2026-11-28,E1650,Luis Walsh,Design,CC-260,Equipment,Monitor,215.48,Luis Walsh,,Design_expenses_Nov2026.xlsx,5
+2026-11-29,E1667,Hiro Adeyemi,Design,CC-260,Office Supplies,Notebooks,45.91,Luis Walsh,,Design_expenses_Nov2026.xlsx,6
+2026-11-05,E1650,Luis Walsh,Design,CC-260,Travel,"Mileage, site visit",472.1,Luis Walsh,,Design_expenses_Nov2026.xlsx,7
+2026-11-25,E1650,Luis Walsh,Design,CC-260,Software,Plugin license,30.07,Luis Walsh,,Design_expenses_Nov2026.xlsx,8
+2026-11-23,E1651,Priya Rossi,Design,CC-260,Lodging,"Hotel, conference",7852.1,Luis Walsh,,Design_expenses_Nov2026.xlsx,9
+2026-11-10,E1650,Luis Walsh,Design,CC-260,Equipment,Docking station,1332.74,Luis Walsh,,Design_expenses_Nov2026.xlsx,10
+2026-11-23,E1689,Elena Tanaka,Design,CC-260,Travel,Train fare,412.91,Luis Walsh,,Design_expenses_Nov2026.xlsx,12
+2026-11-24,E1673,Isla Reyes,Design,CC-260,Meals,Working lunch,102.84,Luis Walsh,,Design_expenses_Nov2026.xlsx,13
+2026-11-21,E1677,Quinn Walsh,Design,CC-260,Lodging,Accommodation,265.33,Luis Walsh,,Design_expenses_Nov2026.xlsx,14
+2026-11-07,E1677,Quinn Walsh,Design,CC-260,Training,Online course,569.65,Luis Walsh,,Design_expenses_Nov2026.xlsx,15
+2026-11-10,E1658,Rosa Cruz,Design,CC-260,Equipment,Headset,895.43,Luis Walsh,,Design_expenses_Nov2026.xlsx,16
+2026-11-17,E1697,Luis Nguyen,Design,CC-260,Client Entertainment,Client event tickets,274.89,Luis Walsh,,Design_expenses_Nov2026.xlsx,17
+2026-11-15,E1673,Isla Reyes,Design,CC-260,Travel,Flight to client site,657.55,Luis Walsh,,Design_expenses_Nov2026.xlsx,18
+2026-11-30,E1661,Isla Okafor,Design,CC-260,Training,Certification exam,413.34,,,Design_expenses_Nov2026.xlsx,19
+2026-11-26,E1677,Quinn Walsh,Design,CC-260,Training,Conference ticket,310.75,Luis Walsh,,Design_expenses_Nov2026.xlsx,20
+2026-11-27,E1661,Isla Okafor,Design,CC-260,Client Entertainment,Client dinner,175.6,Luis Walsh,,Design_expenses_Nov2026.xlsx,21
+2026-11-21,E1689,Elena Tanaka,Design,CC-260,Training,Online course,1032.24,Luis Walsh,,Design_expenses_Nov2026.xlsx,22
+2026-11-06,E1667,Hiro Adeyemi,Design,CC-260,Training,Certification exam,871.7,Luis Walsh,,Design_expenses_Nov2026.xlsx,23
+2026-11-25,E1671,Wen Lindqvist,Design,CC-260,Training,Certification exam,1951.63,Luis Walsh,,Design_expenses_Nov2026.xlsx,24
+2026-11-14,E1697,Luis Nguyen,Design,CC-260,Lodging,"Hotel, 2 nights",520.68,Luis Walsh,,Design_expenses_Nov2026.xlsx,25
+2026-11-25,E1650,Luis Walsh,Design,CC-260,Equipment,Headset,1351.98,Luis Walsh,,Design_expenses_Nov2026.xlsx,26
+2026-11-23,E1697,Luis Nguyen,Design,CC-260,Software,SaaS subscription,110.44,,,Design_expenses_Nov2026.xlsx,27
+2026-11-28,E1685,Yara Adeyemi,Design,CC-260,Training,Conference ticket,266.7,Luis Walsh,,Design_expenses_Nov2026.xlsx,28
+2026-11-15,E1689,Elena Tanaka,Design,CC-260,Software,Annual license,118.01,,,Design_expenses_Nov2026.xlsx,29
+2026-11-06,E1667,Hiro Adeyemi,Design,CC-260,Training,Certification exam,2093.74,Luis Walsh,,Design_expenses_Nov2026.xlsx,30
+2026-11-13,E1697,Luis Nguyen,Design,CC-260,Lodging,"Hotel, conference",583.65,Luis Walsh,,Design_expenses_Nov2026.xlsx,31
+2026-11-07,E1650,Luis Walsh,Design,CC-260,Office Supplies,Printer paper and toner,94.58,Luis Walsh,,Design_expenses_Nov2026.xlsx,32
+2026-11-27,E1673,Isla Reyes,Design,CC-260,Travel,Taxi to airport,188.93,Luis Walsh,,Design_expenses_Nov2026.xlsx,33
+2026-11-17,E1689,Elena Tanaka,Design,CC-260,Equipment,Docking station,197.03,Luis Walsh,,Design_expenses_Nov2026.xlsx,34
+2026-11-11,E1661,Isla Okafor,Design,CC-260,Client Entertainment,Client event tickets,254.2,Luis Walsh,,Design_expenses_Nov2026.xlsx,36
+2026-11-20,E1673,Isla Reyes,Design,CC-260,Equipment,Docking station,380.07,,,Design_expenses_Nov2026.xlsx,37
+2026-11-18,E1685,Yara Adeyemi,Design,CC-260,Office Supplies,Desk supplies,125.04,Luis Walsh,,Design_expenses_Nov2026.xlsx,38
+2026-11-17,E1679,Elena Mensah,Design,CC-260,Equipment,Monitor,4301.64,Luis Walsh,,Design_expenses_Nov2026.xlsx,39
+2026-11-29,E1651,Priya Rossi,Design,CC-260,Client Entertainment,Client event tickets,379.19,Luis Walsh,,Design_expenses_Nov2026.xlsx,40
+2026-11-28,E1697,Luis Nguyen,Design,CC-260,Office Supplies,Printer paper and toner,106.78,Luis Walsh,,Design_expenses_Nov2026.xlsx,41
+2026-11-27,E1658,Rosa Cruz,Design,CC-260,Office Supplies,Desk supplies,45.81,Luis Walsh,,Design_expenses_Nov2026.xlsx,42
+2026-11-30,E1679,Elena Mensah,Design,CC-260,Meals,Team lunch,83.96,,,Design_expenses_Nov2026.xlsx,43
+2026-11-14,E1679,Elena Mensah,Design,CC-260,Lodging,"Hotel, conference",281.17,Luis Walsh,,Design_expenses_Nov2026.xlsx,44
+2026-11-01,E1661,Isla Okafor,Design,CC-260,Equipment,Monitor,568.17,Luis Walsh,,Design_expenses_Nov2026.xlsx,45
+2026-11-26,E1677,Quinn Walsh,Design,CC-260,Software,Plugin license,152.33,Luis Walsh,,Design_expenses_Nov2026.xlsx,46
+2026-11-27,E1671,Wen Lindqvist,Design,CC-260,Client Entertainment,Client dinner,243.07,Luis Walsh,,Design_expenses_Nov2026.xlsx,47
+2026-11-09,E1671,Wen Lindqvist,Design,CC-260,Software,Plugin license,105.56,Luis Walsh,,Design_expenses_Nov2026.xlsx,48
+2026-11-24,E1697,Luis Nguyen,Design,CC-260,Equipment,Docking station,1278.3,Luis Walsh,,Design_expenses_Nov2026.xlsx,49
+2026-11-24,E1594,Vik Reyes,Engineering,CC-240,Meals,Dinner while traveling,76.69,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,2
+2026-11-29,E1579,Ana Moreau,Engineering,CC-240,Meals,Dinner while traveling,30.76,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,3
+2026-11-11,E1579,Ana Moreau,Engineering,CC-240,Training,Certification exam,497.02,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,4
+2026-11-23,E1602,Hiro Patel,Engineering,CC-240,Meals,Dinner while traveling,40.68,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,5
+2026-11-14,E1602,Hiro Patel,Engineering,CC-240,Equipment,Laptop,833.4,,,Engineering_expenses_Nov2026.xlsx,6
+2026-11-07,E1586,Luis Nguyen,Engineering,CC-240,Lodging,Accommodation,536.82,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,7
+2026-11-06,E1579,Ana Moreau,Engineering,CC-240,Office Supplies,Notebooks,31.63,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,8
+2026-11-04,E1603,Hiro Costa,Engineering,CC-240,Training,Online course,653.86,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,9
+2026-11-20,E1575,Tara Mensah,Engineering,CC-240,Lodging,"Hotel, 2 nights",93.58,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,11
+2026-11-04,E1586,Luis Nguyen,Engineering,CC-240,Equipment,Headset,1166.24,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,12
+2026-11-17,E1579,Ana Moreau,Engineering,CC-240,Meals,Team lunch,10147.64,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,13
+2026-11-07,E1602,Hiro Patel,Engineering,CC-240,Lodging,Accommodation,113.66,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,14
+2026-11-15,E1602,Hiro Patel,Engineering,CC-240,Client Entertainment,Client dinner,189.33,,,Engineering_expenses_Nov2026.xlsx,15
+2026-11-09,E1603,Hiro Costa,Engineering,CC-240,Office Supplies,Desk supplies,56.45,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,16
+2026-11-13,E1594,Vik Reyes,Engineering,CC-240,Training,Certification exam,468.51,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,17
+2026-11-06,E1575,Tara Mensah,Engineering,CC-240,Client Entertainment,Client dinner,882.07,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,18
+2026-11-30,E1575,Tara Mensah,Engineering,CC-240,Travel,Taxi to airport,592.07,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,19
+2026-11-10,E1594,Vik Reyes,Engineering,CC-240,Travel,Train fare,252.1,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,20
+2026-11-26,E1603,Hiro Costa,Engineering,CC-240,Office Supplies,Notebooks,34.6,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,21
+2026-11-13,E1575,Tara Mensah,Engineering,CC-240,Office Supplies,Notebooks,24.7,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,22
+2026-11-17,E1575,Tara Mensah,Engineering,CC-240,Equipment,Docking station,1338.32,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,23
+2026-11-07,E1586,Luis Nguyen,Engineering,CC-240,Lodging,"Hotel, 2 nights",449.37,,,Engineering_expenses_Nov2026.xlsx,24
+2026-11-15,E1586,Luis Nguyen,Engineering,CC-240,Client Entertainment,Client dinner,108.93,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,25
+2026-11-08,E1602,Hiro Patel,Engineering,CC-240,Lodging,"Hotel, conference",406.63,,,Engineering_expenses_Nov2026.xlsx,26
+2026-11-30,E1595,Omar Silva,Engineering,CC-240,Meals,Working lunch,34.4,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,27
+2026-11-25,E1594,Vik Reyes,Engineering,CC-240,Travel,Taxi to airport,295.03,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,28
+2026-11-05,E1594,Vik Reyes,Engineering,CC-240,Lodging,"Hotel, conference",427.42,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,29
+2026-11-26,E1602,Hiro Patel,Engineering,CC-240,Travel,Train fare,2110.36,,,Engineering_expenses_Nov2026.xlsx,30
+2026-11-26,E1602,Hiro Patel,Engineering,CC-240,Meals,Working lunch,36.86,,,Engineering_expenses_Nov2026.xlsx,31
+2026-11-04,E1595,Omar Silva,Engineering,CC-240,Equipment,Headset,1512.17,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,32
+2026-11-19,E1603,Hiro Costa,Engineering,CC-240,Travel,"Mileage, site visit",271.51,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,34
+2026-11-17,E1579,Ana Moreau,Engineering,CC-240,Office Supplies,Notebooks,95.06,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,35
+2026-11-11,E1586,Luis Nguyen,Engineering,CC-240,Lodging,Accommodation,613.99,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,36
+2026-11-09,E1586,Luis Nguyen,Engineering,CC-240,Lodging,"Hotel, conference",433.43,,,Engineering_expenses_Nov2026.xlsx,37
+2026-11-29,E1603,Hiro Costa,Engineering,CC-240,Software,Plugin license,8676.43,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,38
+2026-11-05,E1594,Vik Reyes,Engineering,CC-240,Equipment,Monitor,212.08,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,39
+2026-11-16,E1602,Hiro Patel,Engineering,CC-240,Training,Conference ticket,840.79,,,Engineering_expenses_Nov2026.xlsx,40
+2026-11-19,E1575,Tara Mensah,Engineering,CC-240,Meals,Team lunch,47.08,,,Engineering_expenses_Nov2026.xlsx,41
+2026-11-18,E1579,Ana Moreau,Engineering,CC-240,Equipment,Headset,464.0,,,Engineering_expenses_Nov2026.xlsx,42
+2026-11-12,E1602,Hiro Patel,Engineering,CC-240,Equipment,Laptop,1250.94,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,43
+2026-11-26,E1586,Luis Nguyen,Engineering,CC-240,Meals,Dinner while traveling,47.99,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,44
+2026-11-06,E1602,Hiro Patel,Engineering,CC-240,Training,Conference ticket,640.29,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,45
+2026-11-30,E1579,Ana Moreau,Engineering,CC-240,Meals,Dinner while traveling,30.15,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,46
+2026-11-18,E1579,Ana Moreau,Engineering,CC-240,Training,Certification exam,199.21,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,47
+2026-11-06,E1575,Tara Mensah,Engineering,CC-240,Travel,Taxi to airport,62.66,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,48
+2026-11-19,E1586,Luis Nguyen,Engineering,CC-240,Office Supplies,Notebooks,46.28,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,50
+2026-11-21,E1595,Omar Silva,Engineering,CC-240,Client Entertainment,Client event tickets,6630.61,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,51
+2026-11-28,E1575,Tara Mensah,Engineering,CC-240,Equipment,Docking station,645.46,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,52
+2026-11-01,E1594,Vik Reyes,Engineering,CC-240,Lodging,Accommodation,1053.74,Tara Mensah,,Engineering_expenses_Nov2026.xlsx,55
+2026-11-11,E1799,Vik Walsh,Events,CC-290,Equipment,Headset,648.05,Vik Patel,,Events - November Expenses - Sheet1.csv,6
+2026-11-23,E1790,Rosa Kim,Events,CC-290,Software,SaaS subscription,71.03,Vik Patel,,Events - November Expenses - Sheet1.csv,7
+2026-11-22,E1799,Vik Walsh,Events,CC-290,Equipment,Headset,1159.21,,,Events - November Expenses - Sheet1.csv,8
+2026-11-13,E1792,Tara Fischer,Events,CC-290,Client Entertainment,Client dinner,323.51,,,Events - November Expenses - Sheet1.csv,9
+2026-11-28,E1778,Vik Patel,Events,CC-290,Client Entertainment,Client event tickets,123.78,,,Events - November Expenses - Sheet1.csv,10
+2026-11-02,E1787,Vik Novak,Events,CC-290,Equipment,Monitor,2360.83,Vik Patel,,Events - November Expenses - Sheet1.csv,11
+2026-11-30,E1790,Rosa Kim,Events,CC-290,Travel,"Mileage, site visit",388.05,Vik Patel,,Events - November Expenses - Sheet1.csv,12
+2026-11-23,E1778,Vik Patel,Events,CC-290,Training,Conference ticket,600.34,Vik Patel,,Events - November Expenses - Sheet1.csv,13
+2026-11-21,E1778,Vik Patel,Events,CC-290,Client Entertainment,Client event tickets,125.89,,,Events - November Expenses - Sheet1.csv,14
+2026-11-19,E1778,Vik Patel,Events,CC-290,Office Supplies,Notebooks,80.59,Vik Patel,,Events - November Expenses - Sheet1.csv,15
+2026-11-03,E1778,Vik Patel,Events,CC-290,Training,Conference ticket,1052.78,Vik Patel,,Events - November Expenses - Sheet1.csv,16
+2026-11-09,E1778,Vik Patel,Events,CC-290,Travel,Train fare,1258.19,,,Events - November Expenses - Sheet1.csv,17
+2026-11-01,E1787,Vik Novak,Events,CC-290,Software,Annual license,22.88,,,Events - November Expenses - Sheet1.csv,19
+2026-11-09,E1792,Tara Fischer,Events,CC-290,Travel,"Mileage, site visit",154.65,Vik Patel,,Events - November Expenses - Sheet1.csv,20
+2026-11-21,E1802,Jon Ibrahim,Events,CC-290,Client Entertainment,Client event tickets,339.79,Vik Patel,,Events - November Expenses - Sheet1.csv,21
+2026-11-16,E1778,Vik Patel,Events,CC-290,Office Supplies,Desk supplies,18.34,Vik Patel,,Events - November Expenses - Sheet1.csv,22
+2026-11-27,E1799,Vik Walsh,Events,CC-290,Client Entertainment,Client event tickets,190.37,Vik Patel,,Events - November Expenses - Sheet1.csv,23
+2026-11-26,E1803,Femi Fischer,Events,CC-290,Travel,Flight to client site,95.93,,,Events - November Expenses - Sheet1.csv,24
+2026-11-07,E1790,Rosa Kim,Events,CC-290,Client Entertainment,Client dinner,226.81,,,Events - November Expenses - Sheet1.csv,25
+2026-11-14,E1802,Jon Ibrahim,Events,CC-290,Equipment,Laptop,1834.05,,,Events - November Expenses - Sheet1.csv,26
+2026-11-01,E1778,Vik Patel,Events,CC-290,Office Supplies,Printer paper and toner,36.51,,,Events - November Expenses - Sheet1.csv,27
+2026-11-25,E1778,Vik Patel,Events,CC-290,Equipment,Laptop,2116.66,Vik Patel,,Events - November Expenses - Sheet1.csv,28
+2026-11-30,E1803,Femi Fischer,Events,CC-290,Software,Plugin license,922.41,,,Events - November Expenses - Sheet1.csv,29
+2026-11-16,E1790,Rosa Kim,Events,CC-290,Software,Plugin license,75.65,Vik Patel,,Events - November Expenses - Sheet1.csv,30
+2026-11-25,E1778,Vik Patel,Events,CC-290,Meals,Team lunch,47.17,Vik Patel,,Events - November Expenses - Sheet1.csv,31
+2026-11-05,E1799,Vik Walsh,Events,CC-290,Office Supplies,Desk supplies,71.81,Vik Patel,,Events - November Expenses - Sheet1.csv,32
+2026-11-15,E1779,Kemi Patel,Events,CC-290,Client Entertainment,Client event tickets,134.37,,,Events - November Expenses - Sheet1.csv,33
+2026-11-03,E1779,Kemi Patel,Events,CC-290,Client Entertainment,Client dinner,538.5,,,Events - November Expenses - Sheet1.csv,34
+2026-11-23,E1792,Tara Fischer,Events,CC-290,Equipment,Headset,502.02,,,Events - November Expenses - Sheet1.csv,35
+2026-11-18,E1778,Vik Patel,Events,CC-290,Equipment,Laptop,703.76,Vik Patel,,Events - November Expenses - Sheet1.csv,36
+2026-11-28,E1792,Tara Fischer,Events,CC-290,Travel,Taxi to airport,111.43,Vik Patel,,Events - November Expenses - Sheet1.csv,37
+2026-11-20,E1802,Jon Ibrahim,Events,CC-290,Equipment,Headset,602.05,Vik Patel,,Events - November Expenses - Sheet1.csv,38
+2026-11-07,E1778,Vik Patel,Events,CC-290,Travel,Train fare,586.06,Vik Patel,,Events - November Expenses - Sheet1.csv,39
+2026-11-06,E1803,Femi Fischer,Events,CC-290,Meals,Dinner while traveling,66.01,Vik Patel,,Events - November Expenses - Sheet1.csv,40
+2026-11-22,E1787,Vik Novak,Events,CC-290,Travel,"Mileage, site visit",724.62,,,Events - November Expenses - Sheet1.csv,41
+2026-11-12,E1802,Jon Ibrahim,Events,CC-290,Travel,Taxi to airport,191.85,,,Events - November Expenses - Sheet1.csv,42
+2026-11-14,E1779,Kemi Patel,Events,CC-290,Software,SaaS subscription,100.03,Vik Patel,,Events - November Expenses - Sheet1.csv,43
+2026-11-21,E1799,Vik Walsh,Events,CC-290,Equipment,Headset,629.75,Vik Patel,,Events - November Expenses - Sheet1.csv,44
+2026-11-26,E1799,Vik Walsh,Events,CC-290,Meals,Dinner while traveling,33.67,Vik Patel,,Events - November Expenses - Sheet1.csv,45
+2026-11-27,E1799,Vik Walsh,Events,CC-290,Office Supplies,Printer paper and toner,39.55,,,Events - November Expenses - Sheet1.csv,46
+2026-11-16,E1791,Quinn Ibrahim,Events,CC-290,Client Entertainment,Client dinner,461.91,Vik Patel,,Events - November Expenses - Sheet1.csv,47
+2026-11-04,E1799,Vik Walsh,Events,CC-290,Equipment,Laptop,2221.43,Vik Patel,,Events - November Expenses - Sheet1.csv,48
+2026-11-21,E1790,Rosa Kim,Events,CC-290,Training,Online course,852.04,Vik Patel,,Events - November Expenses - Sheet1.csv,50
+2026-11-24,E1779,Kemi Patel,Events,CC-290,Office Supplies,Notebooks,29.17,Vik Patel,,Events - November Expenses - Sheet1.csv,51
+2026-11-30,E1803,Femi Fischer,Events,CC-290,Software,SaaS subscription,139.74,Vik Patel,,Events - November Expenses - Sheet1.csv,52
+2026-11-08,E1790,Rosa Kim,Events,CC-290,Software,SaaS subscription,239.5,,,Events - November Expenses - Sheet1.csv,53
+2026-11-25,E1779,Kemi Patel,Events,CC-290,Training,Certification exam,887.94,Vik Patel,,Events - November Expenses - Sheet1.csv,54
+2026-11-05,E1779,Kemi Patel,Events,CC-290,Equipment,Laptop,469.32,,,Events - November Expenses - Sheet1.csv,56
+2026-11-24,E1790,Rosa Kim,Events,CC-290,Office Supplies,Notebooks,25.91,,,Events - November Expenses - Sheet1.csv,57
+2026-11-24,E1791,Quinn Ibrahim,Events,CC-290,Office Supplies,Printer paper and toner,61.82,Vik Patel,,Events - November Expenses - Sheet1.csv,58
+2026-11-23,E1779,Kemi Patel,Events,CC-290,Equipment,Headset,4732.09,Vik Patel,,Events - November Expenses - Sheet1.csv,59
+2026-11-01,E1787,Vik Novak,Events,CC-290,Travel,"Mileage, site visit",234.99,Vik Patel,,Events - November Expenses - Sheet1.csv,60
+2026-11-09,E2288,Elena Ibrahim,Executive,CC-400,Client Entertainment,Client event tickets,425.29,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,2
+2026-11-03,E2283,Hiro Adeyemi,Executive,CC-400,Training,Conference ticket,569.06,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,3
+2026-11-18,E2283,Hiro Adeyemi,Executive,CC-400,Office Supplies,Printer paper and toner,68.02,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,4
+2026-11-06,E2305,Kemi Cruz,Executive,CC-400,Equipment,Laptop,386.04,,,Executive_expenses_Nov2026.xlsx,5
+2026-11-01,E2283,Hiro Adeyemi,Executive,CC-400,Client Entertainment,Client dinner,602.14,,,Executive_expenses_Nov2026.xlsx,6
+2026-11-03,E2300,Rosa Lindqvist,Executive,CC-400,Client Entertainment,Client dinner,543.93,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,8
+2026-11-22,E2307,Luis Cruz,Executive,CC-400,Training,Certification exam,1222.71,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,9
+2026-11-04,E2288,Elena Ibrahim,Executive,CC-400,Office Supplies,Notebooks,89.92,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,10
+2026-11-26,E2300,Rosa Lindqvist,Executive,CC-400,Equipment,Docking station,1398.72,,,Executive_expenses_Nov2026.xlsx,11
+2026-11-09,E2307,Luis Cruz,Executive,CC-400,Equipment,Headset,634.42,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,12
+2026-11-19,E2305,Kemi Cruz,Executive,CC-400,Meals,Dinner while traveling,36.01,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,13
+2026-11-21,E2292,Uma Larsen,Executive,CC-400,Software,Plugin license,90.82,,,Executive_expenses_Nov2026.xlsx,14
+2026-11-27,E2283,Hiro Adeyemi,Executive,CC-400,Equipment,Laptop,2200.68,,,Executive_expenses_Nov2026.xlsx,15
+2026-11-22,E2292,Uma Larsen,Executive,CC-400,Office Supplies,Printer paper and toner,77.47,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,16
+2026-11-18,E2283,Hiro Adeyemi,Executive,CC-400,Training,Conference ticket,442.78,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,17
+2026-11-29,E2300,Rosa Lindqvist,Executive,CC-400,Office Supplies,Notebooks,23.1,,,Executive_expenses_Nov2026.xlsx,18
+2026-11-04,E2292,Uma Larsen,Executive,CC-400,Equipment,Headset,698.94,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,19
+2026-11-04,E2292,Uma Larsen,Executive,CC-400,Office Supplies,Notebooks,46.0,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,20
+2026-11-29,E2300,Rosa Lindqvist,Executive,CC-400,Travel,Taxi to airport,357.17,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,21
+2026-11-20,E2307,Luis Cruz,Executive,CC-400,Equipment,Monitor,3219.65,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,22
+2026-11-09,E2305,Kemi Cruz,Executive,CC-400,Training,Certification exam,407.96,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,23
+2026-11-12,E2305,Kemi Cruz,Executive,CC-400,Equipment,Monitor,199.69,,,Executive_expenses_Nov2026.xlsx,24
+2026-11-28,E2292,Uma Larsen,Executive,CC-400,Client Entertainment,Client event tickets,120.72,,,Executive_expenses_Nov2026.xlsx,25
+2026-11-27,E2305,Kemi Cruz,Executive,CC-400,Training,Conference ticket,555.68,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,27
+2026-11-16,E2288,Elena Ibrahim,Executive,CC-400,Meals,Team lunch,33.9,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,28
+2026-11-18,E2288,Elena Ibrahim,Executive,CC-400,Training,Online course,552.26,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,29
+2026-11-11,E2307,Luis Cruz,Executive,CC-400,Software,Plugin license,767.57,,,Executive_expenses_Nov2026.xlsx,30
+2026-11-04,E2292,Uma Larsen,Executive,CC-400,Software,SaaS subscription,50.48,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,31
+2026-11-02,E2149,Isla Cruz,Facilities,CC-400,Training,Certification exam,532.83,Hiro Adeyemi,W01,Executive_expenses_Nov2026.xlsx,32
+2026-11-05,E2292,Uma Larsen,Executive,CC-400,Software,Annual license,18.82,,,Executive_expenses_Nov2026.xlsx,33
+2026-11-14,E2305,Kemi Cruz,Executive,CC-400,Travel,Train fare,111.8,,,Executive_expenses_Nov2026.xlsx,34
+2026-11-30,E2292,Uma Larsen,Executive,CC-400,Software,Annual license,344.86,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,35
+2026-11-29,E2292,Uma Larsen,Executive,CC-400,Equipment,Docking station,806.06,,,Executive_expenses_Nov2026.xlsx,36
+2026-11-18,E2292,Uma Larsen,Executive,CC-400,Software,Annual license,336.9,,,Executive_expenses_Nov2026.xlsx,37
+2026-11-25,E2300,Rosa Lindqvist,Executive,CC-400,Equipment,Docking station,1368.95,,,Executive_expenses_Nov2026.xlsx,38
+2026-11-22,E2305,Kemi Cruz,Executive,CC-400,Lodging,"Hotel, conference",178.43,,,Executive_expenses_Nov2026.xlsx,39
+2026-11-21,E2305,Kemi Cruz,Executive,CC-400,Training,Certification exam,388.16,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,40
+2026-11-25,E2288,Elena Ibrahim,Executive,CC-400,Training,Online course,835.12,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,41
+2026-11-10,E2305,Kemi Cruz,Executive,CC-400,Equipment,Monitor,5482.3,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,42
+2026-11-12,E2288,Elena Ibrahim,Executive,CC-400,Equipment,Docking station,774.73,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,43
+2026-11-04,E2305,Kemi Cruz,Executive,CC-400,Meals,Working lunch,43.65,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,44
+2026-11-11,E2305,Kemi Cruz,Executive,CC-400,Client Entertainment,Client event tickets,284.02,,,Executive_expenses_Nov2026.xlsx,45
+2026-11-17,E2288,Elena Ibrahim,Executive,CC-400,Travel,Flight to client site,1026.42,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,46
+2026-11-11,E2292,Uma Larsen,Executive,CC-400,Lodging,"Hotel, conference",1006.99,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,47
+2026-11-04,E2292,Uma Larsen,Executive,CC-400,Training,Certification exam,620.54,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,48
+2026-11-25,E2305,Kemi Cruz,Executive,CC-400,Meals,Team lunch,17.75,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,49
+2026-11-02,E2307,Luis Cruz,Executive,CC-400,Software,Annual license,404.92,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,50
+2026-11-26,E2292,Uma Larsen,Executive,CC-400,Training,Certification exam,807.46,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,51
+2026-11-09,E2307,Luis Cruz,Executive,CC-400,Software,Plugin license,80.58,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,52
+2026-11-02,E2292,Uma Larsen,Executive,CC-400,Office Supplies,Printer paper and toner,112.9,Hiro Adeyemi,,Executive_expenses_Nov2026.xlsx,53
+2026-11-21,E2124,Hiro Silva,Facilities,CC-360,Equipment,Docking station,620.32,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,2
+2026-11-30,E2160,Maya Tanaka,Facilities,CC-360,Training,Conference ticket,261.3,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,3
+2026-11-05,E2133,Elena Novak,Facilities,CC-360,Lodging,"Hotel, 2 nights",376.06,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,4
+2026-11-23,E2112,Uma Ibrahim,Facilities,CC-360,Meals,Dinner while traveling,64.31,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,5
+2026-11-04,E2126,Carla Larsen,Facilities,CC-360,Equipment,Headset,2882.82,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,6
+2026-11-22,E2121,Zane Ibrahim,Facilities,CC-360,Lodging,"Hotel, conference",807.09,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,7
+2026-11-17,E2098,Carla Larsen,Facilities,CC-360,Office Supplies,Printer paper and toner,109.17,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,8
+2026-11-24,E2157,Omar Patel,Facilities,CC-360,Software,SaaS subscription,438.26,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,9
+2026-11-03,E2157,Omar Patel,Facilities,CC-360,Meals,Team lunch,50.26,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,10
+2026-11-09,E2141,Uma Mensah,Facilities,CC-360,Meals,Working lunch,84.68,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,11
+2026-11-04,E2126,Carla Larsen,Facilities,CC-360,Training,Conference ticket,612.76,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,12
+2026-11-24,E2115,Vik Ibrahim,Facilities,CC-360,Client Entertainment,Client event tickets,168.04,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,13
+2026-11-03,E2149,Isla Cruz,Facilities,CC-360,Training,Conference ticket,361.14,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,14
+2026-11-30,E2112,Uma Ibrahim,Facilities,CC-360,Client Entertainment,Client dinner,168.48,,,Facilities_expenses_Nov2026.xlsx,15
+2026-11-24,E2141,Uma Mensah,Facilities,CC-360,Equipment,Monitor,202.45,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,16
+2026-11-09,E2124,Hiro Silva,Facilities,CC-360,Software,Annual license,1066.41,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,17
+2026-11-11,E2157,Omar Patel,Facilities,CC-360,Equipment,Laptop,2963.14,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,18
+2026-11-13,E2141,Uma Mensah,Facilities,CC-360,Client Entertainment,Client event tickets,174.48,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,19
+2026-11-26,E2115,Vik Ibrahim,Facilities,CC-360,Travel,Train fare,1194.2,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,20
+2026-11-11,E2121,Zane Ibrahim,Facilities,CC-360,Equipment,Monitor,425.88,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,21
+2026-11-29,E2115,Vik Ibrahim,Facilities,CC-360,Office Supplies,Desk supplies,29.74,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,22
+2026-11-03,E2160,Maya Tanaka,Facilities,CC-360,Meals,Working lunch,63.25,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,23
+2026-11-05,E2121,Zane Ibrahim,Facilities,CC-360,Software,SaaS subscription,57.43,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,24
+2026-11-18,E2126,Carla Larsen,Facilities,CC-360,Travel,Flight to client site,590.81,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,25
+2026-11-22,E2133,Elena Novak,Facilities,CC-360,Training,Certification exam,554.4,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,26
+2026-11-20,E2112,Uma Ibrahim,Facilities,CC-360,Training,Certification exam,1175.56,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,27
+2026-11-15,E2121,Zane Ibrahim,Facilities,CC-360,Meals,Working lunch,22.31,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,28
+2026-11-08,E2098,Carla Larsen,Facilities,CC-360,Training,Online course,700.95,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,29
+2026-11-21,E2124,Hiro Silva,Facilities,CC-360,Client Entertainment,Client dinner,461.06,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,30
+2026-11-24,E2149,Isla Cruz,Facilities,CC-360,Client Entertainment,Client dinner,297.27,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,31
+2026-11-15,E2149,Isla Cruz,Facilities,CC-360,Training,Online course,746.49,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,32
+2026-11-14,E2098,Carla Larsen,Facilities,CC-360,Equipment,Laptop,1019.12,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,33
+2026-11-21,E2157,Omar Patel,Facilities,CC-360,Software,Annual license,625.99,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,34
+2026-11-28,E2160,Maya Tanaka,Facilities,CC-360,Travel,Train fare,196.11,,,Facilities_expenses_Nov2026.xlsx,35
+2026-11-23,E2105,Uma Nguyen,Facilities,CC-360,Training,Conference ticket,564.58,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,36
+2026-11-14,E2133,Elena Novak,Facilities,CC-360,Travel,Taxi to airport,96.45,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,37
+2026-11-30,E2115,Vik Ibrahim,Facilities,CC-360,Software,SaaS subscription,657.88,,,Facilities_expenses_Nov2026.xlsx,38
+2026-11-29,E2115,Vik Ibrahim,Facilities,CC-360,Training,Certification exam,1634.87,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,39
+2026-11-08,E1697,Luis Nguyen,Design,CC-360,Meals,Working lunch,50.42,Carla Larsen,W01,Facilities_expenses_Nov2026.xlsx,40
+2026-11-06,E2105,Uma Nguyen,Facilities,CC-360,Equipment,Monitor,431.01,,,Facilities_expenses_Nov2026.xlsx,41
+2026-11-19,E2160,Maya Tanaka,Facilities,CC-360,Training,Conference ticket,537.78,Carla Larsen,,Facilities_expenses_Nov2026.xlsx,42
+2026-11-20,E1029,Zane Haddad,Finance,CC-110,Office Supplies,Notebooks,35.39,,,Finance - November Expenses - Sheet1.csv,4
+2026-11-12,E1038,Maya Nguyen,Finance,CC-110,Meals,Dinner while traveling,16.02,,,Finance - November Expenses - Sheet1.csv,6
+2026-11-09,E1006,Rosa Adeyemi,Finance,CC-110,Client Entertainment,Client dinner,233.39,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,7
+2026-11-21,E1033,Maya Mensah,Finance,CC-110,Office Supplies,Printer paper and toner,78.25,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,8
+2026-11-16,E1016,Vik Rossi,Finance,CC-110,Training,Online course,880.0,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,9
+2026-11-18,E1016,Vik Rossi,Finance,CC-110,Software,SaaS subscription,130.67,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,10
+2026-11-15,E1026,Grace Ibrahim,Finance,CC-110,Equipment,Headset,270.74,,,Finance - November Expenses - Sheet1.csv,12
+2026-11-25,E1023,Uma Silva,Finance,CC-110,Lodging,"Hotel, conference",351.73,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,13
+2026-11-10,E1023,Uma Silva,Finance,CC-110,Office Supplies,Printer paper and toner,28.21,,,Finance - November Expenses - Sheet1.csv,14
+2026-11-05,E1038,Maya Nguyen,Finance,CC-110,Office Supplies,Notebooks,106.56,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,15
+2026-11-12,E1017,Maya Cruz,Finance,CC-110,Lodging,"Hotel, conference",402.71,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,16
+2026-11-11,E1029,Zane Haddad,Finance,CC-110,Client Entertainment,Client event tickets,542.95,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,17
+2026-11-03,E1019,Tara Lindqvist,Finance,CC-110,Meals,Working lunch,28.82,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,18
+2026-11-12,E1011,Tara Cruz,Finance,CC-110,Lodging,Accommodation,475.92,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,19
+2026-11-19,E1026,Grace Ibrahim,Finance,CC-110,Client Entertainment,Client dinner,259.14,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,20
+2026-11-12,E1019,Tara Lindqvist,Finance,CC-110,Client Entertainment,Client dinner,142.89,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,21
+2026-11-05,E1038,Maya Nguyen,Finance,CC-110,Training,Certification exam,482.97,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,22
+2026-11-26,E1013,Ben Silva,Finance,CC-110,Travel,Flight to client site,408.92,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,23
+2026-11-09,E1006,Rosa Adeyemi,Finance,CC-110,Software,SaaS subscription,116.02,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,24
+2026-11-19,E1019,Tara Lindqvist,Finance,CC-110,Equipment,Laptop,1161.46,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,25
+2026-11-02,E1017,Maya Cruz,Finance,CC-110,Client Entertainment,Client event tickets,254.25,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,26
+2026-11-09,E1050,Isla Nguyen,Finance,CC-110,Travel,Train fare,458.19,,,Finance - November Expenses - Sheet1.csv,27
+2026-11-28,E1029,Zane Haddad,Finance,CC-110,Travel,Taxi to airport,115.17,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,28
+2026-11-24,E1026,Grace Ibrahim,Finance,CC-110,Software,SaaS subscription,236.03,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,29
+2026-11-22,E1019,Tara Lindqvist,Finance,CC-110,Office Supplies,Desk supplies,36.9,,,Finance - November Expenses - Sheet1.csv,30
+2026-11-17,E1017,Maya Cruz,Finance,CC-110,Travel,Train fare,204.85,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,31
+2026-11-28,E1026,Grace Ibrahim,Finance,CC-110,Meals,Working lunch,37.38,,,Finance - November Expenses - Sheet1.csv,32
+2026-11-29,E1019,Tara Lindqvist,Finance,CC-110,Lodging,"Hotel, 2 nights",408.58,,,Finance - November Expenses - Sheet1.csv,33
+2026-11-21,E1006,Rosa Adeyemi,Finance,CC-110,Lodging,Accommodation,136.01,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,34
+2026-11-16,E1033,Maya Mensah,Finance,CC-110,Training,Certification exam,643.27,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,35
+2026-11-17,E1026,Grace Ibrahim,Finance,CC-110,Office Supplies,Printer paper and toner,197.33,,,Finance - November Expenses - Sheet1.csv,36
+2026-11-12,E1026,Grace Ibrahim,Finance,CC-110,Equipment,Docking station,553.91,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,37
+2026-11-23,E1033,Maya Mensah,Finance,CC-110,Equipment,Monitor,1076.02,,,Finance - November Expenses - Sheet1.csv,38
+2026-11-22,E1045,Tara Ibrahim,Finance,CC-110,Training,Certification exam,822.85,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,40
+2026-11-26,E1016,Vik Rossi,Finance,CC-110,Software,SaaS subscription,294.75,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,41
+2026-11-16,E1016,Vik Rossi,Finance,CC-110,Office Supplies,Notebooks,31.45,,,Finance - November Expenses - Sheet1.csv,43
+2026-11-15,E1038,Maya Nguyen,Finance,CC-110,Travel,Taxi to airport,229.09,,,Finance - November Expenses - Sheet1.csv,44
+2026-11-08,E1045,Tara Ibrahim,Finance,CC-110,Client Entertainment,Client event tickets,229.96,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,45
+2026-11-08,E1017,Maya Cruz,Finance,CC-110,Equipment,Monitor,1351.22,,,Finance - November Expenses - Sheet1.csv,46
+2026-11-01,E1017,Maya Cruz,Finance,CC-110,Client Entertainment,Client dinner,129.38,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,47
+2026-11-29,E1016,Vik Rossi,Finance,CC-110,Travel,Train fare,186.44,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,48
+2026-11-30,E1033,Maya Mensah,Finance,CC-110,Training,Conference ticket,387.4,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,49
+2026-11-15,E1038,Maya Nguyen,Finance,CC-110,Lodging,Accommodation,347.65,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,50
+2026-11-13,E1026,Grace Ibrahim,Finance,CC-110,Equipment,Headset,5733.53,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,51
+2026-11-17,E1033,Maya Mensah,Finance,CC-110,Meals,Team lunch,67.32,,,Finance - November Expenses - Sheet1.csv,52
+2026-11-22,E1050,Isla Nguyen,Finance,CC-110,Training,Conference ticket,1049.4,,,Finance - November Expenses - Sheet1.csv,53
+2026-11-02,E1033,Maya Mensah,Finance,CC-110,Equipment,Monitor,1663.38,,,Finance - November Expenses - Sheet1.csv,54
+2026-11-30,E1006,Rosa Adeyemi,Finance,CC-110,Client Entertainment,Client event tickets,174.6,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,55
+2026-11-05,E1033,Maya Mensah,Finance,CC-110,Training,Certification exam,1415.09,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,56
+2026-11-08,E1038,Maya Nguyen,Finance,CC-110,Software,SaaS subscription,53.84,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,57
+2026-11-14,E1023,Uma Silva,Finance,CC-110,Equipment,Laptop,1176.18,Rosa Adeyemi,,Finance - November Expenses - Sheet1.csv,58
+2026-11-18,E1252,Kemi Nguyen,Human Resources,CC-170,Office Supplies,Notebooks,86.71,,,Human_Resources_expenses_Nov2026.xlsx,4
+2026-11-26,E1239,Luis Silva,Human Resources,CC-170,Software,Plugin license,126.9,,,Human_Resources_expenses_Nov2026.xlsx,5
+2026-11-06,E1239,Luis Silva,Human Resources,CC-170,Client Entertainment,Client dinner,155.07,,,Human_Resources_expenses_Nov2026.xlsx,6
+2026-11-06,E1253,Quinn Ibrahim,Human Resources,CC-170,Software,Plugin license,328.49,,,Human_Resources_expenses_Nov2026.xlsx,7
+2026-11-23,E1252,Kemi Nguyen,Human Resources,CC-170,Software,Plugin license,283.74,,,Human_Resources_expenses_Nov2026.xlsx,8
+2026-11-03,E1251,Ana Rossi,Human Resources,CC-170,Equipment,Monitor,808.35,,,Human_Resources_expenses_Nov2026.xlsx,9
+2026-11-22,E1243,Sam Okafor,Human Resources,CC-170,Software,Plugin license,575.35,,,Human_Resources_expenses_Nov2026.xlsx,10
+2026-11-07,E1264,Ben Mensah,Human Resources,CC-170,Office Supplies,Printer paper and toner,53.62,,,Human_Resources_expenses_Nov2026.xlsx,11
+2026-11-23,E1253,Quinn Ibrahim,Human Resources,CC-170,Training,Conference ticket,630.6,,,Human_Resources_expenses_Nov2026.xlsx,12
+2026-11-24,E1261,Vik Walsh,Human Resources,CC-170,Lodging,"Hotel, conference",230.78,,,Human_Resources_expenses_Nov2026.xlsx,13
+2026-11-26,E1244,Sam Novak,Human Resources,CC-170,Lodging,"Hotel, 2 nights",692.8,,,Human_Resources_expenses_Nov2026.xlsx,14
+2026-11-01,E1253,Quinn Ibrahim,Human Resources,CC-170,Software,SaaS subscription,459.7,,,Human_Resources_expenses_Nov2026.xlsx,15
+2026-11-06,E1257,Ben Fischer,Human Resources,CC-170,Training,Conference ticket,255.59,,,Human_Resources_expenses_Nov2026.xlsx,16
+2026-11-23,E1261,Vik Walsh,Human Resources,CC-170,Client Entertainment,Client dinner,73.28,,,Human_Resources_expenses_Nov2026.xlsx,17
+2026-11-14,E1253,Quinn Ibrahim,Human Resources,CC-170,Office Supplies,Desk supplies,91.96,,,Human_Resources_expenses_Nov2026.xlsx,18
+2026-11-10,E1275,Tara Larsen,Human Resources,CC-170,Travel,"Mileage, site visit",226.83,,,Human_Resources_expenses_Nov2026.xlsx,19
+2026-11-14,E1239,Luis Silva,Human Resources,CC-170,Training,Conference ticket,424.46,,,Human_Resources_expenses_Nov2026.xlsx,20
+2026-11-05,E1252,Kemi Nguyen,Human Resources,CC-170,Client Entertainment,Client event tickets,196.82,,,Human_Resources_expenses_Nov2026.xlsx,21
+2026-11-03,E1243,Sam Okafor,Human Resources,CC-170,Equipment,Laptop,1285.39,,,Human_Resources_expenses_Nov2026.xlsx,22
+2026-11-11,E1244,Sam Novak,Human Resources,CC-170,Client Entertainment,Client event tickets,94.9,,,Human_Resources_expenses_Nov2026.xlsx,23
+2026-11-14,E1239,Luis Silva,Human Resources,CC-170,Software,SaaS subscription,333.48,,,Human_Resources_expenses_Nov2026.xlsx,24
+2026-11-04,E1239,Luis Silva,Human Resources,CC-170,Training,Certification exam,816.52,,,Human_Resources_expenses_Nov2026.xlsx,25
+2026-11-01,E1261,Vik Walsh,Human Resources,CC-170,Software,Annual license,608.29,,,Human_Resources_expenses_Nov2026.xlsx,26
+2026-11-06,E1244,Sam Novak,Human Resources,CC-170,Lodging,"Hotel, conference",470.26,,,Human_Resources_expenses_Nov2026.xlsx,27
+2026-11-03,E1261,Vik Walsh,Human Resources,CC-170,Meals,Team lunch,60.96,,,Human_Resources_expenses_Nov2026.xlsx,28
+2026-11-27,E1243,Sam Okafor,Human Resources,CC-170,Training,Conference ticket,928.89,,,Human_Resources_expenses_Nov2026.xlsx,29
+2026-11-30,E1257,Ben Fischer,Human Resources,CC-170,Travel,"Mileage, site visit",817.31,,,Human_Resources_expenses_Nov2026.xlsx,30
+2026-11-02,E1275,Tara Larsen,Human Resources,CC-170,Software,Plugin license,311.38,,,Human_Resources_expenses_Nov2026.xlsx,31
+2026-11-02,E1253,Quinn Ibrahim,Human Resources,CC-170,Equipment,Laptop,1811.4,,,Human_Resources_expenses_Nov2026.xlsx,32
+2026-11-09,E1270,Wen Fischer,Human Resources,CC-170,Software,Annual license,60.41,,,Human_Resources_expenses_Nov2026.xlsx,33
+2026-11-06,E1275,Tara Larsen,Human Resources,CC-170,Meals,Dinner while traveling,19.88,,,Human_Resources_expenses_Nov2026.xlsx,34
+2026-11-21,E1251,Ana Rossi,Human Resources,CC-170,Client Entertainment,Client dinner,351.66,,,Human_Resources_expenses_Nov2026.xlsx,35
+2026-11-06,E1234,Luis Larsen,Human Resources,CC-170,Lodging,"Hotel, 2 nights",234.78,,,Human_Resources_expenses_Nov2026.xlsx,36
+2026-11-19,E1251,Ana Rossi,Human Resources,CC-170,Lodging,"Hotel, conference",328.58,,,Human_Resources_expenses_Nov2026.xlsx,37
+2026-11-28,E1253,Quinn Ibrahim,Human Resources,CC-170,Lodging,Accommodation,274.94,,,Human_Resources_expenses_Nov2026.xlsx,38
+2026-11-15,E1261,Vik Walsh,Human Resources,CC-170,Software,Annual license,60.28,,,Human_Resources_expenses_Nov2026.xlsx,39
+2026-11-04,E1252,Kemi Nguyen,Human Resources,CC-170,Training,Certification exam,1044.47,,,Human_Resources_expenses_Nov2026.xlsx,40
+2026-11-11,E1234,Luis Larsen,Human Resources,CC-170,Training,Online course,317.37,,,Human_Resources_expenses_Nov2026.xlsx,42
+2026-11-19,E1244,Sam Novak,Human Resources,CC-170,Travel,"Mileage, site visit",249.29,,,Human_Resources_expenses_Nov2026.xlsx,43
+2026-11-03,E1251,Ana Rossi,Human Resources,CC-170,Client Entertainment,Client dinner,188.65,,,Human_Resources_expenses_Nov2026.xlsx,45
+2026-11-09,E1244,Sam Novak,Human Resources,CC-170,Software,Annual license,65.72,,,Human_Resources_expenses_Nov2026.xlsx,46
+2026-11-10,E1477,Femi Costa,Infrastructure,CC-210,Lodging,"Hotel, 2 nights",659.68,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,7
+2026-11-22,E1463,Wen Kim,Infrastructure,CC-210,Client Entertainment,Client dinner,151.27,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,8
+2026-11-12,E1473,Zane Larsen,Infrastructure,CC-210,Training,Certification exam,306.64,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,9
+2026-11-06,E1441,Elena Okafor,Infrastructure,CC-210,Lodging,"Hotel, conference",352.01,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,10
+2026-11-22,E1481,Priya Okafor,Infrastructure,CC-210,Meals,Dinner while traveling,13.45,,,Infrastructure_expenses_Nov2026.xlsx,11
+2026-11-21,E1483,Sam Okafor,Infrastructure,CC-210,Training,Certification exam,634.64,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,12
+2026-11-22,E1463,Wen Kim,Infrastructure,CC-210,Client Entertainment,Client event tickets,242.64,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,13
+2026-11-16,E1471,Jon Silva,Infrastructure,CC-210,Lodging,Accommodation,310.08,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,14
+2026-11-09,E1477,Femi Costa,Infrastructure,CC-210,Training,Certification exam,73.63,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,15
+2026-11-20,E1477,Femi Costa,Infrastructure,CC-210,Training,Certification exam,169.85,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,16
+2026-11-02,E1458,Carla Ibrahim,Infrastructure,CC-210,Office Supplies,Desk supplies,19.22,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,17
+2026-11-03,E1465,Omar Kim,Infrastructure,CC-210,Lodging,"Hotel, 2 nights",236.18,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,18
+2026-11-03,E1463,Wen Kim,Infrastructure,CC-210,Client Entertainment,Client dinner,133.71,,,Infrastructure_expenses_Nov2026.xlsx,19
+2026-11-27,E1445,Femi Tanaka,Infrastructure,CC-210,Travel,Flight to client site,1618.49,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,20
+2026-11-07,E1458,Carla Ibrahim,Infrastructure,CC-210,Client Entertainment,Client event tickets,120.66,,,Infrastructure_expenses_Nov2026.xlsx,21
+2026-11-08,E1441,Elena Okafor,Infrastructure,CC-210,Client Entertainment,Client dinner,530.38,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,22
+2026-11-07,E1445,Femi Tanaka,Infrastructure,CC-210,Software,Annual license,361.73,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,23
+2026-11-27,E1477,Femi Costa,Infrastructure,CC-210,Software,Annual license,96.44,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,24
+2026-11-01,E1481,Priya Okafor,Infrastructure,CC-210,Software,Plugin license,60.07,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,25
+2026-11-08,E1481,Priya Okafor,Infrastructure,CC-210,Meals,Team lunch,15.98,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,26
+2026-11-27,E1477,Femi Costa,Infrastructure,CC-210,Client Entertainment,Client event tickets,189.26,,,Infrastructure_expenses_Nov2026.xlsx,27
+2026-11-09,E1445,Femi Tanaka,Infrastructure,CC-210,Travel,Flight to client site,290.36,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,28
+2026-11-01,E1473,Zane Larsen,Infrastructure,CC-210,Meals,Dinner while traveling,73.12,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,29
+2026-11-11,E1453,Uma Cruz,Infrastructure,CC-210,Lodging,"Hotel, 2 nights",341.11,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,30
+2026-11-19,E1463,Wen Kim,Infrastructure,CC-210,Equipment,Monitor,715.61,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,31
+2026-11-08,E1465,Omar Kim,Infrastructure,CC-210,Travel,Flight to client site,605.17,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,32
+2026-11-15,E1445,Femi Tanaka,Infrastructure,CC-210,Meals,Working lunch,49.93,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,33
+2026-11-21,E1441,Elena Okafor,Infrastructure,CC-210,Equipment,Docking station,1193.48,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,34
+2026-11-12,E1458,Carla Ibrahim,Infrastructure,CC-210,Software,Annual license,299.85,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,35
+2026-11-28,E1453,Uma Cruz,Infrastructure,CC-210,Lodging,Accommodation,203.29,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,36
+2026-11-03,E1465,Omar Kim,Infrastructure,CC-210,Office Supplies,Desk supplies,58.31,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,38
+2026-11-24,E1458,Carla Ibrahim,Infrastructure,CC-210,Software,SaaS subscription,160.88,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,39
+2026-11-09,E1458,Carla Ibrahim,Infrastructure,CC-210,Lodging,Accommodation,1197.8,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,40
+2026-11-09,E1453,Uma Cruz,Infrastructure,CC-210,Travel,Taxi to airport,193.74,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,41
+2026-11-06,E1483,Sam Okafor,Infrastructure,CC-210,Office Supplies,Printer paper and toner,101.53,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,42
+2026-11-21,E1465,Omar Kim,Infrastructure,CC-210,Meals,Team lunch,32.53,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,43
+2026-11-26,E1458,Carla Ibrahim,Infrastructure,CC-210,Office Supplies,Desk supplies,106.74,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,44
+2026-11-04,E1483,Sam Okafor,Infrastructure,CC-210,Meals,Team lunch,5477.96,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,45
+2026-11-30,E1441,Elena Okafor,Infrastructure,CC-210,Travel,Taxi to airport,358.25,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,46
+2026-11-22,E1481,Priya Okafor,Infrastructure,CC-210,Travel,"Mileage, site visit",77.74,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,47
+2026-11-11,E1465,Omar Kim,Infrastructure,CC-210,Lodging,"Hotel, 2 nights",530.44,Elena Okafor,,Infrastructure_expenses_Nov2026.xlsx,48
+2026-11-23,E1439,Priya Novak,IT Support,CC-200,Meals,Working lunch,78.16,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,5
+2026-11-21,E1422,Quinn Silva,IT Support,CC-200,Lodging,Accommodation,474.27,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,6
+2026-11-18,E1408,Elena Fischer,IT Support,CC-200,Equipment,Headset,394.0,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,7
+2026-11-18,E1413,Yara Ibrahim,IT Support,CC-200,Travel,Train fare,487.3,,,IT_Support_expenses_Nov2026.xlsx,8
+2026-11-26,E1436,Zane Tanaka,IT Support,CC-200,Software,Annual license,63.15,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,9
+2026-11-13,E1422,Quinn Silva,IT Support,CC-200,Software,Annual license,584.82,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,11
+2026-11-06,E1408,Elena Fischer,IT Support,CC-200,Lodging,"Hotel, conference",521.33,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,12
+2026-11-06,E1422,Quinn Silva,IT Support,CC-200,Software,SaaS subscription,181.24,,,IT_Support_expenses_Nov2026.xlsx,13
+2026-11-08,E1428,Dev Costa,IT Support,CC-200,Meals,Working lunch,13.72,,,IT_Support_expenses_Nov2026.xlsx,14
+2026-11-19,E1416,Tara Cruz,IT Support,CC-200,Travel,Train fare,749.04,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,17
+2026-11-29,E1436,Zane Tanaka,IT Support,CC-200,Travel,Flight to client site,538.02,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,18
+2026-11-21,E1408,Elena Fischer,IT Support,CC-200,Office Supplies,Desk supplies,68.43,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,19
+2026-11-15,E1422,Quinn Silva,IT Support,CC-200,Office Supplies,Notebooks,35.69,,,IT_Support_expenses_Nov2026.xlsx,21
+2026-11-18,E1408,Elena Fischer,IT Support,CC-200,Training,Online course,397.83,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,22
+2026-11-20,E1408,Elena Fischer,IT Support,CC-200,Training,Online course,434.61,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,23
+2026-11-22,E1422,Quinn Silva,IT Support,CC-200,Travel,Train fare,294.41,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,24
+2026-11-08,E1413,Yara Ibrahim,IT Support,CC-200,Travel,Taxi to airport,397.24,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,25
+2026-11-25,E1408,Elena Fischer,IT Support,CC-200,Lodging,"Hotel, conference",332.53,,,IT_Support_expenses_Nov2026.xlsx,26
+2026-11-15,E1439,Priya Novak,IT Support,CC-200,Client Entertainment,Client dinner,255.8,,,IT_Support_expenses_Nov2026.xlsx,28
+2026-11-17,E1436,Zane Tanaka,IT Support,CC-200,Office Supplies,Desk supplies,44.25,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,30
+2026-11-30,E1422,Quinn Silva,IT Support,CC-200,Client Entertainment,Client event tickets,956.09,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,31
+2026-11-08,E1436,Zane Tanaka,IT Support,CC-200,Travel,Train fare,620.45,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,32
+2026-11-30,E1439,Priya Novak,IT Support,CC-200,Training,Conference ticket,320.06,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,33
+2026-11-27,E1436,Zane Tanaka,IT Support,CC-200,Travel,Taxi to airport,959.74,,,IT_Support_expenses_Nov2026.xlsx,34
+2026-11-02,E1439,Priya Novak,IT Support,CC-200,Meals,Dinner while traveling,45.09,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,35
+2026-11-29,E1428,Dev Costa,IT Support,CC-200,Lodging,"Hotel, conference",348.71,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,36
+2026-11-24,E1428,Dev Costa,IT Support,CC-200,Client Entertainment,Client event tickets,534.6,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,37
+2026-11-28,E1408,Elena Fischer,IT Support,CC-200,Client Entertainment,Client dinner,699.33,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,38
+2026-11-05,E1408,Elena Fischer,IT Support,CC-200,Equipment,Monitor,967.89,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,39
+2026-11-23,E1422,Quinn Silva,IT Support,CC-200,Office Supplies,Notebooks,216.98,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,40
+2026-11-04,E1439,Priya Novak,IT Support,CC-200,Lodging,"Hotel, 2 nights",637.88,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,41
+2026-11-11,E1422,Quinn Silva,IT Support,CC-200,Lodging,Accommodation,1517.33,,,IT_Support_expenses_Nov2026.xlsx,42
+2026-11-26,E1413,Yara Ibrahim,IT Support,CC-200,Travel,Flight to client site,135.28,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,43
+2026-11-11,E1439,Priya Novak,IT Support,CC-200,Office Supplies,Printer paper and toner,147.83,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,44
+2026-11-22,E1428,Dev Costa,IT Support,CC-200,Lodging,"Hotel, conference",337.15,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,45
+2026-11-15,E1408,Elena Fischer,IT Support,CC-200,Meals,Team lunch,99.66,,,IT_Support_expenses_Nov2026.xlsx,46
+2026-11-04,E1408,Elena Fischer,IT Support,CC-200,Equipment,Monitor,5984.01,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,48
+2026-11-07,E1422,Quinn Silva,IT Support,CC-200,Client Entertainment,Client dinner,464.29,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,49
+2026-11-09,E1408,Elena Fischer,IT Support,CC-200,Client Entertainment,Client dinner,285.24,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,51
+2026-11-14,E1428,Dev Costa,IT Support,CC-200,Client Entertainment,Client event tickets,185.5,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,52
+2026-11-02,E1422,Quinn Silva,IT Support,CC-200,Equipment,Monitor,148.99,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,53
+2026-11-01,E1413,Yara Ibrahim,IT Support,CC-200,Lodging,"Hotel, conference",6792.96,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,54
+2026-11-25,E1422,Quinn Silva,IT Support,CC-200,Training,Certification exam,838.45,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,55
+2026-11-09,E1439,Priya Novak,IT Support,CC-200,Lodging,"Hotel, 2 nights",561.15,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,56
+2026-11-01,E1408,Elena Fischer,IT Support,CC-200,Travel,Flight to client site,640.93,,,IT_Support_expenses_Nov2026.xlsx,57
+2026-11-08,E1439,Priya Novak,IT Support,CC-200,Office Supplies,Notebooks,43.04,,,IT_Support_expenses_Nov2026.xlsx,58
+2026-11-26,E1422,Quinn Silva,IT Support,CC-200,Meals,Team lunch,62.07,Elena Fischer,,IT_Support_expenses_Nov2026.xlsx,59
+2026-11-22,E1355,Isla Lindqvist,Learning,CC-190,Client Entertainment,Client dinner,346.56,,,Learning_expenses_Nov2026.xlsx,5
+2026-11-30,E1376,Nico Adeyemi,Learning,CC-190,Lodging,"Hotel, 2 nights",332.85,,,Learning_expenses_Nov2026.xlsx,6
+2026-11-03,E1404,Carla Okafor,Learning,CC-190,Office Supplies,Notebooks,59.64,,,Learning_expenses_Nov2026.xlsx,7
+2026-11-20,E1358,Carla Nguyen,Learning,CC-190,Client Entertainment,Client event tickets,105.49,,,Learning_expenses_Nov2026.xlsx,8
+2026-11-29,E1396,Kemi Ibrahim,Learning,CC-190,Training,Online course,189.5,,,Learning_expenses_Nov2026.xlsx,9
+2026-11-27,E1389,Omar Cruz,Learning,CC-190,Client Entertainment,Client dinner,231.02,,,Learning_expenses_Nov2026.xlsx,10
+2026-11-02,E1396,Kemi Ibrahim,Learning,CC-190,Equipment,Docking station,343.68,,,Learning_expenses_Nov2026.xlsx,11
+2026-11-12,E1355,Isla Lindqvist,Learning,CC-190,Client Entertainment,Client event tickets,300.54,,,Learning_expenses_Nov2026.xlsx,13
+2026-11-16,E1389,Omar Cruz,Learning,CC-190,Office Supplies,Printer paper and toner,27.81,,,Learning_expenses_Nov2026.xlsx,14
+2026-11-28,E1393,Yara Adeyemi,Learning,CC-190,Software,Annual license,834.88,,,Learning_expenses_Nov2026.xlsx,15
+2026-11-26,E1404,Carla Okafor,Learning,CC-190,Client Entertainment,Client event tickets,532.53,,,Learning_expenses_Nov2026.xlsx,16
+2026-11-22,E1368,Dev Fischer,Learning,CC-190,Travel,"Mileage, site visit",652.36,,,Learning_expenses_Nov2026.xlsx,17
+2026-11-26,E1389,Omar Cruz,Learning,CC-190,Meals,Working lunch,44.54,,,Learning_expenses_Nov2026.xlsx,18
+2026-11-23,E1393,Yara Adeyemi,Learning,CC-190,Software,Plugin license,193.39,,,Learning_expenses_Nov2026.xlsx,19
+2026-11-30,E1389,Omar Cruz,Learning,CC-190,Travel,Flight to client site,997.87,,,Learning_expenses_Nov2026.xlsx,20
+2026-11-24,E1393,Yara Adeyemi,Learning,CC-190,Office Supplies,Notebooks,24.34,,,Learning_expenses_Nov2026.xlsx,21
+2026-11-23,E1360,Luis Moreau,Learning,CC-190,Training,Certification exam,1033.69,,,Learning_expenses_Nov2026.xlsx,22
+2026-11-17,E1376,Nico Adeyemi,Learning,CC-190,Equipment,Docking station,1226.12,,,Learning_expenses_Nov2026.xlsx,23
+2026-11-21,E1358,Carla Nguyen,Learning,CC-190,Software,SaaS subscription,84.56,,,Learning_expenses_Nov2026.xlsx,24
+2026-11-01,E1384,Tara Ibrahim,Learning,CC-190,Office Supplies,Notebooks,235.96,,,Learning_expenses_Nov2026.xlsx,25
+2026-11-01,E1404,Carla Okafor,Learning,CC-190,Training,Online course,413.96,,,Learning_expenses_Nov2026.xlsx,26
+2026-11-30,E1389,Omar Cruz,Learning,CC-190,Equipment,Laptop,3546.67,,,Learning_expenses_Nov2026.xlsx,27
+2026-11-10,E1358,Carla Nguyen,Learning,CC-190,Office Supplies,Desk supplies,131.77,,,Learning_expenses_Nov2026.xlsx,28
+2026-11-07,E1358,Carla Nguyen,Learning,CC-190,Lodging,Accommodation,144.22,,,Learning_expenses_Nov2026.xlsx,29
+2026-11-27,E1404,Carla Okafor,Learning,CC-190,Lodging,"Hotel, conference",420.94,,,Learning_expenses_Nov2026.xlsx,30
+2026-11-01,E1384,Tara Ibrahim,Learning,CC-190,Lodging,"Hotel, 2 nights",496.31,,,Learning_expenses_Nov2026.xlsx,31
+2026-11-25,E1404,Carla Okafor,Learning,CC-190,Client Entertainment,Client event tickets,285.72,,,Learning_expenses_Nov2026.xlsx,32
+2026-11-08,E1404,Carla Okafor,Learning,CC-190,Office Supplies,Printer paper and toner,40.84,,,Learning_expenses_Nov2026.xlsx,33
+2026-11-05,E1360,Luis Moreau,Learning,CC-190,Travel,Taxi to airport,239.01,,,Learning_expenses_Nov2026.xlsx,34
+2026-11-26,E1384,Tara Ibrahim,Learning,CC-190,Software,SaaS subscription,28.81,,,Learning_expenses_Nov2026.xlsx,35
+2026-11-17,E1360,Luis Moreau,Learning,CC-190,Office Supplies,Printer paper and toner,124.03,,,Learning_expenses_Nov2026.xlsx,36
+2026-11-10,E1389,Omar Cruz,Learning,CC-190,Lodging,"Hotel, conference",148.97,,,Learning_expenses_Nov2026.xlsx,37
+2026-11-19,E1396,Kemi Ibrahim,Learning,CC-190,Lodging,"Hotel, 2 nights",663.34,,,Learning_expenses_Nov2026.xlsx,38
+2026-11-21,E1368,Dev Fischer,Learning,CC-190,Training,Online course,810.57,,,Learning_expenses_Nov2026.xlsx,39
+2026-11-03,E1355,Isla Lindqvist,Learning,CC-190,Travel,Taxi to airport,777.51,,,Learning_expenses_Nov2026.xlsx,40
+2026-11-14,E1358,Carla Nguyen,Learning,CC-190,Lodging,"Hotel, 2 nights",393.78,,,Learning_expenses_Nov2026.xlsx,41
+2026-11-10,E1393,Yara Adeyemi,Learning,CC-190,Software,Plugin license,86.39,,,Learning_expenses_Nov2026.xlsx,42
+2026-11-13,E1376,Nico Adeyemi,Learning,CC-190,Office Supplies,Printer paper and toner,235.12,,,Learning_expenses_Nov2026.xlsx,43
+2026-11-10,E1396,Kemi Ibrahim,Learning,CC-190,Client Entertainment,Client event tickets,215.03,,,Learning_expenses_Nov2026.xlsx,44
+2026-11-19,E1360,Luis Moreau,Learning,CC-190,Software,Plugin license,36.97,,,Learning_expenses_Nov2026.xlsx,45
+2026-11-02,E1384,Tara Ibrahim,Learning,CC-190,Travel,"Mileage, site visit",666.93,,,Learning_expenses_Nov2026.xlsx,46
+2026-11-30,E1384,Tara Ibrahim,Learning,CC-190,Software,Annual license,207.5,,,Learning_expenses_Nov2026.xlsx,47
+2026-11-16,E1396,Kemi Ibrahim,Learning,CC-190,Office Supplies,Notebooks,50.06,,,Learning_expenses_Nov2026.xlsx,48
+2026-11-24,E1384,Tara Ibrahim,Learning,CC-190,Client Entertainment,Client dinner,212.08,,,Learning_expenses_Nov2026.xlsx,49
+2026-11-01,E1389,Omar Cruz,Learning,CC-190,Lodging,Accommodation,254.05,,,Learning_expenses_Nov2026.xlsx,50
+2026-11-25,E1376,Nico Adeyemi,Learning,CC-190,Travel,"Mileage, site visit",342.05,,,Learning_expenses_Nov2026.xlsx,51
+2026-11-27,E1355,Isla Lindqvist,Learning,CC-190,Client Entertainment,Client event tickets,276.69,,,Learning_expenses_Nov2026.xlsx,52
+2026-11-01,E2167,Kemi Cruz,Logistics,CC-370,Software,SaaS subscription,591.35,Zane Novak,,Logistics_expenses_Nov2026.xlsx,5
+2026-11-22,E2175,Luis Ibrahim,Logistics,CC-370,Lodging,"Hotel, conference",1069.77,Zane Novak,,Logistics_expenses_Nov2026.xlsx,6
+2026-11-01,E2182,Quinn Cruz,Logistics,CC-370,Travel,Train fare,309.11,Zane Novak,,Logistics_expenses_Nov2026.xlsx,7
+2026-11-16,E2190,Femi Haddad,Logistics,CC-370,Travel,Train fare,795.09,Zane Novak,,Logistics_expenses_Nov2026.xlsx,8
+2026-11-28,E2182,Quinn Cruz,Logistics,CC-370,Software,SaaS subscription,7929.83,Zane Novak,,Logistics_expenses_Nov2026.xlsx,9
+2026-11-14,E2162,Zane Novak,Logistics,CC-370,Lodging,"Hotel, conference",281.06,Zane Novak,,Logistics_expenses_Nov2026.xlsx,10
+2026-11-03,E2175,Luis Ibrahim,Logistics,CC-370,Lodging,"Hotel, 2 nights",135.01,Zane Novak,,Logistics_expenses_Nov2026.xlsx,11
+2026-11-10,E2182,Quinn Cruz,Logistics,CC-370,Equipment,Monitor,5196.97,Zane Novak,,Logistics_expenses_Nov2026.xlsx,12
+2026-11-03,E2182,Quinn Cruz,Logistics,CC-370,Lodging,Accommodation,509.31,Zane Novak,,Logistics_expenses_Nov2026.xlsx,13
+2026-11-11,E2182,Quinn Cruz,Logistics,CC-370,Client Entertainment,Client event tickets,220.65,Zane Novak,,Logistics_expenses_Nov2026.xlsx,14
+2026-11-26,E2167,Kemi Cruz,Logistics,CC-370,Lodging,"Hotel, conference",654.56,Zane Novak,,Logistics_expenses_Nov2026.xlsx,15
+2026-11-21,E2167,Kemi Cruz,Logistics,CC-370,Office Supplies,Desk supplies,18.1,Zane Novak,,Logistics_expenses_Nov2026.xlsx,16
+2026-11-25,E2175,Luis Ibrahim,Logistics,CC-370,Equipment,Docking station,368.59,Zane Novak,,Logistics_expenses_Nov2026.xlsx,17
+2026-11-04,E2168,Hiro Mensah,Logistics,CC-370,Training,Online course,1105.73,Zane Novak,,Logistics_expenses_Nov2026.xlsx,18
+2026-11-18,E2190,Femi Haddad,Logistics,CC-370,Client Entertainment,Client event tickets,66.78,Zane Novak,,Logistics_expenses_Nov2026.xlsx,19
+2026-11-16,E2162,Zane Novak,Logistics,CC-370,Equipment,Docking station,643.1,Zane Novak,,Logistics_expenses_Nov2026.xlsx,20
+2026-11-18,E2175,Luis Ibrahim,Logistics,CC-370,Travel,Taxi to airport,267.16,,,Logistics_expenses_Nov2026.xlsx,21
+2026-11-29,E2182,Quinn Cruz,Logistics,CC-370,Travel,Train fare,116.32,Zane Novak,,Logistics_expenses_Nov2026.xlsx,22
+2026-11-04,E2168,Hiro Mensah,Logistics,CC-370,Travel,"Mileage, site visit",1205.83,Zane Novak,,Logistics_expenses_Nov2026.xlsx,23
+2026-11-18,E2182,Quinn Cruz,Logistics,CC-370,Client Entertainment,Client event tickets,138.33,Zane Novak,,Logistics_expenses_Nov2026.xlsx,24
+2026-11-03,E2175,Luis Ibrahim,Logistics,CC-370,Meals,Team lunch,30.33,Zane Novak,,Logistics_expenses_Nov2026.xlsx,25
+2026-11-25,E2175,Luis Ibrahim,Logistics,CC-370,Meals,Team lunch,21.88,Zane Novak,,Logistics_expenses_Nov2026.xlsx,26
+2026-11-06,E2168,Hiro Mensah,Logistics,CC-370,Equipment,Docking station,171.74,Zane Novak,,Logistics_expenses_Nov2026.xlsx,27
+2026-11-18,E2167,Kemi Cruz,Logistics,CC-370,Office Supplies,Printer paper and toner,92.36,Zane Novak,,Logistics_expenses_Nov2026.xlsx,28
+2026-11-27,E2175,Luis Ibrahim,Logistics,CC-370,Meals,Dinner while traveling,35.52,Zane Novak,,Logistics_expenses_Nov2026.xlsx,29
+2026-11-10,E2168,Hiro Mensah,Logistics,CC-370,Lodging,"Hotel, 2 nights",145.79,Zane Novak,,Logistics_expenses_Nov2026.xlsx,30
+2026-11-21,E2162,Zane Novak,Logistics,CC-370,Equipment,Laptop,1809.04,Zane Novak,,Logistics_expenses_Nov2026.xlsx,31
+2026-11-30,E2175,Luis Ibrahim,Logistics,CC-370,Training,Conference ticket,735.71,,,Logistics_expenses_Nov2026.xlsx,32
+2026-11-17,E2190,Femi Haddad,Logistics,CC-370,Lodging,"Hotel, 2 nights",378.68,,,Logistics_expenses_Nov2026.xlsx,33
+2026-11-19,E2190,Femi Haddad,Logistics,CC-370,Equipment,Laptop,1776.39,Zane Novak,,Logistics_expenses_Nov2026.xlsx,34
+2026-11-11,E2168,Hiro Mensah,Logistics,CC-370,Office Supplies,Printer paper and toner,35.78,,,Logistics_expenses_Nov2026.xlsx,35
+2026-11-09,E2190,Femi Haddad,Logistics,CC-370,Lodging,Accommodation,402.05,Zane Novak,,Logistics_expenses_Nov2026.xlsx,36
+2026-11-11,E2175,Luis Ibrahim,Logistics,CC-370,Meals,Team lunch,64.77,,,Logistics_expenses_Nov2026.xlsx,37
+2026-11-05,E2168,Hiro Mensah,Logistics,CC-370,Software,Plugin license,482.02,Zane Novak,,Logistics_expenses_Nov2026.xlsx,38
+2026-11-13,E2190,Femi Haddad,Logistics,CC-370,Meals,Team lunch,7305.9,Zane Novak,,Logistics_expenses_Nov2026.xlsx,40
+2026-11-05,E2190,Femi Haddad,Logistics,CC-370,Travel,Train fare,568.24,Zane Novak,,Logistics_expenses_Nov2026.xlsx,41
+2026-11-23,E2167,Kemi Cruz,Logistics,CC-370,Travel,Train fare,518.24,Zane Novak,,Logistics_expenses_Nov2026.xlsx,42
+2026-11-28,E2175,Luis Ibrahim,Logistics,CC-370,Client Entertainment,Client dinner,100.45,,,Logistics_expenses_Nov2026.xlsx,43
+2026-11-25,E2167,Kemi Cruz,Logistics,CC-370,Travel,Flight to client site,288.63,Zane Novak,,Logistics_expenses_Nov2026.xlsx,44
+2026-11-15,E2190,Femi Haddad,Logistics,CC-370,Client Entertainment,Client event tickets,615.02,Zane Novak,,Logistics_expenses_Nov2026.xlsx,45
+2026-11-24,E2167,Kemi Cruz,Logistics,CC-370,Meals,Working lunch,31.67,Zane Novak,,Logistics_expenses_Nov2026.xlsx,46
+2026-11-27,E2162,Zane Novak,Logistics,CC-370,Office Supplies,Printer paper and toner,75.02,Zane Novak,,Logistics_expenses_Nov2026.xlsx,47
+2026-11-21,E2175,Luis Ibrahim,Logistics,CC-370,Training,Conference ticket,1054.73,Zane Novak,,Logistics_expenses_Nov2026.xlsx,48
+2026-11-15,E2182,Quinn Cruz,Logistics,CC-370,Meals,Team lunch,10594.1,Zane Novak,,Logistics_expenses_Nov2026.xlsx,49
+2026-11-05,E2190,Femi Haddad,Logistics,CC-370,Software,SaaS subscription,61.56,Zane Novak,,Logistics_expenses_Nov2026.xlsx,51
+2026-11-04,E2168,Hiro Mensah,Logistics,CC-370,Meals,Dinner while traveling,67.91,,,Logistics_expenses_Nov2026.xlsx,52
+2026-11-23,E2167,Kemi Cruz,Logistics,CC-370,Software,Annual license,312.02,Zane Novak,,Logistics_expenses_Nov2026.xlsx,53
+2026-11-02,E2162,Zane Novak,Logistics,CC-370,Meals,Working lunch,93.3,Zane Novak,,Logistics_expenses_Nov2026.xlsx,54
+2026-11-30,E2190,Femi Haddad,Logistics,CC-370,Lodging,Accommodation,337.12,Zane Novak,,Logistics_expenses_Nov2026.xlsx,55
+2026-11-23,E2167,Kemi Cruz,Logistics,CC-370,Meals,Dinner while traveling,50.82,Zane Novak,,Logistics_expenses_Nov2026.xlsx,56
+2026-11-10,E2162,Zane Novak,Logistics,CC-370,Office Supplies,Printer paper and toner,69.42,Zane Novak,,Logistics_expenses_Nov2026.xlsx,58
+2026-11-30,E2168,Hiro Mensah,Logistics,CC-370,Meals,Dinner while traveling,60.73,,,Logistics_expenses_Nov2026.xlsx,59
+2026-11-15,E2168,Hiro Mensah,Logistics,CC-370,Office Supplies,Notebooks,34.01,Zane Novak,,Logistics_expenses_Nov2026.xlsx,60
+2026-11-27,E1715,Nico Novak,Marketing,CC-270,Training,Certification exam,580.21,,,Marketing_expenses_Nov2026.xlsx,6
+2026-11-03,E1752,Hiro Patel,Marketing,CC-270,Travel,Taxi to airport,163.14,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,7
+2026-11-08,E1744,Tara Mensah,Marketing,CC-270,Training,Online course,778.22,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,8
+2026-11-16,E1715,Nico Novak,Marketing,CC-270,Software,SaaS subscription,187.62,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,9
+2026-11-28,E1702,Carla Mensah,Marketing,CC-270,Office Supplies,Printer paper and toner,45.81,,,Marketing_expenses_Nov2026.xlsx,10
+2026-11-14,E1729,Grace Moreau,Marketing,CC-270,Client Entertainment,Client dinner,83.83,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,11
+2026-11-15,E1702,Carla Mensah,Marketing,CC-270,Office Supplies,Desk supplies,38.45,,,Marketing_expenses_Nov2026.xlsx,13
+2026-11-19,E1708,Quinn Walsh,Marketing,CC-270,Client Entertainment,Client event tickets,156.75,,,Marketing_expenses_Nov2026.xlsx,14
+2026-11-08,E1752,Hiro Patel,Marketing,CC-270,Office Supplies,Printer paper and toner,245.06,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,15
+2026-11-07,E1729,Grace Moreau,Marketing,CC-270,Office Supplies,Desk supplies,24.97,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,16
+2026-11-15,E1715,Nico Novak,Marketing,CC-270,Meals,Working lunch,37.09,,,Marketing_expenses_Nov2026.xlsx,17
+2026-11-10,E1702,Carla Mensah,Marketing,CC-270,Meals,Team lunch,80.42,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,18
+2026-11-01,E1729,Grace Moreau,Marketing,CC-270,Meals,Dinner while traveling,30.64,,,Marketing_expenses_Nov2026.xlsx,19
+2026-11-02,E1723,Hiro Moreau,Marketing,CC-270,Travel,Flight to client site,298.64,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,20
+2026-11-05,E1723,Hiro Moreau,Marketing,CC-270,Training,Online course,669.52,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,21
+2026-11-11,E1729,Grace Moreau,Marketing,CC-270,Training,Conference ticket,245.77,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,22
+2026-11-29,E1729,Grace Moreau,Marketing,CC-270,Training,Certification exam,632.02,,,Marketing_expenses_Nov2026.xlsx,23
+2026-11-13,E1744,Tara Mensah,Marketing,CC-270,Travel,"Mileage, site visit",217.31,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,24
+2026-11-09,E1708,Quinn Walsh,Marketing,CC-270,Travel,Train fare,256.26,,,Marketing_expenses_Nov2026.xlsx,25
+2026-11-28,E1715,Nico Novak,Marketing,CC-270,Client Entertainment,Client event tickets,315.01,,,Marketing_expenses_Nov2026.xlsx,26
+2026-11-16,E1715,Nico Novak,Marketing,CC-270,Software,Plugin license,568.91,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,27
+2026-11-29,E1723,Hiro Moreau,Marketing,CC-270,Meals,Team lunch,32.8,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,28
+2026-11-14,E1708,Quinn Walsh,Marketing,CC-270,Software,Plugin license,495.87,,,Marketing_expenses_Nov2026.xlsx,29
+2026-11-02,E1702,Carla Mensah,Marketing,CC-270,Meals,Working lunch,65.51,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,30
+2026-11-21,E1702,Carla Mensah,Marketing,CC-270,Client Entertainment,Client event tickets,286.86,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,31
+2026-11-10,E1715,Nico Novak,Marketing,CC-270,Office Supplies,Printer paper and toner,97.01,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,32
+2026-11-26,E1702,Carla Mensah,Marketing,CC-270,Meals,Working lunch,37.1,,,Marketing_expenses_Nov2026.xlsx,33
+2026-11-21,E1737,Carla Silva,Marketing,CC-270,Training,Conference ticket,1000.78,,,Marketing_expenses_Nov2026.xlsx,34
+2026-11-01,E1752,Hiro Patel,Marketing,CC-270,Travel,"Mileage, site visit",882.38,,,Marketing_expenses_Nov2026.xlsx,35
+2026-11-13,E1744,Tara Mensah,Marketing,CC-270,Lodging,"Hotel, conference",256.9,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,36
+2026-11-11,E1729,Grace Moreau,Marketing,CC-270,Office Supplies,Notebooks,31.28,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,37
+2026-11-24,E1732,Vik Kim,Marketing,CC-270,Office Supplies,Notebooks,68.45,,,Marketing_expenses_Nov2026.xlsx,38
+2026-11-26,E1737,Carla Silva,Marketing,CC-270,Equipment,Monitor,1967.46,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,39
+2026-11-17,E1732,Vik Kim,Marketing,CC-270,Software,Annual license,259.3,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,40
+2026-11-03,E1708,Quinn Walsh,Marketing,CC-270,Software,Annual license,511.58,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,41
+2026-11-24,E1706,Vik Lindqvist,Marketing,CC-270,Office Supplies,Notebooks,26.15,,,Marketing_expenses_Nov2026.xlsx,42
+2026-11-11,E1715,Nico Novak,Marketing,CC-270,Equipment,Monitor,467.61,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,43
+2026-11-01,E1702,Carla Mensah,Marketing,CC-270,Client Entertainment,Client event tickets,129.55,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,44
+2026-11-23,E1737,Carla Silva,Marketing,CC-270,Equipment,Headset,994.77,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,45
+2026-11-01,E1718,Jon Walsh,Marketing,CC-270,Travel,Taxi to airport,233.9,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,46
+2026-11-26,E1737,Carla Silva,Marketing,CC-270,Training,Certification exam,485.87,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,47
+2026-11-28,E1723,Hiro Moreau,Marketing,CC-270,Software,SaaS subscription,150.04,Carla Mensah,,Marketing_expenses_Nov2026.xlsx,48
+2026-11-20,E1729,Grace Moreau,Marketing,CC-270,Client Entertainment,Client dinner,306.65,,,Marketing_expenses_Nov2026.xlsx,49
+2026-11-09,E1732,Vik Kim,Marketing,CC-270,Equipment,Monitor,704.95,,,Marketing_expenses_Nov2026_v2.xlsx,50
+2026-11-04,E1718,Jon Walsh,Marketing,CC-270,Office Supplies,Desk supplies,96.71,Carla Mensah,,Marketing_expenses_Nov2026_v2.xlsx,51
+2026-11-16,E1729,Grace Moreau,Marketing,CC-270,Meals,Working lunch,36.98,Carla Mensah,,Marketing_expenses_Nov2026_v2.xlsx,52
+2026-11-17,E1718,Jon Walsh,Marketing,CC-270,Training,Conference ticket,1043.21,Carla Mensah,,Marketing_expenses_Nov2026_v2.xlsx,53
+2026-11-11,E1997,Vik Lindqvist,Customer Success,CC-330,Travel,"Mileage, site visit",982.16,,,Operations_expenses_Nov2026.xlsx,6
+2026-11-23,E2035,Yara Larsen,Operations,CC-350,Office Supplies,Notebooks,149.33,Yara Larsen,,Operations_expenses_Nov2026.xlsx,7
+2026-11-07,E2037,Vik Novak,Operations,CC-350,Meals,Dinner while traveling,100.24,Yara Larsen,,Operations_expenses_Nov2026.xlsx,8
+2026-11-30,E2042,Carla Fischer,Operations,CC-350,Software,Plugin license,9623.91,Yara Larsen,,Operations_expenses_Nov2026.xlsx,9
+2026-11-24,E2090,Wen Kim,Operations,CC-350,Software,SaaS subscription,64.91,Yara Larsen,,Operations_expenses_Nov2026.xlsx,10
+2026-11-29,E2035,Yara Larsen,Operations,CC-350,Training,Certification exam,7714.3,Yara Larsen,,Operations_expenses_Nov2026.xlsx,11
+2026-11-17,E2035,Yara Larsen,Operations,CC-350,Office Supplies,Notebooks,58.01,Yara Larsen,,Operations_expenses_Nov2026.xlsx,13
+2026-11-03,E2070,Nico Rossi,Operations,CC-350,Lodging,"Hotel, conference",369.2,,,Operations_expenses_Nov2026.xlsx,14
+2026-11-06,E2088,Ben Fischer,Operations,CC-350,Training,Conference ticket,407.46,,,Operations_expenses_Nov2026.xlsx,15
+2026-11-23,E2052,Femi Walsh,Operations,CC-350,Lodging,Accommodation,390.66,,,Operations_expenses_Nov2026.xlsx,16
+2026-11-12,E2090,Wen Kim,Operations,CC-350,Equipment,Docking station,732.04,Yara Larsen,,Operations_expenses_Nov2026.xlsx,17
+2026-11-22,E2088,Ben Fischer,Operations,CC-350,Training,Online course,386.29,Yara Larsen,,Operations_expenses_Nov2026.xlsx,18
+2026-11-14,E2080,Isla Mensah,Operations,CC-350,Travel,Flight to client site,419.05,Yara Larsen,,Operations_expenses_Nov2026.xlsx,20
+2026-11-21,E2039,Grace Lindqvist,Operations,CC-350,Training,Certification exam,1180.66,Yara Larsen,,Operations_expenses_Nov2026.xlsx,21
+2026-11-21,E2088,Ben Fischer,Operations,CC-350,Lodging,Accommodation,761.56,Yara Larsen,,Operations_expenses_Nov2026.xlsx,22
+2026-11-14,E2080,Isla Mensah,Operations,CC-350,Lodging,"Hotel, conference",158.38,,,Operations_expenses_Nov2026.xlsx,23
+2026-11-26,E2060,Uma Moreau,Operations,CC-350,Equipment,Docking station,2259.24,Yara Larsen,,Operations_expenses_Nov2026.xlsx,24
+2026-11-27,E2090,Wen Kim,Operations,CC-350,Travel,"Mileage, site visit",1130.99,Yara Larsen,,Operations_expenses_Nov2026.xlsx,25
+2026-11-12,E2042,Carla Fischer,Operations,CC-350,Client Entertainment,Client event tickets,74.22,Yara Larsen,,Operations_expenses_Nov2026.xlsx,26
+2026-11-26,E2039,Grace Lindqvist,Operations,CC-350,Equipment,Laptop,406.55,,,Operations_expenses_Nov2026.xlsx,27
+2026-11-24,E2050,Zane Rossi,Operations,CC-350,Meals,Team lunch,94.43,Yara Larsen,,Operations_expenses_Nov2026.xlsx,28
+2026-11-24,E2050,Zane Rossi,Operations,CC-350,Software,SaaS subscription,315.8,Yara Larsen,,Operations_expenses_Nov2026.xlsx,30
+2026-11-22,E2066,Maya Haddad,Operations,CC-350,Lodging,"Hotel, conference",200.03,Yara Larsen,,Operations_expenses_Nov2026.xlsx,31
+2026-11-05,E2042,Carla Fischer,Operations,CC-350,Training,Conference ticket,764.74,,,Operations_expenses_Nov2026.xlsx,32
+2026-11-12,E2037,Vik Novak,Operations,CC-350,Software,SaaS subscription,245.42,,,Operations_expenses_Nov2026.xlsx,33
+2026-11-27,E2052,Femi Walsh,Operations,CC-350,Office Supplies,Printer paper and toner,87.8,,,Operations_expenses_Nov2026.xlsx,34
+2026-11-11,E2035,Yara Larsen,Operations,CC-350,Meals,Working lunch,40.88,Yara Larsen,,Operations_expenses_Nov2026.xlsx,35
+2026-11-10,E2090,Wen Kim,Operations,CC-350,Travel,Flight to client site,1127.15,Yara Larsen,,Operations_expenses_Nov2026.xlsx,36
+2026-11-22,E2088,Ben Fischer,Operations,CC-350,Travel,Flight to client site,239.6,Yara Larsen,,Operations_expenses_Nov2026.xlsx,37
+2026-11-05,E2077,Ben Larsen,Operations,CC-350,Meals,Team lunch,35.53,,,Operations_expenses_Nov2026.xlsx,38
+2026-11-22,E2088,Ben Fischer,Operations,CC-350,Training,Certification exam,201.51,,,Operations_expenses_Nov2026.xlsx,39
+2026-11-16,E2039,Grace Lindqvist,Operations,CC-350,Training,Certification exam,205.24,Yara Larsen,,Operations_expenses_Nov2026.xlsx,40
+2026-11-07,E2050,Zane Rossi,Operations,CC-350,Client Entertainment,Client event tickets,396.55,Yara Larsen,,Operations_expenses_Nov2026.xlsx,42
+2026-11-07,E2060,Uma Moreau,Operations,CC-350,Software,Plugin license,247.73,,,Operations_expenses_Nov2026.xlsx,43
+2026-11-05,E2080,Isla Mensah,Operations,CC-350,Travel,Taxi to airport,399.03,Yara Larsen,,Operations_expenses_Nov2026.xlsx,44
+2026-11-07,E2080,Isla Mensah,Operations,CC-350,Equipment,Laptop,1571.08,Yara Larsen,,Operations_expenses_Nov2026.xlsx,45
+2026-11-21,E2090,Wen Kim,Operations,CC-350,Training,Certification exam,574.51,,,Operations_expenses_Nov2026.xlsx,46
+2026-11-02,E2052,Femi Walsh,Operations,CC-350,Equipment,Laptop,237.97,Yara Larsen,,Operations_expenses_Nov2026.xlsx,47
+2026-11-06,E2037,Vik Novak,Operations,CC-350,Training,Certification exam,694.34,Yara Larsen,,Operations_expenses_Nov2026.xlsx,48
+2026-11-14,E2066,Maya Haddad,Operations,CC-350,Travel,"Mileage, site visit",316.34,Yara Larsen,,Operations_expenses_Nov2026.xlsx,50
+2026-11-30,E2077,Ben Larsen,Operations,CC-350,Office Supplies,Desk supplies,117.87,Yara Larsen,,Operations_expenses_Nov2026.xlsx,51
+2026-11-03,E2066,Maya Haddad,Operations,CC-350,Training,Certification exam,757.43,Yara Larsen,,Operations_expenses_Nov2026.xlsx,52
+2026-11-16,E1917,Uma Novak,Partnerships,CC-320,Office Supplies,Desk supplies,42.65,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,5
+2026-11-22,E1899,Ana Larsen,Partnerships,CC-320,Training,Conference ticket,679.04,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,6
+2026-11-24,E1952,Sam Adeyemi,Partnerships,CC-320,Client Entertainment,Client dinner,180.93,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,8
+2026-11-29,E1929,Carla Walsh,Partnerships,CC-320,Equipment,Laptop,82.81,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,9
+2026-11-05,E1929,Carla Walsh,Partnerships,CC-320,Lodging,Accommodation,736.95,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,10
+2026-11-10,E1944,Yara Haddad,Partnerships,CC-320,Equipment,Laptop,2011.83,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,11
+2026-11-08,E1925,Grace Lindqvist,Partnerships,CC-320,Equipment,Laptop,1231.26,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,12
+2026-11-26,E1937,Carla Lindqvist,Partnerships,CC-320,Meals,Team lunch,36.69,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,13
+2026-11-16,E1961,Femi Cruz,Partnerships,CC-320,Training,Online course,332.87,,,Partnerships_expenses_Nov2026.xlsx,14
+2026-11-29,E1939,Elena Fischer,Partnerships,CC-320,Travel,Train fare,104.07,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,15
+2026-11-05,E1939,Elena Fischer,Partnerships,CC-320,Travel,Flight to client site,6537.21,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,16
+2026-11-01,E1917,Uma Novak,Partnerships,CC-320,Training,Conference ticket,938.87,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,17
+2026-11-16,E1952,Sam Adeyemi,Partnerships,CC-320,Training,Conference ticket,332.0,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,18
+2026-11-11,E1897,Jon Larsen,Partnerships,CC-320,Travel,Train fare,421.76,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,19
+2026-11-18,E1971,Luis Ibrahim,Customer Success,CC-320,Office Supplies,Desk supplies,113.54,Jon Larsen,W01,Partnerships_expenses_Nov2026.xlsx,20
+2026-11-03,E1917,Uma Novak,Partnerships,CC-320,Equipment,Monitor,1618.76,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,21
+2026-11-21,E1917,Uma Novak,Partnerships,CC-320,Lodging,"Hotel, 2 nights",207.47,,,Partnerships_expenses_Nov2026.xlsx,22
+2026-11-16,E1937,Carla Lindqvist,Partnerships,CC-320,Travel,Flight to client site,1072.53,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,23
+2026-11-03,E1954,Luis Rossi,Partnerships,CC-320,Training,Online course,551.12,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,24
+2026-11-03,E1897,Jon Larsen,Partnerships,CC-320,Client Entertainment,Client dinner,169.77,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,25
+2026-11-22,E1907,Zane Lindqvist,Partnerships,CC-320,Meals,Team lunch,51.61,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,26
+2026-11-20,E1907,Zane Lindqvist,Partnerships,CC-320,Meals,Working lunch,48.2,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,27
+2026-11-28,E1907,Zane Lindqvist,Partnerships,CC-320,Equipment,Laptop,1816.43,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,29
+2026-11-03,E1925,Grace Lindqvist,Partnerships,CC-320,Client Entertainment,Client dinner,290.63,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,30
+2026-11-10,E1939,Elena Fischer,Partnerships,CC-320,Equipment,Docking station,225.47,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,31
+2026-11-14,E1929,Carla Walsh,Partnerships,CC-320,Office Supplies,Notebooks,54.56,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,32
+2026-11-25,E1937,Carla Lindqvist,Partnerships,CC-320,Lodging,"Hotel, conference",470.5,,,Partnerships_expenses_Nov2026.xlsx,33
+2026-11-08,E1907,Zane Lindqvist,Partnerships,CC-320,Office Supplies,Desk supplies,110.18,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,34
+2026-11-24,E1907,Zane Lindqvist,Partnerships,CC-320,Meals,Working lunch,30.71,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,35
+2026-11-25,E1937,Carla Lindqvist,Partnerships,CC-320,Equipment,Headset,1121.94,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,36
+2026-11-16,E1917,Uma Novak,Partnerships,CC-320,Lodging,Accommodation,255.56,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,37
+2026-11-21,E1925,Grace Lindqvist,Partnerships,CC-320,Training,Conference ticket,509.22,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,38
+2026-11-12,E1925,Grace Lindqvist,Partnerships,CC-320,Equipment,Laptop,1929.33,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,39
+2026-11-30,E1899,Ana Larsen,Partnerships,CC-320,Office Supplies,Desk supplies,57.8,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,40
+2026-11-29,E1939,Elena Fischer,Partnerships,CC-320,Software,Annual license,319.2,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,41
+2026-11-08,E1897,Jon Larsen,Partnerships,CC-320,Training,Online course,562.36,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,42
+2026-11-19,E1954,Luis Rossi,Partnerships,CC-320,Lodging,"Hotel, 2 nights",488.96,,,Partnerships_expenses_Nov2026.xlsx,43
+2026-11-26,E1897,Jon Larsen,Partnerships,CC-320,Software,SaaS subscription,458.37,,,Partnerships_expenses_Nov2026.xlsx,44
+2026-11-13,E1899,Ana Larsen,Partnerships,CC-320,Client Entertainment,Client dinner,299.88,,,Partnerships_expenses_Nov2026.xlsx,45
+2026-11-29,E1952,Sam Adeyemi,Partnerships,CC-320,Training,Conference ticket,386.45,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,47
+2026-11-01,E1925,Grace Lindqvist,Partnerships,CC-320,Training,Certification exam,302.79,,,Partnerships_expenses_Nov2026.xlsx,48
+2026-11-08,E1952,Sam Adeyemi,Partnerships,CC-320,Office Supplies,Notebooks,41.27,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,49
+2026-11-18,E1909,Isla Ibrahim,Partnerships,CC-320,Meals,Dinner while traveling,66.44,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,50
+2026-11-10,E1909,Isla Ibrahim,Partnerships,CC-320,Training,Conference ticket,1475.0,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,51
+2026-11-16,E1929,Carla Walsh,Partnerships,CC-320,Travel,Train fare,1720.09,Jon Larsen,,Partnerships_expenses_Nov2026.xlsx,52
+2026-11-18,E1122,Maya Costa,Payroll,CC-130,Equipment,Docking station,9455.8,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,4
+2026-11-21,E1116,Grace Fischer,Payroll,CC-130,Meals,Team lunch,49.23,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,5
+2026-11-14,E1114,Rosa Costa,Payroll,CC-130,Software,SaaS subscription,3046.83,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,6
+2026-11-30,E1115,Sam Kim,Payroll,CC-130,Training,Online course,1929.77,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,7
+2026-11-14,E1115,Sam Kim,Payroll,CC-130,Office Supplies,Printer paper and toner,148.81,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,9
+2026-11-12,E1102,Dev Fischer,Payroll,CC-130,Lodging,Accommodation,662.07,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,10
+2026-11-29,E1089,Wen Moreau,Payroll,CC-130,Client Entertainment,Client dinner,129.95,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,11
+2026-11-30,E1095,Jon Kim,Payroll,CC-130,Software,Annual license,771.02,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,12
+2026-11-30,E1116,Grace Fischer,Payroll,CC-130,Client Entertainment,Client event tickets,360.34,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,13
+2026-11-21,E1089,Wen Moreau,Payroll,CC-130,Training,Certification exam,994.33,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,14
+2026-11-14,E1102,Dev Fischer,Payroll,CC-130,Travel,Train fare,338.47,,,Payroll_expenses_Nov2026.xlsx,15
+2026-11-08,E1114,Rosa Costa,Payroll,CC-130,Training,Online course,367.85,,,Payroll_expenses_Nov2026.xlsx,16
+2026-11-03,E1107,Maya Rossi,Payroll,CC-130,Client Entertainment,Client dinner,613.47,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,17
+2026-11-21,E1102,Dev Fischer,Payroll,CC-130,Training,Online course,4156.94,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,18
+2026-11-12,E1135,Omar Lindqvist,Payroll,CC-130,Training,Conference ticket,230.14,,,Payroll_expenses_Nov2026.xlsx,19
+2026-11-17,E1089,Wen Moreau,Payroll,CC-130,Office Supplies,Notebooks,63.44,,,Payroll_expenses_Nov2026.xlsx,20
+2026-11-04,E1135,Omar Lindqvist,Payroll,CC-130,Training,Online course,1647.38,,,Payroll_expenses_Nov2026.xlsx,21
+2026-11-18,E1105,Zane Adeyemi,Payroll,CC-130,Equipment,Docking station,397.82,,,Payroll_expenses_Nov2026.xlsx,23
+2026-11-19,E1105,Zane Adeyemi,Payroll,CC-130,Meals,Working lunch,5962.3,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,24
+2026-11-30,E1116,Grace Fischer,Payroll,CC-130,Office Supplies,Desk supplies,31.81,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,25
+2026-11-10,E1089,Wen Moreau,Payroll,CC-130,Office Supplies,Notebooks,45.38,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,26
+2026-11-29,E1135,Omar Lindqvist,Payroll,CC-130,Software,SaaS subscription,399.35,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,27
+2026-11-21,E1102,Dev Fischer,Payroll,CC-130,Client Entertainment,Client dinner,93.42,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,28
+2026-11-11,E1105,Zane Adeyemi,Payroll,CC-130,Software,Annual license,92.08,,,Payroll_expenses_Nov2026.xlsx,29
+2026-11-19,E1114,Rosa Costa,Payroll,CC-130,Lodging,Accommodation,390.38,,,Payroll_expenses_Nov2026.xlsx,30
+2026-11-25,E1107,Maya Rossi,Payroll,CC-130,Lodging,Accommodation,609.13,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,31
+2026-11-19,E1116,Grace Fischer,Payroll,CC-130,Client Entertainment,Client event tickets,65.95,,,Payroll_expenses_Nov2026.xlsx,32
+2026-11-14,E1089,Wen Moreau,Payroll,CC-130,Software,SaaS subscription,160.54,,,Payroll_expenses_Nov2026.xlsx,33
+2026-11-29,E1116,Grace Fischer,Payroll,CC-130,Software,Plugin license,441.37,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,35
+2026-11-10,E1107,Maya Rossi,Payroll,CC-130,Travel,"Mileage, site visit",6610.09,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,37
+2026-11-16,E1135,Omar Lindqvist,Payroll,CC-130,Travel,Flight to client site,359.83,,,Payroll_expenses_Nov2026.xlsx,38
+2026-11-16,E1116,Grace Fischer,Payroll,CC-130,Client Entertainment,Client dinner,145.09,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,39
+2026-11-04,E1089,Wen Moreau,Payroll,CC-130,Office Supplies,Notebooks,42.57,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,40
+2026-11-12,E1114,Rosa Costa,Payroll,CC-130,Equipment,Monitor,2778.67,,,Payroll_expenses_Nov2026.xlsx,42
+2026-11-21,E1102,Dev Fischer,Payroll,CC-130,Equipment,Docking station,1771.93,Wen Moreau,,Payroll_expenses_Nov2026.xlsx,43
+2026-11-23,E1102,Dev Fischer,Payroll,CC-130,Office Supplies,Notebooks,14.57,,,Payroll_expenses_Nov2026.xlsx,44
+2026-11-10,E1174,Zane Nguyen,Procurement,CC-140,Meals,Working lunch,48.78,Femi Patel,,Procurement - November Expenses - Sheet1.csv,2
+2026-11-12,E1161,Quinn Nguyen,Procurement,CC-140,Client Entertainment,Client event tickets,233.8,,,Procurement - November Expenses - Sheet1.csv,3
+2026-11-09,E1147,Omar Nguyen,Procurement,CC-140,Client Entertainment,Client dinner,346.67,Femi Patel,,Procurement - November Expenses - Sheet1.csv,4
+2026-11-10,E1147,Omar Nguyen,Procurement,CC-140,Client Entertainment,Client dinner,8493.55,Femi Patel,,Procurement - November Expenses - Sheet1.csv,5
+2026-11-10,E1170,Uma Okafor,Procurement,CC-140,Lodging,"Hotel, conference",649.32,Femi Patel,,Procurement - November Expenses - Sheet1.csv,6
+2026-11-26,E1147,Omar Nguyen,Procurement,CC-140,Equipment,Monitor,515.83,,,Procurement - November Expenses - Sheet1.csv,7
+2026-11-07,E1174,Zane Nguyen,Procurement,CC-140,Training,Online course,317.72,Femi Patel,,Procurement - November Expenses - Sheet1.csv,8
+2026-11-18,E1163,Omar Haddad,Procurement,CC-140,Training,Conference ticket,1412.12,Femi Patel,,Procurement - November Expenses - Sheet1.csv,9
+2026-11-06,E1139,Femi Patel,Procurement,CC-140,Training,Certification exam,246.68,,,Procurement - November Expenses - Sheet1.csv,10
+2026-11-01,E1147,Omar Nguyen,Procurement,CC-140,Software,Annual license,94.87,,,Procurement - November Expenses - Sheet1.csv,11
+2026-11-14,E1170,Uma Okafor,Procurement,CC-140,Travel,Flight to client site,511.31,Femi Patel,,Procurement - November Expenses - Sheet1.csv,12
+2026-11-12,E1161,Quinn Nguyen,Procurement,CC-140,Training,Online course,300.42,,,Procurement - November Expenses - Sheet1.csv,13
+2026-11-24,E1170,Uma Okafor,Procurement,CC-140,Office Supplies,Printer paper and toner,134.24,Femi Patel,,Procurement - November Expenses - Sheet1.csv,14
+2026-11-29,E1161,Quinn Nguyen,Procurement,CC-140,Meals,Working lunch,83.49,Femi Patel,,Procurement - November Expenses - Sheet1.csv,15
+2026-11-22,E1161,Quinn Nguyen,Procurement,CC-140,Equipment,Docking station,317.81,Femi Patel,,Procurement - November Expenses - Sheet1.csv,17
+2026-11-05,E1139,Femi Patel,Procurement,CC-140,Meals,Working lunch,22.14,,,Procurement - November Expenses - Sheet1.csv,18
+2026-11-08,E1151,Omar Haddad,Procurement,CC-140,Travel,"Mileage, site visit",190.89,,,Procurement - November Expenses - Sheet1.csv,19
+2026-11-22,E1151,Omar Haddad,Procurement,CC-140,Equipment,Laptop,2229.82,,,Procurement - November Expenses - Sheet1.csv,20
+2026-11-15,E1147,Omar Nguyen,Procurement,CC-140,Equipment,Docking station,1197.11,Femi Patel,,Procurement - November Expenses - Sheet1.csv,21
+2026-11-19,E1151,Omar Haddad,Procurement,CC-140,Training,Certification exam,837.08,,,Procurement - November Expenses - Sheet1.csv,22
+2026-11-29,E1147,Omar Nguyen,Procurement,CC-140,Travel,Taxi to airport,240.28,Femi Patel,,Procurement - November Expenses - Sheet1.csv,23
+2026-11-25,E1174,Zane Nguyen,Procurement,CC-140,Office Supplies,Printer paper and toner,25.4,,,Procurement - November Expenses - Sheet1.csv,25
+2026-11-25,E1170,Uma Okafor,Procurement,CC-140,Meals,Dinner while traveling,22.13,Femi Patel,,Procurement - November Expenses - Sheet1.csv,26
+2026-11-10,E1156,Luis Costa,Procurement,CC-140,Travel,Train fare,1324.1,Femi Patel,,Procurement - November Expenses - Sheet1.csv,27
+2026-11-18,E1147,Omar Nguyen,Procurement,CC-140,Office Supplies,Desk supplies,131.78,Femi Patel,,Procurement - November Expenses - Sheet1.csv,28
+2026-11-17,E1174,Zane Nguyen,Procurement,CC-140,Office Supplies,Notebooks,79.26,Femi Patel,,Procurement - November Expenses - Sheet1.csv,29
+2026-11-21,E1139,Femi Patel,Procurement,CC-140,Training,Conference ticket,2190.65,,,Procurement - November Expenses - Sheet1.csv,30
+2026-11-19,E1139,Femi Patel,Procurement,CC-140,Equipment,Docking station,720.82,,,Procurement - November Expenses - Sheet1.csv,31
+2026-11-28,E1151,Omar Haddad,Procurement,CC-140,Office Supplies,Desk supplies,96.0,Femi Patel,,Procurement - November Expenses - Sheet1.csv,33
+2026-11-23,E1166,Femi Okafor,Procurement,CC-140,Lodging,Accommodation,251.99,,,Procurement - November Expenses - Sheet1.csv,34
+2026-11-27,E1151,Omar Haddad,Procurement,CC-140,Training,Conference ticket,649.4,Femi Patel,,Procurement - November Expenses - Sheet1.csv,37
+2026-11-10,E1166,Femi Okafor,Procurement,CC-140,Office Supplies,Printer paper and toner,76.19,Femi Patel,,Procurement - November Expenses - Sheet1.csv,38
+2026-11-23,E1174,Zane Nguyen,Procurement,CC-140,Lodging,"Hotel, conference",309.47,Femi Patel,,Procurement - November Expenses - Sheet1.csv,39
+2026-11-10,E1166,Femi Okafor,Procurement,CC-140,Travel,Flight to client site,2192.47,,,Procurement - November Expenses - Sheet1.csv,40
+2026-11-27,E1170,Uma Okafor,Procurement,CC-140,Equipment,Monitor,884.77,Femi Patel,,Procurement - November Expenses - Sheet1.csv,41
+2026-11-24,E1156,Luis Costa,Procurement,CC-140,Meals,Working lunch,133.88,Femi Patel,,Procurement - November Expenses - Sheet1.csv,42
+2026-11-21,E1170,Uma Okafor,Procurement,CC-140,Travel,"Mileage, site visit",288.08,Femi Patel,,Procurement - November Expenses - Sheet1.csv,43
+2026-11-05,E1170,Uma Okafor,Procurement,CC-140,Lodging,"Hotel, 2 nights",298.28,,,Procurement - November Expenses - Sheet1.csv,44
+2026-11-18,E1170,Uma Okafor,Procurement,CC-140,Office Supplies,Printer paper and toner,55.32,,,Procurement - November Expenses - Sheet1.csv,45
+2026-11-05,E1139,Femi Patel,Procurement,CC-140,Equipment,Headset,353.1,Femi Patel,,Procurement - November Expenses - Sheet1.csv,46
+2026-11-09,E1163,Omar Haddad,Procurement,CC-140,Client Entertainment,Client event tickets,74.14,Femi Patel,,Procurement - November Expenses - Sheet1.csv,47
+2026-11-23,E1147,Omar Nguyen,Procurement,CC-140,Lodging,"Hotel, conference",772.4,Femi Patel,,Procurement - November Expenses - Sheet1.csv,48
+2026-11-29,E1156,Luis Costa,Procurement,CC-140,Lodging,"Hotel, conference",232.73,Femi Patel,,Procurement - November Expenses - Sheet1.csv,49
+2026-11-18,E1163,Omar Haddad,Procurement,CC-140,Software,SaaS subscription,50.04,Femi Patel,,Procurement - November Expenses - Sheet1.csv,50
+2026-11-24,E1143,Uma Haddad,Procurement,CC-140,Equipment,Monitor,1871.13,,,Procurement - November Expenses - Sheet1.csv,51
+2026-11-09,E1623,Hiro Lindqvist,Product,CC-250,Equipment,,1099.87,Hiro Silva,,Product - November Expenses - Sheet1.csv,6
+2026-11-05,E1623,Hiro Lindqvist,Product,CC-250,Client Entertainment,,85.41,,,Product - November Expenses - Sheet1.csv,7
+2026-11-19,E1616,Vik Haddad,Product,CC-250,Software,,158.31,Hiro Silva,,Product - November Expenses - Sheet1.csv,9
+2026-11-28,E1638,Maya Patel,Product,CC-250,Training,,684.82,Hiro Silva,,Product - November Expenses - Sheet1.csv,10
+2026-11-08,E1623,Hiro Lindqvist,Product,CC-250,Training,,1034.22,,,Product - November Expenses - Sheet1.csv,11
+2026-11-20,E1638,Maya Patel,Product,CC-250,Software,,639.24,Hiro Silva,,Product - November Expenses - Sheet1.csv,12
+2026-11-08,E1649,Grace Costa,Product,CC-250,Equipment,,1307.38,Hiro Silva,,Product - November Expenses - Sheet1.csv,13
+2026-11-09,E1630,Tara Larsen,Product,CC-250,Meals,,33.45,Hiro Silva,,Product - November Expenses - Sheet1.csv,14
+2026-11-10,E1643,Omar Novak,Product,CC-250,Meals,,18.49,Hiro Silva,,Product - November Expenses - Sheet1.csv,15
+2026-11-24,E1649,Grace Costa,Product,CC-250,Training,,563.21,Hiro Silva,,Product - November Expenses - Sheet1.csv,16
+2026-11-03,E1610,Hiro Silva,Product,CC-250,Equipment,,3030.86,,,Product - November Expenses - Sheet1.csv,17
+2026-11-03,E1630,Tara Larsen,Product,CC-250,Office Supplies,,47.71,,,Product - November Expenses - Sheet1.csv,18
+2026-11-18,E1623,Hiro Lindqvist,Product,CC-250,Training,,850.46,Hiro Silva,,Product - November Expenses - Sheet1.csv,19
+2026-11-26,E1649,Grace Costa,Product,CC-250,Training,,504.43,Hiro Silva,,Product - November Expenses - Sheet1.csv,20
+2026-11-24,E1630,Tara Larsen,Product,CC-250,Training,,1198.3,Hiro Silva,,Product - November Expenses - Sheet1.csv,21
+2026-11-04,E1616,Vik Haddad,Product,CC-250,Equipment,,102.93,,,Product - November Expenses - Sheet1.csv,22
+2026-11-14,E1630,Tara Larsen,Product,CC-250,Training,,874.55,Hiro Silva,,Product - November Expenses - Sheet1.csv,23
+2026-11-21,E1638,Maya Patel,Product,CC-250,Client Entertainment,,366.23,Hiro Silva,,Product - November Expenses - Sheet1.csv,24
+2026-11-16,E1623,Hiro Lindqvist,Product,CC-250,Software,,117.39,Hiro Silva,,Product - November Expenses - Sheet1.csv,25
+2026-11-26,E1623,Hiro Lindqvist,Product,CC-250,Training,,354.71,Hiro Silva,,Product - November Expenses - Sheet1.csv,26
+2026-11-17,E1649,Grace Costa,Product,CC-250,Travel,,1033.6,Hiro Silva,,Product - November Expenses - Sheet1.csv,27
+2026-11-02,E1638,Maya Patel,Product,CC-250,Office Supplies,,56.32,Hiro Silva,,Product - November Expenses - Sheet1.csv,28
+2026-11-11,E1638,Maya Patel,Product,CC-250,Equipment,,2651.81,Hiro Silva,,Product - November Expenses - Sheet1.csv,29
+2026-11-06,E1638,Maya Patel,Product,CC-250,Travel,,579.14,,,Product - November Expenses - Sheet1.csv,30
+2026-11-05,E1616,Vik Haddad,Product,CC-250,Travel,,756.99,Hiro Silva,,Product - November Expenses - Sheet1.csv,31
+2026-11-08,E1649,Grace Costa,Product,CC-250,Lodging,,242.04,Hiro Silva,,Product - November Expenses - Sheet1.csv,32
+2026-11-13,E1610,Hiro Silva,Product,CC-250,Office Supplies,,124.21,Hiro Silva,,Product - November Expenses - Sheet1.csv,33
+2026-11-10,E1638,Maya Patel,Product,CC-250,Meals,,74.95,Hiro Silva,,Product - November Expenses - Sheet1.csv,34
+2026-11-14,E1623,Hiro Lindqvist,Product,CC-250,Training,,828.75,Hiro Silva,,Product - November Expenses - Sheet1.csv,35
+2026-11-26,E1616,Vik Haddad,Product,CC-250,Travel,,1625.07,,,Product - November Expenses - Sheet1.csv,36
+2026-11-04,E1610,Hiro Silva,Product,CC-250,Equipment,,343.75,Hiro Silva,,Product - November Expenses - Sheet1.csv,37
+2026-11-16,E1643,Omar Novak,Product,CC-250,Equipment,,290.31,Hiro Silva,,Product - November Expenses - Sheet1.csv,38
+2026-11-26,E1638,Maya Patel,Product,CC-250,Meals,,117.59,,,Product - November Expenses - Sheet1.csv,39
+2026-11-16,E1649,Grace Costa,Product,CC-250,Lodging,,459.65,,,Product - November Expenses - Sheet1.csv,40
+2026-11-19,E1638,Maya Patel,Product,CC-250,Travel,,362.63,Hiro Silva,,Product - November Expenses - Sheet1.csv,41
+2026-11-14,E2216,Tara Reyes,Quality,CC-380,Software,SaaS subscription,126.77,,,Quality_expenses_Nov2026.xlsx,2
+2026-11-09,E2196,Uma Ibrahim,Quality,CC-380,Software,Annual license,689.72,,,Quality_expenses_Nov2026.xlsx,3
+2026-11-02,E2199,Luis Walsh,Quality,CC-380,Training,Certification exam,1300.37,,,Quality_expenses_Nov2026.xlsx,4
+2026-11-17,E2216,Tara Reyes,Quality,CC-380,Travel,Flight to client site,237.62,,,Quality_expenses_Nov2026.xlsx,5
+2026-11-24,E2210,Ben Ibrahim,Quality,CC-380,Travel,Flight to client site,128.09,,,Quality_expenses_Nov2026.xlsx,6
+2026-11-20,E2194,Ana Walsh,Quality,CC-380,Client Entertainment,Client event tickets,95.67,,,Quality_expenses_Nov2026.xlsx,7
+2026-11-12,E2203,Femi Reyes,Quality,CC-380,Training,Certification exam,613.38,,,Quality_expenses_Nov2026.xlsx,8
+2026-11-16,E2216,Tara Reyes,Quality,CC-380,Client Entertainment,Client dinner,107.02,,,Quality_expenses_Nov2026.xlsx,9
+2026-11-29,E2208,Nico Larsen,Quality,CC-380,Travel,"Mileage, site visit",1180.1,,,Quality_expenses_Nov2026.xlsx,10
+2026-11-20,E2194,Ana Walsh,Quality,CC-380,Training,Online course,1897.46,,,Quality_expenses_Nov2026.xlsx,11
+2026-11-16,E2203,Femi Reyes,Quality,CC-380,Travel,"Mileage, site visit",488.48,,,Quality_expenses_Nov2026.xlsx,12
+2026-11-06,E2199,Luis Walsh,Quality,CC-380,Equipment,Headset,739.69,,,Quality_expenses_Nov2026.xlsx,13
+2026-11-10,E2216,Tara Reyes,Quality,CC-380,Travel,"Mileage, site visit",299.08,,,Quality_expenses_Nov2026.xlsx,14
+2026-11-27,E2203,Femi Reyes,Quality,CC-380,Client Entertainment,Client dinner,143.04,,,Quality_expenses_Nov2026.xlsx,15
+2026-11-11,E2199,Luis Walsh,Quality,CC-380,Lodging,Accommodation,262.4,,,Quality_expenses_Nov2026.xlsx,16
+2026-11-20,E2199,Luis Walsh,Quality,CC-380,Travel,"Mileage, site visit",70.54,,,Quality_expenses_Nov2026.xlsx,17
+2026-11-02,E2210,Ben Ibrahim,Quality,CC-380,Client Entertainment,Client dinner,338.47,,,Quality_expenses_Nov2026.xlsx,18
+2026-11-28,E2196,Uma Ibrahim,Quality,CC-380,Travel,"Mileage, site visit",133.05,,,Quality_expenses_Nov2026.xlsx,19
+2026-11-08,E2210,Ben Ibrahim,Quality,CC-380,Lodging,"Hotel, conference",278.74,,,Quality_expenses_Nov2026.xlsx,20
+2026-11-13,E2208,Nico Larsen,Quality,CC-380,Client Entertainment,Client dinner,369.76,,,Quality_expenses_Nov2026.xlsx,21
+2026-11-19,E2196,Uma Ibrahim,Quality,CC-380,Lodging,"Hotel, conference",1586.36,,,Quality_expenses_Nov2026.xlsx,22
+2026-11-13,E2194,Ana Walsh,Quality,CC-380,Client Entertainment,Client event tickets,289.45,,,Quality_expenses_Nov2026.xlsx,23
+2026-11-10,E2210,Ben Ibrahim,Quality,CC-380,Equipment,Headset,4505.11,,,Quality_expenses_Nov2026.xlsx,24
+2026-11-30,E2216,Tara Reyes,Quality,CC-380,Client Entertainment,Client dinner,66.6,,,Quality_expenses_Nov2026.xlsx,25
+2026-11-11,E2208,Nico Larsen,Quality,CC-380,Software,Annual license,67.81,,,Quality_expenses_Nov2026.xlsx,26
+2026-11-24,E2210,Ben Ibrahim,Quality,CC-380,Client Entertainment,Client event tickets,212.46,,,Quality_expenses_Nov2026.xlsx,27
+2026-11-03,E2210,Ben Ibrahim,Quality,CC-380,Office Supplies,Desk supplies,82.22,,,Quality_expenses_Nov2026.xlsx,28
+2026-11-01,E2210,Ben Ibrahim,Quality,CC-380,Equipment,Monitor,878.58,,,Quality_expenses_Nov2026.xlsx,29
+2026-11-26,E2199,Luis Walsh,Quality,CC-380,Software,SaaS subscription,80.85,,,Quality_expenses_Nov2026.xlsx,30
+2026-11-17,E2208,Nico Larsen,Quality,CC-380,Office Supplies,Notebooks,107.83,,,Quality_expenses_Nov2026.xlsx,31
+2026-11-07,E2216,Tara Reyes,Quality,CC-380,Software,Annual license,124.24,,,Quality_expenses_Nov2026.xlsx,32
+2026-11-22,E2216,Tara Reyes,Quality,CC-380,Office Supplies,Notebooks,47.45,,,Quality_expenses_Nov2026.xlsx,33
+2026-11-17,E2199,Luis Walsh,Quality,CC-380,Lodging,Accommodation,195.82,,,Quality_expenses_Nov2026.xlsx,34
+2026-11-20,E2203,Femi Reyes,Quality,CC-380,Office Supplies,Notebooks,97.13,,,Quality_expenses_Nov2026.xlsx,35
+2026-11-20,E2194,Ana Walsh,Quality,CC-380,Travel,"Mileage, site visit",56.5,,,Quality_expenses_Nov2026.xlsx,36
+2026-11-11,E2199,Luis Walsh,Quality,CC-380,Travel,Taxi to airport,176.51,,,Quality_expenses_Nov2026.xlsx,37
+2026-11-08,E2210,Ben Ibrahim,Quality,CC-380,Equipment,Laptop,587.57,,,Quality_expenses_Nov2026.xlsx,38
+2026-11-14,E2194,Ana Walsh,Quality,CC-380,Meals,Working lunch,51.71,,,Quality_expenses_Nov2026.xlsx,39
+2026-11-27,E2210,Ben Ibrahim,Quality,CC-380,Meals,Dinner while traveling,167.51,,,Quality_expenses_Nov2026.xlsx,40
+2026-11-15,E2216,Tara Reyes,Quality,CC-380,Client Entertainment,Client event tickets,245.55,,,Quality_expenses_Nov2026.xlsx,41
+2026-11-14,E1342,Jon Lindqvist,Recruiting,CC-180,Travel,Train fare,506.27,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,6
+2026-11-25,E1342,Jon Lindqvist,Recruiting,CC-180,Office Supplies,Notebooks,56.1,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,7
+2026-11-28,E1317,Zane Reyes,Recruiting,CC-180,Lodging,"Hotel, 2 nights",290.0,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,8
+2026-11-23,E1310,Kemi Cruz,Recruiting,CC-180,Training,Certification exam,400.15,,,Recruiting_expenses_Nov2026.xlsx,9
+2026-11-23,E1291,Hiro Reyes,Recruiting,CC-180,Meals,Working lunch,106.55,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,10
+2026-11-27,E1291,Hiro Reyes,Recruiting,CC-180,Meals,Working lunch,55.76,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,11
+2026-11-16,E1342,Jon Lindqvist,Recruiting,CC-180,Lodging,"Hotel, conference",691.17,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,12
+2026-11-04,E1291,Hiro Reyes,Recruiting,CC-180,Travel,"Mileage, site visit",499.09,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,13
+2026-11-28,E1332,Sam Moreau,Recruiting,CC-180,Meals,Dinner while traveling,47.12,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,14
+2026-11-08,E1296,Sam Ibrahim,Recruiting,CC-180,Client Entertainment,Client dinner,400.48,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,15
+2026-11-16,E1331,Yara Fischer,Recruiting,CC-180,Meals,Working lunch,44.26,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,17
+2026-11-13,E1342,Jon Lindqvist,Recruiting,CC-180,Meals,Team lunch,102.21,,,Recruiting_expenses_Nov2026.xlsx,18
+2026-11-13,E1344,Jon Silva,Recruiting,CC-180,Lodging,"Hotel, conference",333.51,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,19
+2026-11-09,E1283,Dev Haddad,Recruiting,CC-180,Equipment,Headset,460.78,,,Recruiting_expenses_Nov2026.xlsx,20
+2026-11-20,E1310,Kemi Cruz,Recruiting,CC-180,Software,Annual license,41.13,,,Recruiting_expenses_Nov2026.xlsx,21
+2026-11-15,E1296,Sam Ibrahim,Recruiting,CC-180,Office Supplies,Printer paper and toner,24.13,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,23
+2026-11-27,E1317,Zane Reyes,Recruiting,CC-180,Client Entertainment,Client dinner,92.08,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,24
+2026-11-12,E1291,Hiro Reyes,Recruiting,CC-180,Equipment,Headset,649.68,,,Recruiting_expenses_Nov2026.xlsx,25
+2026-11-17,E1283,Dev Haddad,Recruiting,CC-180,Equipment,Laptop,861.89,,,Recruiting_expenses_Nov2026.xlsx,26
+2026-11-21,E1283,Dev Haddad,Recruiting,CC-180,Training,Conference ticket,364.1,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,27
+2026-11-22,E1303,Quinn Lindqvist,Recruiting,CC-180,Meals,Team lunch,18.8,,,Recruiting_expenses_Nov2026.xlsx,28
+2026-11-13,E1334,Elena Patel,Recruiting,CC-180,Meals,Dinner while traveling,64.37,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,29
+2026-11-08,E1317,Zane Reyes,Recruiting,CC-180,Client Entertainment,Client dinner,422.7,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,31
+2026-11-03,E1342,Jon Lindqvist,Recruiting,CC-180,Office Supplies,Printer paper and toner,103.27,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,32
+2026-11-13,E1332,Sam Moreau,Recruiting,CC-180,Client Entertainment,Client event tickets,583.16,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,33
+2026-11-25,E1334,Elena Patel,Recruiting,CC-180,Client Entertainment,Client event tickets,217.1,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,34
+2026-11-28,E1283,Dev Haddad,Recruiting,CC-180,Lodging,"Hotel, 2 nights",555.54,,,Recruiting_expenses_Nov2026.xlsx,35
+2026-11-07,E1283,Dev Haddad,Recruiting,CC-180,Lodging,Accommodation,300.39,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,36
+2026-11-22,E1303,Quinn Lindqvist,Recruiting,CC-180,Software,SaaS subscription,157.26,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,37
+2026-11-29,E1303,Quinn Lindqvist,Recruiting,CC-180,Client Entertainment,Client dinner,217.39,,,Recruiting_expenses_Nov2026.xlsx,38
+2026-11-11,E1347,Yara Adeyemi,Recruiting,CC-180,Meals,Dinner while traveling,11.75,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,39
+2026-11-17,E1310,Kemi Cruz,Recruiting,CC-180,Software,Plugin license,1559.11,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,40
+2026-11-28,E1283,Dev Haddad,Recruiting,CC-180,Equipment,Headset,1593.84,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,41
+2026-11-13,E1291,Hiro Reyes,Recruiting,CC-180,Travel,Taxi to airport,281.18,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,43
+2026-11-14,E1291,Hiro Reyes,Recruiting,CC-180,Software,Plugin license,181.67,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,44
+2026-11-13,E1324,Priya Kim,Recruiting,CC-180,Office Supplies,Printer paper and toner,42.31,,,Recruiting_expenses_Nov2026.xlsx,45
+2026-11-30,E1296,Sam Ibrahim,Recruiting,CC-180,Lodging,"Hotel, conference",459.14,,,Recruiting_expenses_Nov2026.xlsx,46
+2026-11-07,E1283,Dev Haddad,Recruiting,CC-180,Meals,Team lunch,9.8,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,47
+2026-11-16,E1344,Jon Silva,Recruiting,CC-180,Lodging,"Hotel, conference",237.25,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,48
+2026-11-07,E1283,Dev Haddad,Recruiting,CC-180,Equipment,Laptop,882.5,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,49
+2026-11-22,E1303,Quinn Lindqvist,Recruiting,CC-180,Client Entertainment,Client event tickets,236.29,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,50
+2026-11-06,E1317,Zane Reyes,Recruiting,CC-180,Training,Online course,2957.19,,,Recruiting_expenses_Nov2026.xlsx,51
+2026-11-04,E1310,Kemi Cruz,Recruiting,CC-180,Software,Annual license,136.68,Dev Haddad,,Recruiting_expenses_Nov2026.xlsx,52
+2026-11-12,E1332,Sam Moreau,Recruiting,CC-180,Equipment,Headset,683.92,,,Recruiting_expenses_Nov2026.xlsx,53
+2026-11-26,E2234,Nico Fischer,Research,CC-390,Lodging,"Hotel, conference",277.01,,,Research_expenses_Nov2026.xlsx,2
+2026-11-01,E2224,Tara Kim,Research,CC-390,Office Supplies,Notebooks,101.18,,,Research_expenses_Nov2026.xlsx,3
+2026-11-15,E2269,Ben Mensah,Research,CC-390,Lodging,"Hotel, 2 nights",186.45,,,Research_expenses_Nov2026.xlsx,4
+2026-11-30,E2276,Ben Larsen,Research,CC-390,Client Entertainment,Client event tickets,278.33,,,Research_expenses_Nov2026.xlsx,5
+2026-11-07,E2224,Tara Kim,Research,CC-390,Meals,Working lunch,27.89,,,Research_expenses_Nov2026.xlsx,6
+2026-11-02,E2269,Ben Mensah,Research,CC-390,Equipment,Headset,919.38,,,Research_expenses_Nov2026.xlsx,7
+2026-11-13,E2224,Tara Kim,Research,CC-390,Training,Online course,385.65,,,Research_expenses_Nov2026.xlsx,8
+2026-11-19,E2242,Sam Nguyen,Research,CC-390,Client Entertainment,Client dinner,105.87,,,Research_expenses_Nov2026.xlsx,9
+2026-11-22,E2247,Nico Reyes,Research,CC-390,Office Supplies,Desk supplies,24.54,,,Research_expenses_Nov2026.xlsx,10
+2026-11-15,E2224,Tara Kim,Research,CC-390,Software,Annual license,199.24,,,Research_expenses_Nov2026.xlsx,11
+2026-11-23,E2247,Nico Reyes,Research,CC-390,Meals,Dinner while traveling,78.66,,,Research_expenses_Nov2026.xlsx,12
+2026-11-12,E2269,Ben Mensah,Research,CC-390,Equipment,Docking station,687.01,,,Research_expenses_Nov2026.xlsx,13
+2026-11-22,E2281,Isla Moreau,Research,CC-390,Office Supplies,Printer paper and toner,109.68,,,Research_expenses_Nov2026.xlsx,14
+2026-11-28,E2269,Ben Mensah,Research,CC-390,Software,Plugin license,87.3,,,Research_expenses_Nov2026.xlsx,15
+2026-11-12,E2269,Ben Mensah,Research,CC-390,Equipment,Monitor,484.38,,,Research_expenses_Nov2026.xlsx,16
+2026-11-04,E2281,Isla Moreau,Research,CC-390,Travel,Taxi to airport,123.52,,,Research_expenses_Nov2026.xlsx,17
+2026-11-20,E2234,Nico Fischer,Research,CC-390,Software,SaaS subscription,157.62,,,Research_expenses_Nov2026.xlsx,18
+2026-11-04,E2242,Sam Nguyen,Research,CC-390,Client Entertainment,Client dinner,310.71,,,Research_expenses_Nov2026.xlsx,20
+2026-11-13,E2255,Priya Reyes,Research,CC-390,Lodging,"Hotel, 2 nights",384.42,,,Research_expenses_Nov2026.xlsx,21
+2026-11-25,E2247,Nico Reyes,Research,CC-390,Software,Plugin license,1331.89,,,Research_expenses_Nov2026.xlsx,22
+2026-11-04,E2224,Tara Kim,Research,CC-390,Client Entertainment,Client dinner,436.51,,,Research_expenses_Nov2026.xlsx,23
+2026-11-02,E2247,Nico Reyes,Research,CC-390,Software,Annual license,127.88,,,Research_expenses_Nov2026.xlsx,24
+2026-11-27,E2269,Ben Mensah,Research,CC-390,Training,Certification exam,2369.49,,,Research_expenses_Nov2026.xlsx,25
+2026-11-10,E2255,Priya Reyes,Research,CC-390,Client Entertainment,Client event tickets,182.59,,,Research_expenses_Nov2026.xlsx,26
+2026-11-23,E2263,Luis Lindqvist,Research,CC-390,Training,Certification exam,364.15,,,Research_expenses_Nov2026.xlsx,27
+2026-11-12,E2243,Yara Mensah,Research,CC-390,Software,SaaS subscription,111.66,,,Research_expenses_Nov2026.xlsx,28
+2026-11-05,E2224,Tara Kim,Research,CC-390,Meals,Working lunch,41.73,,,Research_expenses_Nov2026.xlsx,29
+2026-11-10,E2263,Luis Lindqvist,Research,CC-390,Meals,Dinner while traveling,31.18,,,Research_expenses_Nov2026.xlsx,30
+2026-11-05,E2243,Yara Mensah,Research,CC-390,Meals,Team lunch,101.18,,,Research_expenses_Nov2026.xlsx,31
+2026-11-12,E2243,Yara Mensah,Research,CC-390,Meals,Working lunch,28.49,,,Research_expenses_Nov2026.xlsx,32
+2026-11-01,E2276,Ben Larsen,Research,CC-390,Equipment,Monitor,692.66,,,Research_expenses_Nov2026.xlsx,33
+2026-11-24,E2242,Sam Nguyen,Research,CC-390,Lodging,"Hotel, conference",549.44,,,Research_expenses_Nov2026.xlsx,34
+2026-11-21,E2255,Priya Reyes,Research,CC-390,Client Entertainment,Client event tickets,421.3,,,Research_expenses_Nov2026.xlsx,35
+2026-11-06,E2263,Luis Lindqvist,Research,CC-390,Training,Conference ticket,1069.17,,,Research_expenses_Nov2026.xlsx,36
+2026-11-19,E2255,Priya Reyes,Research,CC-390,Office Supplies,Desk supplies,39.67,,,Research_expenses_Nov2026.xlsx,37
+2026-11-16,E2269,Ben Mensah,Research,CC-390,Training,Online course,608.86,,,Research_expenses_Nov2026.xlsx,38
+2026-11-02,E2269,Ben Mensah,Research,CC-390,Equipment,Monitor,1780.84,,,Research_expenses_Nov2026.xlsx,39
+2026-11-29,E2224,Tara Kim,Research,CC-390,Software,Plugin license,55.04,,,Research_expenses_Nov2026.xlsx,40
+2026-11-12,E2228,Kemi Okafor,Research,CC-390,Lodging,Accommodation,1336.42,,,Research_expenses_Nov2026.xlsx,41
+2026-11-27,E2276,Ben Larsen,Research,CC-390,Lodging,"Hotel, conference",435.12,,,Research_expenses_Nov2026.xlsx,42
+2026-11-06,E2276,Ben Larsen,Research,CC-390,Meals,Working lunch,72.46,,,Research_expenses_Nov2026.xlsx,43
+2026-11-01,E2242,Sam Nguyen,Research,CC-390,Lodging,"Hotel, conference",278.03,,,Research_expenses_Nov2026.xlsx,44
+2026-11-22,E2224,Tara Kim,Research,CC-390,Software,Annual license,342.66,,,Research_expenses_Nov2026.xlsx,45
+2026-11-10,E2228,Kemi Okafor,Research,CC-390,Client Entertainment,Client event tickets,479.69,,,Research_expenses_Nov2026.xlsx,46
+2026-11-25,E2255,Priya Reyes,Research,CC-390,Meals,Dinner while traveling,99.65,,,Research_expenses_Nov2026.xlsx,47
+2026-11-13,E2276,Ben Larsen,Research,CC-390,Travel,Train fare,417.21,,,Research_expenses_Nov2026.xlsx,48
+2026-11-09,E2228,Kemi Okafor,Research,CC-390,Meals,Dinner while traveling,60.93,,,Research_expenses_Nov2026.xlsx,49
+2026-11-13,E2243,Yara Mensah,Research,CC-390,Travel,Train fare,601.48,,,Research_expenses_Nov2026.xlsx,50
+2026-11-05,E2228,Kemi Okafor,Research,CC-390,Travel,Flight to client site,627.78,,,Research_expenses_Nov2026.xlsx,51
+2026-11-16,E2255,Priya Reyes,Research,CC-390,Training,Certification exam,704.58,,,Research_expenses_Nov2026.xlsx,52
+2026-11-08,E2243,Yara Mensah,Research,CC-390,Training,Online course,1727.9,,,Research_expenses_Nov2026.xlsx,53
+2026-11-09,E2263,Luis Lindqvist,Research,CC-390,Equipment,Laptop,1188.01,,,Research_expenses_Nov2026.xlsx,54
+2026-11-07,E2281,Isla Moreau,Research,CC-390,Training,Conference ticket,269.42,,,Research_expenses_Nov2026.xlsx,55
+2026-11-02,E2255,Priya Reyes,Research,CC-390,Client Entertainment,Client event tickets,322.65,,,Research_expenses_Nov2026.xlsx,56
+2026-11-15,E2243,Yara Mensah,Research,CC-390,Training,Conference ticket,829.4,,,Research_expenses_Nov2026.xlsx,57
+2026-11-26,E2276,Ben Larsen,Research,CC-390,Equipment,Headset,286.05,,,Research_expenses_Nov2026.xlsx,58
+2026-11-02,E2276,Ben Larsen,Research,CC-390,Equipment,Docking station,203.81,,,Research_expenses_Nov2026.xlsx,59
+2026-11-23,E2234,Nico Fischer,Research,CC-390,Training,Certification exam,414.1,,,Research_expenses_Nov2026.xlsx,60
+2026-11-12,E2276,Ben Larsen,Research,CC-390,Lodging,"Hotel, conference",188.01,,,Research_expenses_Nov2026.xlsx,61
+2026-11-09,E2228,Kemi Okafor,Research,CC-390,Lodging,Accommodation,279.37,,,Research_expenses_Nov2026.xlsx,62
+2026-11-01,E2224,Tara Kim,Research,CC-390,Office Supplies,Notebooks,71.33,,,Research_expenses_Nov2026.xlsx,63
+2026-11-18,E2269,Ben Mensah,Research,CC-390,Equipment,Headset,327.2,,,Research_expenses_Nov2026.xlsx,64
+2026-11-11,E1833,Dev Ibrahim,Sales East,CC-300,Meals,Team lunch,73.33,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,2
+2026-11-20,E1850,Hiro Costa,Sales East,CC-300,Equipment,Laptop,189.99,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,3
+2026-11-13,E1813,Grace Ibrahim,Sales East,CC-300,Client Entertainment,Client dinner,224.34,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,4
+2026-11-08,E1852,Elena Adeyemi,Sales East,CC-300,Client Entertainment,Client dinner,128.9,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,5
+2026-11-07,E1846,Tara Costa,Sales East,CC-300,Lodging,Accommodation,216.85,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,6
+2026-11-23,E1852,Elena Adeyemi,Sales East,CC-300,Equipment,Laptop,6861.27,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,7
+2026-11-06,E1859,Omar Larsen,Sales East,CC-300,Training,Online course,750.33,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,8
+2026-11-26,E1813,Grace Ibrahim,Sales East,CC-300,Equipment,Headset,662.84,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,9
+2026-11-29,E1859,Omar Larsen,Sales East,CC-300,Office Supplies,Notebooks,75.6,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,10
+2026-11-30,E1818,Femi Ibrahim,Sales East,CC-300,Software,Annual license,26.52,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,11
+2026-11-08,E1845,Tara Cruz,Sales East,CC-300,Equipment,Laptop,801.67,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,12
+2026-11-03,E1813,Grace Ibrahim,Sales East,CC-300,Equipment,Headset,691.82,,,Sales_East_expenses_Nov2026.xlsx,13
+2026-11-18,E1824,Wen Mensah,Sales East,CC-300,Lodging,"Hotel, 2 nights",1089.0,,,Sales_East_expenses_Nov2026.xlsx,14
+2026-11-15,E1845,Tara Cruz,Sales East,CC-300,Training,Conference ticket,1947.76,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,15
+2026-11-01,E1845,Tara Cruz,Sales East,CC-300,Client Entertainment,Client dinner,178.14,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,16
+2026-11-27,E1833,Dev Ibrahim,Sales East,CC-300,Training,Certification exam,3214.2,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,17
+2026-11-23,E1813,Grace Ibrahim,Sales East,CC-300,Client Entertainment,Client event tickets,202.93,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,18
+2026-11-21,E1810,Uma Patel,Sales East,CC-300,Training,Certification exam,609.52,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,19
+2026-11-04,E1859,Omar Larsen,Sales East,CC-300,Travel,Train fare,219.88,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,20
+2026-11-30,E1818,Femi Ibrahim,Sales East,CC-300,Equipment,Docking station,541.27,,,Sales_East_expenses_Nov2026.xlsx,21
+2026-11-13,E1810,Uma Patel,Sales East,CC-300,Software,Plugin license,79.75,,,Sales_East_expenses_Nov2026.xlsx,22
+2026-11-28,E1845,Tara Cruz,Sales East,CC-300,Training,Certification exam,556.94,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,23
+2026-11-25,E1846,Tara Costa,Sales East,CC-300,Equipment,Monitor,655.02,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,24
+2026-11-19,E1826,Wen Patel,Sales East,CC-300,Client Entertainment,Client dinner,347.91,,,Sales_East_expenses_Nov2026.xlsx,25
+2026-11-01,E1837,Zane Costa,Sales East,CC-300,Software,Plugin license,2400.0,,,Sales_East_expenses_Nov2026.xlsx,26
+2026-11-27,E1850,Hiro Costa,Sales East,CC-300,Software,Annual license,86.8,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,27
+2026-11-24,E1813,Grace Ibrahim,Sales East,CC-300,Lodging,Accommodation,318.76,,,Sales_East_expenses_Nov2026.xlsx,28
+2026-11-10,E1833,Dev Ibrahim,Sales East,CC-300,Meals,Working lunch,49.79,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,29
+2026-11-25,E1818,Femi Ibrahim,Sales East,CC-300,Client Entertainment,Client dinner,231.6,,,Sales_East_expenses_Nov2026.xlsx,30
+2026-11-30,E1818,Femi Ibrahim,Sales East,CC-300,Office Supplies,Notebooks,245.46,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,31
+2026-11-12,E1845,Tara Cruz,Sales East,CC-300,Client Entertainment,Client event tickets,458.46,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,32
+2026-11-24,E1810,Uma Patel,Sales East,CC-300,Training,Certification exam,738.5,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,33
+2026-11-30,E1824,Wen Mensah,Sales East,CC-300,Software,SaaS subscription,353.98,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,34
+2026-11-04,E1833,Dev Ibrahim,Sales East,CC-300,Client Entertainment,Client dinner,83.15,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,35
+2026-11-12,E1845,Tara Cruz,Sales East,CC-300,Office Supplies,Desk supplies,53.01,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,36
+2026-11-20,E1859,Omar Larsen,Sales East,CC-300,Meals,Team lunch,21.1,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,37
+2026-11-24,E1833,Dev Ibrahim,Sales East,CC-300,Equipment,Monitor,1008.72,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,39
+2026-11-01,E1827,Tara Kim,Sales East,CC-300,Travel,"Mileage, site visit",6159.34,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,40
+2026-11-26,E1837,Zane Costa,Sales East,CC-300,Travel,"Mileage, site visit",97.15,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,41
+2026-11-26,E1859,Omar Larsen,Sales East,CC-300,Client Entertainment,Client event tickets,370.39,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,42
+2026-11-13,E1846,Tara Costa,Sales East,CC-300,Travel,Taxi to airport,777.71,,,Sales_East_expenses_Nov2026.xlsx,43
+2026-11-08,E1850,Hiro Costa,Sales East,CC-300,Office Supplies,Notebooks,42.37,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,44
+2026-11-14,E1846,Tara Costa,Sales East,CC-300,Travel,Flight to client site,411.29,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,45
+2026-11-29,E1818,Femi Ibrahim,Sales East,CC-300,Travel,Train fare,2082.79,,,Sales_East_expenses_Nov2026.xlsx,46
+2026-11-28,E1850,Hiro Costa,Sales East,CC-300,Client Entertainment,Client dinner,234.47,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,47
+2026-11-15,E1859,Omar Larsen,Sales East,CC-300,Meals,Working lunch,28.17,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,48
+2026-11-22,E1846,Tara Costa,Sales East,CC-300,Office Supplies,Printer paper and toner,85.55,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,49
+2026-11-27,E1859,Omar Larsen,Sales East,CC-300,Software,Annual license,165.42,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,52
+2026-11-25,E1818,Femi Ibrahim,Sales East,CC-300,Software,SaaS subscription,120.57,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,53
+2026-11-26,E1818,Femi Ibrahim,Sales East,CC-300,Travel,Train fare,1152.71,,,Sales_East_expenses_Nov2026.xlsx,54
+2026-11-11,E1852,Elena Adeyemi,Sales East,CC-300,Training,Online course,257.18,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,55
+2026-11-05,E1833,Dev Ibrahim,Sales East,CC-300,Equipment,Monitor,1277.57,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,56
+2026-11-01,E1810,Uma Patel,Sales East,CC-300,Training,Conference ticket,1012.31,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,57
+2026-11-26,E1827,Tara Kim,Sales East,CC-300,Travel,Taxi to airport,110.06,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,58
+2026-11-05,E1833,Dev Ibrahim,Sales East,CC-300,Client Entertainment,Client dinner,67.84,,,Sales_East_expenses_Nov2026.xlsx,59
+2026-11-14,E1846,Tara Costa,Sales East,CC-300,Office Supplies,Printer paper and toner,67.45,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,60
+2026-11-28,E1859,Omar Larsen,Sales East,CC-300,Client Entertainment,Client dinner,716.86,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,62
+2026-11-07,E1837,Zane Costa,Sales East,CC-300,Meals,Working lunch,47.97,Uma Patel,,Sales_East_expenses_Nov2026.xlsx,63
+2026-11-28,E1846,Tara Costa,Sales East,CC-300,Office Supplies,Desk supplies,93.73,,,Sales_East_expenses_Nov2026.xlsx,65
+2026-11-14,E1887,Nico Reyes,Sales West,CC-310,Training,Conference ticket,1225.9,,,Sales_West_expenses_Nov2026.xlsx,4
+2026-11-09,E1865,Femi Haddad,Sales West,CC-310,Software,SaaS subscription,21.74,,,Sales_West_expenses_Nov2026.xlsx,5
+2026-11-03,E1874,Vik Haddad,Sales West,CC-310,Training,Online course,607.81,,,Sales_West_expenses_Nov2026.xlsx,6
+2026-11-04,E1893,Tara Novak,Sales West,CC-310,Travel,Train fare,498.26,,,Sales_West_expenses_Nov2026.xlsx,7
+2026-11-02,E1874,Vik Haddad,Sales West,CC-310,Equipment,Laptop,763.38,,,Sales_West_expenses_Nov2026.xlsx,8
+2026-11-10,E1874,Vik Haddad,Sales West,CC-310,Software,SaaS subscription,459.3,,,Sales_West_expenses_Nov2026.xlsx,9
+2026-11-03,E1879,Carla Novak,Sales West,CC-310,Software,Plugin license,231.04,,,Sales_West_expenses_Nov2026.xlsx,10
+2026-11-03,E1879,Carla Novak,Sales West,CC-310,Travel,Flight to client site,222.25,,,Sales_West_expenses_Nov2026.xlsx,11
+2026-11-16,E1874,Vik Haddad,Sales West,CC-310,Lodging,"Hotel, conference",230.97,,,Sales_West_expenses_Nov2026.xlsx,12
+2026-11-18,E1175,Quinn Reyes,Legal,CC-310,Equipment,Headset,1618.95,,W01,Sales_West_expenses_Nov2026.xlsx,13
+2026-11-19,E1887,Nico Reyes,Sales West,CC-310,Meals,Team lunch,59.39,,,Sales_West_expenses_Nov2026.xlsx,14
+2026-11-09,E1879,Carla Novak,Sales West,CC-310,Training,Online course,672.16,,,Sales_West_expenses_Nov2026.xlsx,15
+2026-11-06,E1893,Tara Novak,Sales West,CC-310,Travel,Taxi to airport,228.87,,,Sales_West_expenses_Nov2026.xlsx,16
+2026-11-11,E1893,Tara Novak,Sales West,CC-310,Lodging,Accommodation,364.78,,,Sales_West_expenses_Nov2026.xlsx,17
+2026-11-06,E1887,Nico Reyes,Sales West,CC-310,Lodging,"Hotel, conference",1002.05,,,Sales_West_expenses_Nov2026.xlsx,18
+2026-11-06,E1894,Uma Tanaka,Sales West,CC-310,Travel,Flight to client site,1092.13,,,Sales_West_expenses_Nov2026.xlsx,19
+2026-11-11,E1874,Vik Haddad,Sales West,CC-310,Travel,"Mileage, site visit",225.61,,,Sales_West_expenses_Nov2026.xlsx,20
+2026-11-17,E1893,Tara Novak,Sales West,CC-310,Training,Conference ticket,1506.07,,,Sales_West_expenses_Nov2026.xlsx,21
+2026-11-19,E1874,Vik Haddad,Sales West,CC-310,Equipment,Monitor,1136.56,,,Sales_West_expenses_Nov2026.xlsx,22
+2026-11-18,E1871,Luis Reyes,Sales West,CC-310,Client Entertainment,Client dinner,167.4,,,Sales_West_expenses_Nov2026.xlsx,23
+2026-11-06,E1865,Femi Haddad,Sales West,CC-310,Equipment,Monitor,2171.69,,,Sales_West_expenses_Nov2026.xlsx,25
+2026-11-24,E1879,Carla Novak,Sales West,CC-310,Client Entertainment,Client event tickets,230.47,,,Sales_West_expenses_Nov2026.xlsx,26
+2026-11-02,E1879,Carla Novak,Sales West,CC-310,Training,Certification exam,205.44,,,Sales_West_expenses_Nov2026.xlsx,27
+2026-11-01,E1867,Jon Silva,Sales West,CC-310,Travel,Train fare,394.5,,,Sales_West_expenses_Nov2026.xlsx,28
+2026-11-06,E1871,Luis Reyes,Sales West,CC-310,Equipment,Monitor,406.78,,,Sales_West_expenses_Nov2026.xlsx,29
+2026-11-08,E1874,Vik Haddad,Sales West,CC-310,Travel,"Mileage, site visit",38.65,,,Sales_West_expenses_Nov2026.xlsx,30
+2026-11-16,E1893,Tara Novak,Sales West,CC-310,Client Entertainment,Client event tickets,425.23,,,Sales_West_expenses_Nov2026.xlsx,31
+2026-11-14,E1893,Tara Novak,Sales West,CC-310,Meals,Team lunch,36.71,,,Sales_West_expenses_Nov2026.xlsx,32
+2026-11-21,E1887,Nico Reyes,Sales West,CC-310,Office Supplies,Printer paper and toner,23.32,,,Sales_West_expenses_Nov2026.xlsx,33
+2026-11-08,E1871,Luis Reyes,Sales West,CC-310,Equipment,Monitor,235.12,,,Sales_West_expenses_Nov2026.xlsx,34
+2026-11-12,E1887,Nico Reyes,Sales West,CC-310,Software,SaaS subscription,160.42,,,Sales_West_expenses_Nov2026.xlsx,35
+2026-11-11,E1867,Jon Silva,Sales West,CC-310,Travel,Flight to client site,482.71,,,Sales_West_expenses_Nov2026.xlsx,36
+2026-11-01,E1894,Uma Tanaka,Sales West,CC-310,Client Entertainment,Client event tickets,161.42,,,Sales_West_expenses_Nov2026.xlsx,37
+2026-11-30,E1874,Vik Haddad,Sales West,CC-310,Client Entertainment,Client dinner,2077.22,,,Sales_West_expenses_Nov2026.xlsx,38
+2026-11-14,E1865,Femi Haddad,Sales West,CC-310,Equipment,Laptop,694.05,,,Sales_West_expenses_Nov2026.xlsx,39
+2026-11-06,E1887,Nico Reyes,Sales West,CC-310,Lodging,"Hotel, 2 nights",463.55,,,Sales_West_expenses_Nov2026.xlsx,40
+2026-11-28,E1893,Tara Novak,Sales West,CC-310,Lodging,"Hotel, 2 nights",588.41,,,Sales_West_expenses_Nov2026.xlsx,41
+2026-11-16,E1879,Carla Novak,Sales West,CC-310,Equipment,Laptop,457.88,,,Sales_West_expenses_Nov2026.xlsx,42
+2026-11-25,E1894,Uma Tanaka,Sales West,CC-310,Equipment,Docking station,715.24,,,Sales_West_expenses_Nov2026.xlsx,43
+2026-11-20,E1874,Vik Haddad,Sales West,CC-310,Lodging,"Hotel, 2 nights",236.76,,,Sales_West_expenses_Nov2026.xlsx,44
+2026-11-11,E1879,Carla Novak,Sales West,CC-310,Travel,Taxi to airport,157.89,,,Sales_West_expenses_Nov2026.xlsx,45
+2026-11-03,E1894,Uma Tanaka,Sales West,CC-310,Office Supplies,Desk supplies,292.14,,,Sales_West_expenses_Nov2026.xlsx,47
+2026-11-01,E1879,Carla Novak,Sales West,CC-310,Travel,Train fare,139.3,,,Sales_West_expenses_Nov2026.xlsx,48
+2026-11-06,E1887,Nico Reyes,Sales West,CC-310,Software,SaaS subscription,192.22,,,Sales_West_expenses_Nov2026.xlsx,49
+2026-11-22,E1893,Tara Novak,Sales West,CC-310,Equipment,Laptop,641.98,,,Sales_West_expenses_Nov2026.xlsx,51
+2026-11-17,E1865,Femi Haddad,Sales West,CC-310,Training,Online course,551.98,,,Sales_West_expenses_Nov2026.xlsx,52
+2026-11-02,E1493,Uma Adeyemi,Security,CC-220,Office Supplies,Printer paper and toner,15.81,Ana Larsen,,Security_expenses_Nov2026.xlsx,2
+2026-11-29,E1541,Zane Mensah,Security,CC-220,Lodging,"Hotel, 2 nights",281.39,Ana Larsen,,Security_expenses_Nov2026.xlsx,3
+2026-11-06,E1507,Wen Walsh,Security,CC-220,Software,Annual license,302.67,,,Security_expenses_Nov2026.xlsx,4
+2026-11-20,E1539,Grace Rossi,Security,CC-220,Meals,Working lunch,51.66,Ana Larsen,,Security_expenses_Nov2026.xlsx,5
+2026-11-09,E1539,Grace Rossi,Security,CC-220,Lodging,Accommodation,601.4,Ana Larsen,,Security_expenses_Nov2026.xlsx,6
+2026-11-03,E1507,Wen Walsh,Security,CC-220,Equipment,Headset,516.72,Ana Larsen,,Security_expenses_Nov2026.xlsx,7
+2026-11-12,E1514,Sam Adeyemi,Security,CC-220,Travel,"Mileage, site visit",71.58,Ana Larsen,,Security_expenses_Nov2026.xlsx,8
+2026-11-06,E1539,Grace Rossi,Security,CC-220,Travel,Flight to client site,312.71,Ana Larsen,,Security_expenses_Nov2026.xlsx,9
+2026-11-19,E1532,Ana Haddad,Security,CC-220,Office Supplies,Desk supplies,40.7,Ana Larsen,,Security_expenses_Nov2026.xlsx,10
+2026-11-13,E1553,Hiro Mensah,Data,CC-220,Lodging,Accommodation,189.72,Ana Larsen,W01,Security_expenses_Nov2026.xlsx,11
+2026-11-05,E1541,Zane Mensah,Security,CC-220,Software,Plugin license,147.3,,,Security_expenses_Nov2026.xlsx,13
+2026-11-04,E1514,Sam Adeyemi,Security,CC-220,Travel,Flight to client site,359.08,Ana Larsen,,Security_expenses_Nov2026.xlsx,14
+2026-11-15,E1541,Zane Mensah,Security,CC-220,Client Entertainment,Client event tickets,179.09,Ana Larsen,,Security_expenses_Nov2026.xlsx,15
+2026-11-11,E1541,Zane Mensah,Security,CC-220,Office Supplies,Printer paper and toner,118.2,,,Security_expenses_Nov2026.xlsx,16
+2026-11-13,E1493,Uma Adeyemi,Security,CC-220,Meals,Team lunch,53.28,,,Security_expenses_Nov2026.xlsx,17
+2026-11-24,E1514,Sam Adeyemi,Security,CC-220,Training,Online course,760.82,Ana Larsen,,Security_expenses_Nov2026.xlsx,18
+2026-11-17,E1541,Zane Mensah,Security,CC-220,Travel,Train fare,96.94,,,Security_expenses_Nov2026.xlsx,19
+2026-11-18,E1499,Vik Lindqvist,Security,CC-220,Equipment,Laptop,516.88,,,Security_expenses_Nov2026.xlsx,20
+2026-11-19,E1493,Uma Adeyemi,Security,CC-220,Equipment,Laptop,869.84,Ana Larsen,,Security_expenses_Nov2026.xlsx,22
+2026-11-09,E1532,Ana Haddad,Security,CC-220,Training,Online course,1656.6,,,Security_expenses_Nov2026.xlsx,23
+2026-11-13,E1487,Ana Larsen,Security,CC-220,Client Entertainment,Client dinner,193.85,Ana Larsen,,Security_expenses_Nov2026.xlsx,25
+2026-11-20,E1499,Vik Lindqvist,Security,CC-220,Training,Conference ticket,245.76,,,Security_expenses_Nov2026.xlsx,26
+2026-11-21,E1530,Hiro Reyes,Security,CC-220,Training,Certification exam,316.27,,,Security_expenses_Nov2026.xlsx,27
+2026-11-26,E1499,Vik Lindqvist,Security,CC-220,Client Entertainment,Client event tickets,51.39,Ana Larsen,,Security_expenses_Nov2026.xlsx,28
+2026-11-17,E1539,Grace Rossi,Security,CC-220,Client Entertainment,Client event tickets,183.2,Ana Larsen,,Security_expenses_Nov2026.xlsx,29
+2026-11-03,E1499,Vik Lindqvist,Security,CC-220,Training,Conference ticket,236.33,,,Security_expenses_Nov2026.xlsx,30
+2026-11-17,E1487,Ana Larsen,Security,CC-220,Software,Plugin license,58.17,,,Security_expenses_Nov2026.xlsx,31
+2026-11-08,E1507,Wen Walsh,Security,CC-220,Lodging,Accommodation,218.46,Ana Larsen,,Security_expenses_Nov2026.xlsx,32
+2026-11-11,E1541,Zane Mensah,Security,CC-220,Training,Certification exam,1103.94,Ana Larsen,,Security_expenses_Nov2026.xlsx,33
+2026-11-17,E1487,Ana Larsen,Security,CC-220,Software,Annual license,382.29,Ana Larsen,,Security_expenses_Nov2026.xlsx,34
+2026-11-07,E1532,Ana Haddad,Security,CC-220,Client Entertainment,Client dinner,107.63,Ana Larsen,,Security_expenses_Nov2026.xlsx,35
+2026-11-28,E1530,Hiro Reyes,Security,CC-220,Client Entertainment,Client event tickets,311.6,Ana Larsen,,Security_expenses_Nov2026.xlsx,36
+2026-11-14,E1533,Grace Tanaka,Security,CC-220,Software,Annual license,134.76,Ana Larsen,,Security_expenses_Nov2026.xlsx,37
+2026-11-29,E1522,Nico Cruz,Security,CC-220,Training,Conference ticket,637.39,Ana Larsen,,Security_expenses_Nov2026.xlsx,38
+2026-11-09,E1507,Wen Walsh,Security,CC-220,Training,Certification exam,858.43,Ana Larsen,,Security_expenses_Nov2026.xlsx,39
+2026-11-22,E1539,Grace Rossi,Security,CC-220,Training,Online course,217.72,Ana Larsen,,Security_expenses_Nov2026.xlsx,40
+2026-11-20,E1539,Grace Rossi,Security,CC-220,Equipment,Monitor,2647.97,,,Security_expenses_Nov2026.xlsx,41
+2026-11-21,E1507,Wen Walsh,Security,CC-220,Client Entertainment,Client event tickets,353.29,Ana Larsen,,Security_expenses_Nov2026.xlsx,42
+2026-11-29,E1499,Vik Lindqvist,Security,CC-220,Meals,Team lunch,89.92,Ana Larsen,,Security_expenses_Nov2026.xlsx,44
+2026-11-14,E1539,Grace Rossi,Security,CC-220,Travel,Flight to client site,448.28,Ana Larsen,,Security_expenses_Nov2026.xlsx,45
+2026-11-03,E1533,Grace Tanaka,Security,CC-220,Client Entertainment,Client event tickets,170.41,Ana Larsen,,Security_expenses_Nov2026.xlsx,46
+2026-11-11,E1514,Sam Adeyemi,Security,CC-220,Office Supplies,Printer paper and toner,71.38,Ana Larsen,,Security_expenses_Nov2026.xlsx,47
+2026-11-24,E1530,Hiro Reyes,Security,CC-220,Travel,"Mileage, site visit",656.65,,,Security_expenses_Nov2026.xlsx,48
+2026-11-25,E1539,Grace Rossi,Security,CC-220,Lodging,"Hotel, conference",270.56,Ana Larsen,,Security_expenses_Nov2026.xlsx,49
+2026-11-24,E1487,Ana Larsen,Security,CC-220,Lodging,"Hotel, 2 nights",1223.49,Ana Larsen,,Security_expenses_Nov2026.xlsx,50
+2026-11-11,E1499,Vik Lindqvist,Security,CC-220,Equipment,Monitor,1582.23,Ana Larsen,,Security_expenses_Nov2026.xlsx,51
+2026-11-15,E2031,Maya Fischer,Support,CC-340,Office Supplies,Printer paper and toner,27.21,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,5
+2026-11-15,E1999,Omar Adeyemi,Support,CC-340,Office Supplies,Notebooks,74.07,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,6
+2026-11-29,E2018,Tara Tanaka,Support,CC-340,Client Entertainment,Client dinner,147.04,,,Support_expenses_Nov2026.xlsx,7
+2026-11-27,E2006,Elena Walsh,Support,CC-340,Software,Plugin license,636.21,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,8
+2026-11-01,E2025,Maya Ibrahim,Support,CC-340,Training,Certification exam,289.3,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,9
+2026-11-21,E2004,Maya Rossi,Support,CC-340,Training,Online course,362.04,,,Support_expenses_Nov2026.xlsx,10
+2026-11-19,E2004,Maya Rossi,Support,CC-340,Training,Online course,1064.78,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,11
+2026-11-30,E1999,Omar Adeyemi,Support,CC-340,Training,Online course,1734.11,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,12
+2026-11-30,E1999,Omar Adeyemi,Support,CC-340,Training,Certification exam,509.53,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,13
+2026-11-13,E2018,Tara Tanaka,Support,CC-340,Equipment,Docking station,424.65,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,14
+2026-11-13,E2004,Maya Rossi,Support,CC-340,Client Entertainment,Client event tickets,187.73,,,Support_expenses_Nov2026.xlsx,15
+2026-11-17,E1999,Omar Adeyemi,Support,CC-340,Office Supplies,Printer paper and toner,234.46,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,16
+2026-11-26,E2031,Maya Fischer,Support,CC-340,Lodging,"Hotel, conference",294.97,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,17
+2026-11-15,E2013,Grace Tanaka,Support,CC-340,Equipment,Monitor,1992.29,,,Support_expenses_Nov2026.xlsx,18
+2026-11-14,E1999,Omar Adeyemi,Support,CC-340,Client Entertainment,Client event tickets,220.25,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,19
+2026-11-04,E2013,Grace Tanaka,Support,CC-340,Equipment,Monitor,131.65,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,20
+2026-11-03,E2025,Maya Ibrahim,Support,CC-340,Travel,"Mileage, site visit",234.54,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,21
+2026-11-23,E1999,Omar Adeyemi,Support,CC-340,Client Entertainment,Client dinner,110.25,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,22
+2026-11-28,E2031,Maya Fischer,Support,CC-340,Software,Plugin license,869.76,,,Support_expenses_Nov2026.xlsx,23
+2026-11-16,E1999,Omar Adeyemi,Support,CC-340,Travel,Taxi to airport,551.41,,,Support_expenses_Nov2026.xlsx,24
+2026-11-15,E2031,Maya Fischer,Support,CC-340,Client Entertainment,Client dinner,229.8,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,25
+2026-11-23,E2025,Maya Ibrahim,Support,CC-340,Training,Online course,1056.22,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,26
+2026-11-16,E2013,Grace Tanaka,Support,CC-340,Client Entertainment,Client dinner,42.96,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,27
+2026-11-25,E2006,Elena Walsh,Support,CC-340,Travel,Train fare,65.25,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,29
+2026-11-29,E2004,Maya Rossi,Support,CC-340,Equipment,Headset,1126.13,,,Support_expenses_Nov2026.xlsx,30
+2026-11-08,E2018,Tara Tanaka,Support,CC-340,Meals,Working lunch,37.5,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,31
+2026-11-21,E2018,Tara Tanaka,Support,CC-340,Training,Certification exam,307.45,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,32
+2026-11-25,E2018,Tara Tanaka,Support,CC-340,Travel,Taxi to airport,173.79,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,33
+2026-11-17,E2018,Tara Tanaka,Support,CC-340,Training,Online course,995.61,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,34
+2026-11-08,E1999,Omar Adeyemi,Support,CC-340,Meals,Dinner while traveling,10.97,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,35
+2026-11-20,E2004,Maya Rossi,Support,CC-340,Lodging,"Hotel, 2 nights",254.59,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,36
+2026-11-06,E1999,Omar Adeyemi,Support,CC-340,Travel,Taxi to airport,126.63,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,37
+2026-11-19,E2025,Maya Ibrahim,Support,CC-340,Equipment,Laptop,528.47,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,38
+2026-11-08,E2013,Grace Tanaka,Support,CC-340,Office Supplies,Notebooks,59.75,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,39
+2026-11-23,E2004,Maya Rossi,Support,CC-340,Training,Conference ticket,1253.83,,,Support_expenses_Nov2026.xlsx,40
+2026-11-10,E2018,Tara Tanaka,Support,CC-340,Equipment,Laptop,861.16,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,41
+2026-11-11,E1999,Omar Adeyemi,Support,CC-340,Lodging,"Hotel, 2 nights",333.58,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,42
+2026-11-27,E2004,Maya Rossi,Support,CC-340,Lodging,"Hotel, 2 nights",657.48,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,43
+2026-11-12,E1999,Omar Adeyemi,Support,CC-340,Lodging,Accommodation,1031.54,,,Support_expenses_Nov2026.xlsx,44
+2026-11-28,E2004,Maya Rossi,Support,CC-340,Training,Conference ticket,783.15,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,45
+2026-11-19,E2006,Elena Walsh,Support,CC-340,Equipment,Docking station,750.94,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,46
+2026-11-22,E2025,Maya Ibrahim,Support,CC-340,Meals,Working lunch,31.34,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,47
+2026-11-27,E1999,Omar Adeyemi,Support,CC-340,Client Entertainment,Client dinner,528.06,,,Support_expenses_Nov2026.xlsx,48
+2026-11-15,E2031,Maya Fischer,Support,CC-340,Training,Conference ticket,713.07,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,49
+2026-11-29,E2004,Maya Rossi,Support,CC-340,Lodging,"Hotel, conference",338.88,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,50
+2026-11-02,E2025,Maya Ibrahim,Support,CC-340,Office Supplies,Notebooks,42.91,,,Support_expenses_Nov2026.xlsx,51
+2026-11-29,E2013,Grace Tanaka,Support,CC-340,Client Entertainment,Client event tickets,266.57,Omar Adeyemi,,Support_expenses_Nov2026.xlsx,52

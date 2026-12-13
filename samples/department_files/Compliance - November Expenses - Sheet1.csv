@@ -1,0 +1,59 @@
+Brightline Co.,,,,,,,
+"Compliance: expense submission, November 2026",,,,,,,
+,,,,,,,
+,,,,,,,
+Txn Date,EMPLOYEE ID,Employee Name,Category,Description,Amount (USD),CC,Approved By
+11/11/2026,E1212,Wen Nguyen,Entertainment,Client event tickets,429.11,CC-160,
+11/15/2026,E1219,Jon Nguyen,Subscriptions,SaaS subscription,378.42,CC-160,
+11/25/2026,E1208,Ben Patel,Taxi,Taxi to airport,458.44,CC-160,
+11/19/2026,E1208,Ben Patel,Entertainment,Client event tickets,496.07,CC-160,Yara Moreau
+11/11/2026,E1208,Ben Patel,Equipment,Docking station,8455.41,CC-160,Yara Moreau
+11/02/2026,E1223,Femi Moreau,Food,Working lunch,55.54,CC-160,
+11/28/2026,E1218,Omar Mensah,Meals,Working lunch,53.14,CC-160,
+11/28/2026,E1223,Femi Moreau,Client Entertainment,Client dinner,159.17,CC-160,
+11/05/2026,e1203,Yara Moreau,Equipment,Laptop,1487.5,CC-160,Yara Moreau
+11/06/2026,E1219,Jon Nguyen,Client Entertainment,Client dinner,326.4,CC-160,
+11/01/2026,E1212,Wen Nguyen,Food,Team lunch,25.15,CC-160,Yara Moreau
+11/29/2026,E1229,Ana Nguyen,Office Supplies,Printer paper and toner,21.41,CC-160,Yara Moreau
+11/06/2026,E1212,Wen Nguyen,Equipment,Headset,325.48,CC-160,Yara Moreau
+11/21/2026,E1203,Yara Moreau,Subscriptions,Plugin license,137.98,CC-160,Yara Moreau
+11/21/2026,E1218,Omar Mensah,Hotel,"Hotel, 2 nights",186.38,CC-160,Yara Moreau
+11/10/2026,E1203,Yara Moreau,Lodging,Accommodation,433.35,CC-160,
+11/13/2026,E1203,Yara Moreau,Training,Certification exam,369.64,CC-160,
+11/20/2026,E1223,Femi Moreau,Hotel,"Hotel, 2 nights",207.68,CC-160,Yara Moreau
+11/09/2026,E1218,Omar Mensah,Stationery,Desk supplies,27.74,CC-160,Yara Moreau
+11/15/2026,E1229,Ana Nguyen,Travel,"Mileage, site visit",82.7,CC-160,
+11/02/2026,E1218,Omar Mensah,Hotel,Accommodation,453.33,CC-160,Yara Moreau
+11/29/2026,E1212,Wen Nguyen,Sundries,Plugin license,1756.82,CC-160,Yara Moreau
+11/20/2026,E1203,Yara Moreau,Client Entertainment,Client dinner,145.85,CC-160,
+11/24/2026,E1219,Jon Nguyen,Equipment,Headset,8734.21,CC-160,Yara Moreau
+see receipt,E1203,Yara Moreau,Training,Conference ticket,311.54,CC-160,Yara Moreau
+11/20/2026,E1223,Femi Moreau,Subscriptions,Annual license,87.85,CC-160,Yara Moreau
+11/26/2026, E1208 ,Ben Patel,Training,Online course,682.74,CC-160,
+11/01/2026, E1203 ,Yara Moreau,Travel & Transport,Taxi to airport,977.63,CC-160,Yara Moreau
+11/07/2026,E1208,Ben Patel,Training,Online course,212.48,CC-160,Yara Moreau
+11/18/2026,E1212,Wen Nguyen,Hardware,Docking station,2616.85,CC-160,
+11/25/2026,E1208,Ben Patel,Conference,Conference ticket,695.75,CC-160,Yara Moreau
+11/30/2026,1203,Yara Moreau,Client Entertainment,Client dinner,449.7,CC-160,
+11/16/2026,E1203,Yara Moreau,Hotel,Accommodation,343.53,CC-160,
+11/18/2026,E1223,Femi Moreau,Entertainment,Client event tickets,167.08,CC-160,Yara Moreau
+11/02/2026,E1219,Jon Nguyen,Lodging,"Hotel, conference",459.11,CC-160,Yara Moreau
+11/01/2026,E2190,Femi Haddad,Hotel,Accommodation,636.44,CC-160,
+11/27/2026,E1218,Omar Mensah,Conference,Conference ticket,380.27,CC-160,Yara Moreau
+11/24/2026,E1208,Ben Patel,Equipment,Docking station,33.36,CC-160,
+11/23/2026,E1223,Femi Moreau,meal,Team lunch,35.62,CC-160,
+11/06/2026,E1223,Femi Moreau,supplies,Desk supplies,31.43,CC-160,Yara Moreau
+11/04/2026,E1212,Wen Nguyen,Training,Certification exam,576.92,CC-160,
+11/26/2026,E1219,Jon Nguyen,Training,Certification exam,376.53,CC-160,
+11/14/2026,e1212,Wen Nguyen,Client Entertainment,Client event tickets,319.68,CC-160,Yara Moreau
+11/07/2026,E1219,Jon Nguyen,Client Entertainment,Client event tickets,195.17,CC-160,Yara Moreau
+11/23/2026,E1229,Ana Nguyen,Meals,Team lunch,22.28,CC-160,Yara Moreau
+11/21/2026,e1219,Jon Nguyen,Training,Certification exam,1456.57,CC-160,
+11/27/2026,E1218,Omar Mensah,supplies,Printer paper and toner,45.89,CC-160,
+11/03/2026,E1223,Femi Moreau,Client Entertainment,Client event tickets,332.11,CC-160,
+see receipt,E1208,Ben Patel,Lodging,"Hotel, conference",209.77,CC-160,Yara Moreau
+11/03/2026,E1218,Omar Mensah,Meals,Working lunch,21.92,CC-160,Yara Moreau
+11/04/2026,E1203,Yara Moreau,Meals,Dinner while traveling,35.51,CC-160,Yara Moreau
+11/27/2026,E1203,Yara Moreau,Conference,Online course,477.5,CC-160,
+11/04/2026,E1219,Jon Nguyen,Entertainment,Client event tickets,414.84,CC-160,Yara Moreau
+TOTAL,,,,,37812.99,,
