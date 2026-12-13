@@ -1,0 +1,74 @@
+# The shared department expense template: what every file is supposed to contain.
+# Edit this file to change the rules. No code changes needed.
+
+[period]
+# Only expenses dated inside this month are accepted
+start = 2026-11-01
+end = 2026-11-30
+
+[limits]
+max_amount = 25000          # anything larger is treated as a typo and rejected
+approval_threshold = 5000   # expenses at or above this need an approver
+max_header_scan_rows = 15   # how far down a sheet to look for the header row
+
+# Each column: the standard name, the names departments actually use (aliases),
+# whether a file must have it, and its type. Header matching ignores case,
+# spaces and punctuation, so "Emp. ID" and "emp id" are the same alias.
+[[columns]]
+name = "expense_date"
+aliases = ["date", "expense date", "transaction date", "date of expense", "txn date", "date incurred"]
+required = true
+type = "date"
+
+[[columns]]
+name = "employee_id"
+aliases = ["employee id", "emp id", "employee #", "employee no", "staff id", "emp no", "id"]
+required = true
+type = "text"
+
+[[columns]]
+name = "employee_name"
+aliases = ["employee name", "employee", "name", "staff name", "claimant"]
+required = false
+type = "text"
+
+[[columns]]
+name = "category"
+aliases = ["category", "expense category", "type", "expense type", "cat"]
+required = true
+type = "text"
+
+[[columns]]
+name = "description"
+aliases = ["description", "details", "item", "purpose", "memo"]
+required = false
+type = "text"
+
+[[columns]]
+name = "amount"
+aliases = ["amount", "amount usd", "amount ($)", "cost", "total", "value", "amt"]
+required = true
+type = "money"
+
+[[columns]]
+name = "cost_center"
+aliases = ["cost center", "cost centre", "cc", "cost ctr", "dept code"]
+required = false
+type = "text"
+
+[[columns]]
+name = "approved_by"
+aliases = ["approved by", "approver", "manager approval", "approved"]
+required = false
+type = "text"
+
+# Standard categories, and the variants that should be read as each one
+[categories]
+"Travel" = ["travel", "transport", "travel & transport", "airfare", "taxi", "mileage"]
+"Lodging" = ["lodging", "hotel", "accommodation"]
+"Meals" = ["meals", "meal", "food", "meals & entertainment"]
+"Software" = ["software", "subscriptions", "saas", "licenses"]
+"Office Supplies" = ["office supplies", "supplies", "stationery", "office"]
+"Training" = ["training", "courses", "conference", "education"]
+"Equipment" = ["equipment", "hardware", "it equipment"]
+"Client Entertainment" = ["client entertainment", "entertainment", "client meals"]

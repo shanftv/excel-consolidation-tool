@@ -1,0 +1,13 @@
+# Generated each run (rebuild with scripts/generate_sample_files.py and python -m consolidator)
+data/inbox/
+output/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Excel lock files
+~$*
